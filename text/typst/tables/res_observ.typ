@@ -3,7 +3,7 @@
     table(
       //columns:(1.9fr, 0.7fr, 0.9fr, 0.9fr, 0.9fr, 1.1fr, 0.9fr, 0.9fr, 0.9fr),
       columns:(20%, 10%, 10%, 10%, 10%, 10%, 10%, 10%, 10%),
-      inset: 3.2pt,
+      inset: 2.25pt,
       align: (left, center, center, center, center, center, center, center, center),
       stroke: none,
 

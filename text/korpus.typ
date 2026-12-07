@@ -790,17 +790,19 @@ Všechny modelové sady byly trénovány na stejném základním souboru pozorov
 #import "typst/tables/res_observ.typ": observ_table
 #observ_table
 
-V následujících třech tabulkách uvádím pro jednotlivé druhy a prostorová rozlišení vybrané prediktory, počty trénovaných a ponechaných bivariátních modelů a výsledné Somersovo D. Pro mapové projekce prezentované v rámci tohoto textu jsem v každé větvi a u každého druhu vybral rozlišení s nejvyšším Somersovým D. Další projekce, křivky odpovědí a podrobné výstupy metriky Shape jsou součástí druhových příloh.
+// zde pokračovat
 
-=== Modely na extrapolovatelných prediktorech <chap:res_extrapol>
+V navazujících třech souhrnných tabulkách uvádím kompletní výsledky pro jednotlivé druhy v rámci všech tří modelovacích větvích. Každá tabulka představuje pro danou modelovací větev napříč druhy a prostorovými rozlišeními (i) prediktory, na nichž byl daný model trénován, (ii) počty fitovaných a (iii) ponechaných bivariátních modelů a (iv) výsledné Somersovo D. V rámci navazujících druhově specifických výsledků prezentuji výsledky pro Pro mapové projekce prezentované v rámci tohoto textu jsem v každé větvi a u každého druhu vybral rozlišení s nejvyšším Somersovým D. Další projekce, křivky odpovědí a podrobné výstupy metriky Shape jsou součástí druhových příloh.
+
+#heading(level: 3, outlined: false, numbering: none)[Modely na extrapolovatelných prediktorech]
 
 Modely na časově extrapolovatelných prediktorech (@tab:extrapol_result_table) umožňují porovnat současnou vhodnost stanovišť s projekcemi pro poslední glaciální maximum, holocenní klimatické optimum a období 2041–2070 a 2071–2100 podle scénářů SSP1-2.6, SSP3-7.0 a SSP5-8.5.
 
-=== Modely na všech prediktorech <chap:res_noextrapol_all>
+#heading(level: 3, outlined: false, numbering: none)[Modely na všech prediktorech]
 
 Do výběru prediktorů podle kolinearity vstupovaly v této větvi také půdní proměnné a krajinný pokryv (@tab:noextrapol_all_result_table). Projekci současné vhodnosti stanovišť doplňují křivky odpovědí a mapa metriky Shape, která vyjadřuje míru odlišnosti podmínek v oblasti projekce od podmínek zastoupených v trénovacích datech.
 
-=== Modely na společných prediktorech <chap:res_noextrapol_common>
+#heading(level: 3, outlined: false, numbering: none)[Modely na společných prediktorech]
 
 Pro každý druh byla napříč rozlišeními použita stejná sada prediktorů (@tab:noextrapol_common_result_table). Vliv prostorového rozlišení lze proto porovnat na relativních příspěvcích prediktorů, rozložení predikovaných hodnot pro presence a absence a na křivkách odpovědí.
 
