@@ -1284,9 +1284,11 @@ Výsledky této práce tedy ukazují, že současné relativně podobné rozší
 == Prostorové měřítko a omezení modelování
 === Počet pozorování a prostorové rozlišení
 
-Vyšší počet presenčních záznamů sám o sobě nezaručoval lepší diskriminační schopnost modelů. Nejvíce presencí bylo k dispozici pro _Gentiana tergestina_, jejíž modely přesto dosahovaly nižších hodnot Somersova D než modely obou druhů rodu _Phyteuma_.
+Vyšší počet presenčních záznamů sám o sobě nezaručoval lepší diskriminační schopnost modelů. Nejvíce presencí bylo k dispozici pro _Gentiana tergestina_, jejíž modely přesto dosahovaly nižších hodnot Somersova D než modely druhů s nižším počtem pozorování.
 
 U několika druhů se výkonnost modelů při přechodu na nejjemnější rozlišení 100 m nezvýšila, přestože terénní data byla sbírána přibližně v tomto měřítku. Jedním z možných vysvětlení je původní rozlišení prediktorů. Pouze topografické proměnné odvozené z modelu _Copernicus DEM 30_ a krajinný pokryv vycházely z dat s rozlišením jemnějším než 100 m. Klimatické proměnné přebíraly v jemnějších rastrech hodnoty z původních buněk o velikosti 1000 m. Půdní proměnné byly z původního rozlišení 250 m převzorkovány do jemnějších rozlišení bilineární interpolací a do hrubších průměrováním. Geologický substrát byl každé buňce přiřazen podle polohy jejího centroidu. Zmenšení buněk tak u většiny prediktorů nepřineslo nové informace o místních podmínkách.
+
+V grafech ekologických odpovědí druhu ve větvi na společných prediktorech napříč grains je vidět, že v jemnějším měřítku je možné postihnout větší část topografické variability (prodlužuje se osa X). Nicméně ani zahrnutí větší části spektra topo hodnot u většíny druhů nevyvolalo silnější reakci a křivky zůstávají většinou kolem nuly.
 
 === Nejistota klimatických projekcí
 
