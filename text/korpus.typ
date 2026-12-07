@@ -779,9 +779,10 @@ Napříč všemi druhy a rozlišeními jsem tedy celkem vytvořil 72 finálních
 = Výsledky a diskuse
 == Souhrnný přehled modelů
 
-Po společném přehledu výskytových dat a výkonnosti modelů následují výsledky všech tří modelovacích větví pro jednotlivé druhy a jejich ekologická interpretace. Výsledky obou druhů rodu _Phyteuma_ jsou diskutovány společně. Kapitolu uzavírá srovnání druhů v biogeografickém kontextu a diskuse vlivu prostorového rozlišení a omezení modelů.
+V úvodní části této kapitoly jsou prezentovány souhrnné výsledky všech tří modelovacích větví napříč studovanými druhy a prostorovými rozlišeními. Následují druhově specifické podkapitoly, v nichž jsou společně prezentovány a diskutovány výstupy jednotlivých modelovacích větví. V případě modelů na extrapolovatelných a na všech dostupných prediktorech jsou prezentovány výstupy ESM v rozlišení, které v rámci příslušné modelovací větve dosáhlo nejvyšší hodnoty Somersova D, zatímco u modelů na společných prediktorech jsou výsledky prezentovány napříč všemi rozlišeními. Na druhově specifické podkapitoly navazuje souhrnná diskuse.
 
-Všechny modelové sady byly trénovány na stejném základním souboru pozorování výskytu studovaných druhů, jehož velikost se však mezi prostorovými rozlišeními měnila v důsledku prostorové agregace a odstranění duplicitních záznamů. Počty presenčních a absenčních pozorování použitých při trénování modelů jsou shrnuty v @tab:observ.
+Všechny modelové sady byly trénovány na stejném základním souboru pozorování výskytu studovaných druhů, jehož velikost se však mezi prostorovými rozlišeními měnila v důsledku prostorové agregace a odstraňování duplicit. Počty presenčních a absenčních pozorování použitých při trénování modelů jsou shrnuty v @tab:observ.
+
 #v(-5pt)
 #line(length: 100%)
 #v(-10pt)
@@ -789,7 +790,7 @@ Všechny modelové sady byly trénovány na stejném základním souboru pozorov
 #import "typst/tables/res_observ.typ": observ_table
 #observ_table
 
-V následujících třech tabulkách uvádím pro jednotlivé druhy a prostorová rozlišení vybrané prediktory, počty trénovaných a ponechaných bivariátních modelů a výsledné Somersovo D. Pro mapové projekce jsem v každé větvi a u každého druhu vybral rozlišení s nejvyšším Somersovým D. Další projekce, křivky odpovědí a podrobné výstupy metriky Shape jsou součástí druhových příloh.
+V následujících třech tabulkách uvádím pro jednotlivé druhy a prostorová rozlišení vybrané prediktory, počty trénovaných a ponechaných bivariátních modelů a výsledné Somersovo D. Pro mapové projekce prezentované v rámci tohoto textu jsem v každé větvi a u každého druhu vybral rozlišení s nejvyšším Somersovým D. Další projekce, křivky odpovědí a podrobné výstupy metriky Shape jsou součástí druhových příloh.
 
 === Modely na extrapolovatelných prediktorech <chap:res_extrapol>
 
@@ -1310,6 +1311,8 @@ V současné době je největší limitace datovými podklady, statistiku máme 
 Ačkoliv využití DPZ jako prediktorů v SDM je v současnosti zkoumáno a dosavadní výsledky ukazují na sporné vylepšení modelů [[[citace]]], v jiných oblastech monitoringu přírody a krajiny nastává jejich rozvoj. Příkladem může být efektivní monitorování sucha a požárů,
 
 vylepšení výkonu modelu pomocí EO @schwager2021remote
+
+v rámci této práce bylo najpřesnějším datovám podkladem prediktory odvozené od digitálního modelu terénu. ačkoli druhy obecně nevykazovaly přílišné reakce na tyto prediktory, jejich přesnost je jejich největší výhodou. 
 
 Modely je obecně potřeba interpretovat s opatrností.
 
