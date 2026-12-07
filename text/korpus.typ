@@ -803,9 +803,6 @@ Do výběru prediktorů podle kolinearity vstupovaly v této větvi také půdn�
 
 Pro každý druh byla napříč rozlišeními použita stejná sada prediktorů (@tab:noextrapol_common_result_table). Vliv prostorového rozlišení lze proto porovnat na relativních příspěvcích prediktorů, rozložení predikovaných hodnot pro presence a absence a na křivkách odpovědí.
 
-Cílem této práce bylo prostřednictvím modelů rozšíření druhů popsat vztahy mezi výskytem 6 západobalkánských horských rostlin a dostupnými environmentálními prediktory a tyto vztahy následně využít k prostorovým projekcím vhodnosti stanovišť v současných, minulých a hypotetických budoucích podmínkách. Napříč studovanými druhy se podařilo shromáždit variabilní množství výskytových dat, která se lišila svým původem a prostorovým rozložením. Výsledky ukazují, že rozšíření studovaných druhů lze do různé míry vysvětlit kombinací zvolených prediktorů, ale výsledky se zásadně liší mezi jednotlivými druhy i velikostmi _grain_.
-Projekce odvozených vztahů na současné podmínky prostředí ukazují převážně ostrůvkovité rozložení vhodných stanovišť, soustředěné do vyšších poloh západobalkánských pohoří. Projekce do posledního glaciálního maxima naznačují druhově specifické změny prostorového rozložení vhodných podmínek: u některých druhů se projevovalo jejich větší rozšíření i do podhorských oblastí, zatímco u jiných přesun mezi jednotlivými částmi studovaného území, případně docházelo pouze ke kvalitativní změně vhodných stanovišt na stejných loklaitách. Pro období holocénního klimatického optima modely obecně předpovídaly omezení ploch s vyšší vhodností, tyto projekce však byly často spojeny s vyšší mírou environmentální extrapolace. Budoucí projekce napříč druhy převážně naznačují postupné zmenšování a fragmentaci vhodných stanovišť, přičemž intenzita i prostorový průběh těchto změn se mezi druhy liší. Prostorová struktura projekcí byla napříč velikostmi grain pro jeden druh většinou podobná. Výrazné rozdíly mezi druhy i velikostmi grain byly patrné také v predikční výkonnosti jednotlivých modelů. Porovnání prostorových rozlišení nepotvrdilo existenci jednoho obecně optimálního měřítka, jelikož některé druhy byly lépe modelovány v jemnějších a jiné v hrubších zrnech. Metrika Shape zároveň ukázala, že míra opory projekcí v trénovacích datech je v prostoru a mezi časovými řezy různá, poměrně dobrou oporu mají predikce vhodných stanovišť na současných environmentálních podmínkách, zatímco projekce v čase vykazují o výrazně vyšší míru environmentální novosti.
-
 #import "typst/tables/res_extrapol.typ": extrapol_result_table
 #extrapol_result_table
 
@@ -1042,7 +1039,11 @@ Pro projekce do potenciálního budoucího klimatu modely nenaznačují plošný
 #pagebreak(weak: true)
 == _Phyteuma orbiculare_ a _Phyteuma pseudorbiculare_
 
-=== _Phyteuma orbiculare_
+#v(10pt)
+
+V rámci této kapitoly jsou společně prezentovány výsledky pro oba druhy rodu _Phyteuma_. K tomuto uspořádání jsem přistoupil na základě nekonsensuálního přijetí obou druhů odbornou obcí a lepší čitelnosti, jelikož jsou oba druhy diskutovány společně. V rámci prezentace výsledků jsou neprve představeny výsledky pro druh _P. orbiculare_ (@chap:PO_results) a navazují výsledky pro druh _P. pseudorbiculare_ (@chap:PP_results).
+
+=== _Phyteuma orbiculare_ <chap:PO_results>
 
 #heading(level: 4, outlined: false, numbering: none)[Všechny prediktory ‒ 1000 m]
 
@@ -1065,7 +1066,7 @@ Pro projekce do potenciálního budoucího klimatu modely nenaznačují plošný
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Phyteuma orbiculare_ v rozlišení 1000 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
   )
@@ -1102,7 +1103,7 @@ Pro projekce do potenciálního budoucího klimatu modely nenaznačují plošný
   caption: "Projekce pro nejúspěšnější ESM druhu Phyteuma orbiculare v rozlišení 1000 m (Somersovo D: 0,778).",
 )
 
-=== _Phyteuma pseudorbiculare_
+=== _Phyteuma pseudorbiculare_ <chap:PP_results>
 
 #heading(level: 4, outlined: false, numbering: none)[Všechny prediktory ‒ 200 m]
 
@@ -1162,7 +1163,7 @@ Pro projekce do potenciálního budoucího klimatu modely nenaznačují plošný
   caption: "Projekce pro nejúspěšnější ESM druhu Phyteuma pseudorbiculare v rozlišení 200 m (Somersovo D: 0,706).",
 )
 
-=== Společná diskuse obou druhů
+#heading(level: 3, outlined: false, numbering: none)[Společná diskuse druhů _P. orbiculare_ a _P. pseudorbiculare_]
 
 Pro modelování rozšíření druhů _Phyteuma orbiculare_ a _Phyteuma pseudorbiculare_ bylo dostupných nejméně presenčních pozorování ze všech studovaných druhů. V závislosti na prostorovém rozlišení bylo pro _P. orbiculare_ dostupných 21 až 31 presencí a 251 až 570 absencí, zatímco pro _P. pseudorbiculare_ 20 až 22 presencí a 252 až 579 absencí a všechna tato pozorování pocházela z vlastního terénního průzkumu. Navzdory malému počtu pozorování vykazovaly modely obou druhů poměrně dobré diskriminační schopnosti. Somersovo D se v časově extrapolovatelné větvi pohybovalo mezi 0,627 a 0,778 u _P. orbiculare_ a mezi 0,565 a 0,706 u _P. pseudorbiculare_. Zajímavým rozdílem byla závislost výkonnosti na prostorovém rozlišení: zatímco u _P. orbiculare_ bylo ve všech třech modelovacích větvích dosaženo nejvyššího Somersova D při rozlišení 1000 m, u _P. pseudorbiculare_ byly nejúspěšnější modely při rozlišení 200 m. V časově extrapolovatelné větvi však byla výkonnost _P. pseudorbiculare_ při 1000 m velmi podobná (0,694 oproti 0,706). Toto poměrně ostré a konzistetní rozdělení výkonnosti je možné interpretovat dvojím způsobem. V prvním případě by se mohlo jednat o skutečnou ekologickou odpověď druhu na měnící se environmentální faktory, což by znamenalo, že _P. orbiculare_ na základě sebraných dat reaguje spíše na hrubším měřítku, zatímco pro _P. pseudorbiculare_ je jemnější diverzita environmnetálních dat schopná lépe vysvětlit její rozšíření. Na druhou stranu v případě těchto dat se pravděpodobněji jedná o specifické rozložení malého počtu pozorování v prostoru, jehož struktura se vlivem zjemnění měřítka dostatečně nezmění.
 
@@ -1255,9 +1256,7 @@ Odpověď druhu na variabilitu krajinného pokryvu představu o ekologických pr
 
 Zvlášť zajímavý je v kontextu ekologické interpretace opakovaně vysoký příspěvek horninového substrátu. Model jednoznačně hodnotil jako nejvhodnější kategorii 1, která při použité reklasifikaci zahrnuje především karbonátové a další bazické horniny. To dobře odpovídá nálezům druhu na vápencových vysokohorských masivech i popisované stanovištní ekologii @josifovic_4. Na druhou stranu, v literatuře existuje i nález, který obligátní vazbu na karbonáty popírá: #cite(<novak1927ad>, form: "prose") zaznamenal početnou populaci v puklinách serpentinitových skal na severně orientovaném svahu hory Crni vrh nedaleko Zlatiboru v přibližně 870 metrech nad mořem. Tento nález tak, navzdory svému stáří, rozporuje publikovanou vazbu druhu na vápencová bezlesá stanoviště a poukazuje na případnou širší ekologickou amplitudu druhu.
 
-Prostorové projekce současné vhodnosti vymezují především horské masivy centrálních a jihovýchodních Dinarid a navazujících pohoří, zatímco nížiny a většina pobřežních oblastí jsou hodnoceny jako nevhodné. Ostrůvkovité rozložení predikovaných vhodných habitatů je očekávatelné vzhledem k rozložení alpina v horách západního Balkánu a k výše popsaným odpovědím druhu na gradienty prediktorů.
-
-Z časových projekcí je biogeograficky nejzajímavější výrazné rozšíření vhodných podmínek během posledního glaciálního maxima. Na rozdíl od současné predikované distribuce model předpovídá široký spojitý pás vyšší vhodnosti napříč větší částí Dinarid. Vzhledem k velmi silné negativní odpovědi na letní teplotu je pravděpodobným vysvětlením sestup klimaticky vhodných podmínek do nižších poloh a jejich rozšíření mimo dnešní alpinské ostrůvky @holderegger2009discussion @ronikier2023high. Podobné elevační posuny jsou předpokládány také u jiných západobalkánských vysokohorských endemitů. Na příklad u _Cerastium dinaricum_ byly klimatické oscilace spojené s výškovými posuny označeny za jeden z procesů formujících dnešní fragmentovaný areál a studie dalších balkánských alpinských druhů ukazují existenci více horských refugií a dlouhodobě izolovaných evolučních center @kutnjak2014escaping.
+Prostorové projekce současné vhodnosti vymezují především horské masivy centrálních a jihovýchodních Dinarid a navazujících pohoří, zatímco nížiny a většina pobřežních oblastí jsou hodnoceny jako nevhodné. Ostrůvkovité rozložení predikovaných vhodných habitatů je očekávatelné vzhledem k rozložení alpina v horách západního Balkánu a k výše popsaným odpovědím druhu na gradienty prediktorů. Z časových projekcí je biogeograficky nejzajímavější výrazné rozšíření vhodných podmínek během posledního glaciálního maxima. Na rozdíl od současné predikované distribuce model předpovídá široký spojitý pás vyšší vhodnosti napříč větší částí Dinarid. Vzhledem k velmi silné negativní odpovědi na letní teplotu je pravděpodobným vysvětlením sestup klimaticky vhodných podmínek do nižších poloh a jejich rozšíření mimo dnešní alpinské ostrůvky @holderegger2009discussion @ronikier2023high. Podobné elevační posuny jsou předpokládány také u jiných západobalkánských vysokohorských endemitů. Na příklad u _Cerastium dinaricum_ byly klimatické oscilace spojené s výškovými posuny označeny za jeden z procesů formujících dnešní fragmentovaný areál a studie dalších balkánských alpinských druhů ukazují existenci více horských refugií a dlouhodobě izolovaných evolučních center @kutnjak2014escaping.
 
 Opačný obraz přináší projekce do holocenního klimatického optima, při níž predikovaná vhodná stanoviště ze studované oblasti téměř kompletně mizí. Takto silná reakce je dobře slučitelná s prudkým poklesem vhodnosti při vyšších letních a zimních teplotách. Vedle přímého klimatického omezení mohl rovněž důležitou roli hrát rozvoj lesní vegetace a obecný ústup bezlesých stanovišť. Na druhou stranu, v krajině pravděpodobně zůstala i stanoviště otevřená, která umožnila přežívání populací. Rozsah modelovaného ústupu je třeba hodnotit obezřetně navíc kvůli vysokým hodnotám Shape ve většině studovaného území. Tento výsledek naznačuje, že environmentální podmínky HCO jsou vzdáleny environmentálním podmínkám použitým pro trénování modelu a tudíž dochází k větší míře extrapolace odvozených vztahů.
 
@@ -1281,7 +1280,7 @@ Obecně je však významným omezením časových projekcí nemožnost zahrnout 
 
 Výsledky této práce tedy ukazují, že současné relativně podobné rozšíření studovaných druhů může vycházet z několika odlišných mechanismů, které se vzájemně nevylučují. Vedle rozdílných klimatických nároků může být pro dynamiku rozšíření vhodných stanovišť konkrétních druhů zásadní také míra specializace na konkrétní typy mikrostanovišť, jejichž dostupnost a prostorová propojenost se nemusejí měnit souběžně s klimatickou vhodností. Přestože studované druhy v současnosti často obývají stejné horské masivy, mohly se v průběhu pleistocénních klimatických oscilací výrazně lišit v reakci na tyto změny klimatu a právě v kombinací s preferencí konkrétního mikrostanoviště nejsou modely SDM schopné zachytit všechny potenciálně vhodné lokality. Zajímavým rozšířením k prezentovaným projekcím vhodnosti stanovišť by mohlo být propojení modelované dynamiky vhodnosti s poznatky o populační historii jednotlivých druhů. Tyto poznatky by v kombinaci s historickými projekcemi mohly představovat významný krok k lepšímu porozumění procesům, které formovaly současnou diverzitu západobalkánské horské flóry.
 
-== Prostorové měřítko a omezení modelování
+== Metodologická diskuse
 === Počet pozorování a prostorové rozlišení
 
 Vyšší počet presenčních záznamů sám o sobě nezaručoval lepší diskriminační schopnost modelů. Nejvíce presencí bylo k dispozici pro _Gentiana tergestina_, jejíž modely přesto dosahovaly nižších hodnot Somersova D než modely druhů s nižším počtem pozorování.
@@ -1302,11 +1301,13 @@ Dataset CHELSA-TraCE21k ve zmíněné studii vykazoval v horských oblastech nej
 
 Volba klimatického datasetu je tedy kruciální pro důvěryhodné modely současného a rekonstrukci historického rozšíření vhodných stanovišť.
 
+Zajímavé by mohlo být skombinovat data z globálních klimatických modelů s _in situ_ daty, jako jsou různé paleoekologické sondy. Na základě těchto dat by teoreticky bylo možné do jisté míry rekonstruovat složení vegetace a obecně odhadnout charakter. Tato ve své podstatě biotická informace by sice nemohla být použit přímo k projekci odvozených ekologických nároků druhu v prostoru, ale mohla by posloužit ke komparaci projektovaného rozšíření vhodných stanovišť s tehdejší vagetační "realitou".
+
 === Datové podklady a terénní ověření
 
 V současné době je největší limitace datovými podklady, statistiku máme dostatečnou. Prediktorové sady vykazují značnou chybovost, obzvlášť v odlehlých oblastech. Geologické i půdní mapy jsou taky surově interpolované a založené na omezeném počtu pozorování. Nabízenou cestou jsou data z dálkového průzkumu Země, která se výše zmíněným nedostatkům vyhýbají: jsou měřena "přímo" na lokalitě, mají solidní časovou řadu a nadstandardní prostorové rozlišení. Na druhou stranu jsou produkty DPZ hůře ekologicky interpretovatelné a jejich zpracování vyžaduje vyšší nároky na výpočetní výkon.
 
-Ačkoliv využití DPZ jako prediktorů v SDM je v současnosti zkoumáno a dosavadní výsledky ukazují na sporné vylepšení modelů, v jiných oblastech monitoringu přírody a krajiny nastává jejich rozvoj. Příkladem může být efektivní monitorování sucha a požárů,
+Ačkoliv využití DPZ jako prediktorů v SDM je v současnosti zkoumáno a dosavadní výsledky ukazují na sporné vylepšení modelů [[[citace]]], v jiných oblastech monitoringu přírody a krajiny nastává jejich rozvoj. Příkladem může být efektivní monitorování sucha a požárů,
 
 vylepšení výkonu modelu pomocí EO @schwager2021remote
 
@@ -1326,6 +1327,10 @@ ity to the Alps. Stevanovic Div and dist arctalp balkans
 // závěr
 #pagebreak()
 = Závěr
+
+#v(10pt)
+
+Cílem této práce bylo prostřednictvím modelů rozšíření druhů popsat vztahy mezi výskytem 6 západobalkánských horských rostlin a dostupnými environmentálními prediktory a tyto vztahy následně využít k prostorovým projekcím vhodnosti stanovišť v současných, minulých a hypotetických budoucích podmínkách. Napříč studovanými druhy se podařilo shromáždit variabilní množství výskytových dat, která se lišila svým původem a prostorovým rozložením. Výsledky ukazují, že rozšíření studovaných druhů lze do různé míry vysvětlit kombinací zvolených prediktorů, ale výsledky se zásadně liší mezi jednotlivými druhy i velikostmi _grain_. Projekce odvozených vztahů na současné podmínky prostředí ukazují převážně ostrůvkovité rozložení vhodných stanovišť, soustředěné do vyšších poloh západobalkánských pohoří. Projekce do posledního glaciálního maxima naznačují druhově specifické změny prostorového rozložení vhodných podmínek: u některých druhů se projevovalo jejich větší rozšíření i do podhorských oblastí, zatímco u jiných přesun mezi jednotlivými částmi studovaného území, případně docházelo pouze ke kvalitativní změně vhodných stanovišt na stejných loklaitách. Pro období holocénního klimatického optima modely obecně předpovídaly omezení ploch s vyšší vhodností, tyto projekce však byly často spojeny s vyšší mírou environmentální extrapolace. Budoucí projekce napříč druhy převážně naznačují postupné zmenšování a fragmentaci vhodných stanovišť, přičemž intenzita i prostorový průběh těchto změn se mezi druhy liší. Prostorová struktura projekcí byla napříč velikostmi grain pro jeden druh většinou podobná. Výrazné rozdíly mezi druhy i velikostmi grain byly patrné také v predikční výkonnosti jednotlivých modelů. Porovnání prostorových rozlišení nepotvrdilo existenci jednoho obecně optimálního měřítka, jelikož některé druhy byly lépe modelovány v jemnějších a jiné v hrubších zrnech. Metrika Shape zároveň ukázala, že míra opory projekcí v trénovacích datech je v prostoru a mezi časovými řezy různá, poměrně dobrou oporu mají predikce vhodných stanovišť na současných environmentálních podmínkách, zatímco projekce v čase vykazují o výrazně vyšší míru environmentální novosti.
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
 // literatura
