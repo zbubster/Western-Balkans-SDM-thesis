@@ -759,7 +759,7 @@ Skripty využité v rámci této diplomové práce jsou dohledatelné ve veřejn
 
 [[[vytvořit release a odkazovat na něj]]]
 
-== Modelové sady
+== Modelové větve
 #v(5pt)
 
 Pro každý ze šesti studovaných druhů a každé ze čtyř prostorových rozlišení (1000 m, 500 m, 200 m a 100 m) jsem vytvořil tři samostatné varianty ensemble of small models (ESM), které se lišily sadou vstupních prediktorů.
@@ -790,21 +790,19 @@ Všechny modelové sady byly trénovány na stejném základním souboru pozorov
 #import "typst/tables/res_observ.typ": observ_table
 #observ_table
 
-// zde pokračovat
-
-V navazujících třech souhrnných tabulkách uvádím kompletní výsledky pro jednotlivé druhy v rámci všech tří modelovacích větvích. Každá tabulka představuje pro danou modelovací větev napříč druhy a prostorovými rozlišeními (i) prediktory, na nichž byl daný model trénován, (ii) počty fitovaných a (iii) ponechaných bivariátních modelů a (iv) výsledné Somersovo D. V rámci navazujících druhově specifických výsledků prezentuji výsledky pro Pro mapové projekce prezentované v rámci tohoto textu jsem v každé větvi a u každého druhu vybral rozlišení s nejvyšším Somersovým D. Další projekce, křivky odpovědí a podrobné výstupy metriky Shape jsou součástí druhových příloh.
+V navazujících třech souhrnných tabulkách uvádím kompletní výsledky pro jednotlivé druhy v rámci všech tří modelovacích větvích. Každá tabulka představuje pro danou modelovací větev napříč druhy a prostorovými rozlišeními (i) prediktory, na nichž byl daný model trénován, (ii) počty fitovaných a (iii) ponechaných bivariátních modelů a (iv) výsledné Somersovo D. V rámci navazujících druhově specifických výsledků prezentuji výsledky pro jednotlivé modely v rozlišení s nejvyšším výsledným Somersovým D. Všechny ostatní výsledky jednotlivých modelovacích větví, včetně modelů s nižším než nejvyšším Somersovým D a podrobnými výstupy metriky Shape, jsou uvedeny v druhově specifických přílohách.
 
 #heading(level: 3, outlined: false, numbering: none)[Modely na extrapolovatelných prediktorech]
 
-Modely na časově extrapolovatelných prediktorech (@tab:extrapol_result_table) umožňují porovnat současnou vhodnost stanovišť s projekcemi pro poslední glaciální maximum, holocenní klimatické optimum a období 2041–2070 a 2071–2100 podle scénářů SSP1-2.6, SSP3-7.0 a SSP5-8.5.
+Modely na časově extrapolovatelných prediktorech (@tab:extrapol_result_table) umožňují porovnat současnou vhodnost stanovišť s projekcemi pro poslední glaciální maximum, holocenní klimatické optimum a období 2041–2070 a 2071–2100 podle scénářů SSP1-2.6, SSP3-7.0 a SSP5-8.5. Pro jednotlivé druhy následně prezentuji model v rozlišení s nejvyšším Somersovým D, konkrétně projekci odvozených vztahů na současných podmínkách, projekci do LGM, projekci do HCO a dvě trojice projekcí do budoucnosti: pro dva časové řezy (2041–2070 a 2071–2100) projekce podle tří scénářů SSP, které vznikly průměrováním pěti projekcí založených na různých klimatických modelech (earth system models).
 
 #heading(level: 3, outlined: false, numbering: none)[Modely na všech prediktorech]
 
-Do výběru prediktorů podle kolinearity vstupovaly v této větvi také půdní proměnné a krajinný pokryv (@tab:noextrapol_all_result_table). Projekci současné vhodnosti stanovišť doplňují křivky odpovědí a mapa metriky Shape, která vyjadřuje míru odlišnosti podmínek v oblasti projekce od podmínek zastoupených v trénovacích datech.
+V rámci této modelovací větve nedocházelo k časové projekci odvozených vztahů, což mi umožnilo využít i prediktory, jejichž přenos v čase je nemožný, nebo problematický. Do výběru prediktorů podle kolinearity tudíž vstupovaly v této větvi také půdní proměnné a krajinný pokryv (@tab:noextrapol_all_result_table). V rámci druhových podkapitol opět prezentuji model v rozlišení s nejvyšším Somersovým D. Projekci současné vhodnosti stanovišť doplňují křivky odpovědí druhu na gradient prediktoru a projekce metriky Shape, která vyjadřuje míru odlišnosti podmínek v oblasti projekce od podmínek zastoupených v trénovacích datech.
 
 #heading(level: 3, outlined: false, numbering: none)[Modely na společných prediktorech]
 
-Pro každý druh byla napříč rozlišeními použita stejná sada prediktorů (@tab:noextrapol_common_result_table). Vliv prostorového rozlišení lze proto porovnat na relativních příspěvcích prediktorů, rozložení predikovaných hodnot pro presence a absence a na křivkách odpovědí.
+V této modelovací větvi byla pro daný druh využita stejné sada prediktorů napříč všemi rozlišeními modelů (@tab:noextrapol_common_result_table). U jednoho druhu tedy dochází mezi modely ke změnám v počtu platných pozorování a částečně i ke změně informace doručené prediktory (platí u prediktorů s jemným rozlišením originálních dat). Vliv prostorového rozlišení lze proto porovnat na relativních příspěvcích prediktorů, výkonnosti modelů prezentované jako predikce pro skutečné presence a absence a na křivkách odpovědí.
 
 #import "typst/tables/res_extrapol.typ": extrapol_result_table
 #extrapol_result_table
@@ -817,6 +815,8 @@ Pro každý druh byla napříč rozlišeními použita stejná sada prediktorů 
 
 #pagebreak(weak: true)
 == _Gentiana dinarica_
+
+Pro prezentaci výsledků modelování druhu Gentiana dinarica jsem v rámci větve na všech prediktorech vybral ESM v prostorovém rozlišení 1000 m a v rámci větve na extrapolovatelných prediktorech ESM v rozlišení 500 m. Podrobné výstupy všech vytvořených modelů, včetně prostorových projekcí a bivariátních grafů metriky Shape, uvádím v druhové příloze (append_GD.pdf).
 
 #heading(level: 3, outlined: false, numbering: none)[Všechny prediktory ‒ 1000 m]
 
@@ -839,7 +839,7 @@ Pro každý druh byla napříč rozlišeními použita stejná sada prediktorů 
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Gentiana dinarica_ v rozlišení 1000 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
   )
@@ -892,6 +892,8 @@ Budoucí projekce shodně naznačovaly postupné omezování a fragmentaci vhodn
 #pagebreak(weak: true)
 == _Gentiana tergestina_
 
+Pro prezentaci výsledků modelování druhu Gentiana tergestina jsem v rámci větve na všech prediktorech i větve na extrapolovatelných prediktorech vybral ESM v prostorovém rozlišení 200 m. Podrobné výstupy všech vytvořených modelů, včetně prostorových projekcí a bivariátních grafů metriky Shape, uvádím v druhové příloze (append_GT.pdf).
+
 #heading(level: 3, outlined: false, numbering: none)[Všechny prediktory ‒ 200 m]
 
 #figure(
@@ -913,7 +915,7 @@ Budoucí projekce shodně naznačovaly postupné omezování a fragmentaci vhodn
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Gentiana tergestina_ v rozlišení 200 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
   )
@@ -963,6 +965,8 @@ Ačkoli je interpretovatelnost prostorových projekcí nejistá, vykazovaly podo
 #pagebreak(weak: true)
 == _Primula kitaibeliana_
 
+Pro prezentaci výsledků modelování druhu Primula kitaibeliana jsem v rámci větve na všech prediktorech i větve na extrapolovatelných prediktorech vybral ESM v prostorovém rozlišení 200 m. Podrobné výstupy všech vytvořených modelů, včetně prostorových projekcí a bivariátních grafů metriky Shape, uvádím v druhové příloze (append_PK.pdf).
+
 #heading(level: 3, outlined: false, numbering: none)[Všechny prediktory ‒ 200 m]
 
 #figure(
@@ -984,7 +988,7 @@ Ačkoli je interpretovatelnost prostorových projekcí nejistá, vykazovaly podo
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Primul kitaibeliana_ v rozlišení 200 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
   )
@@ -1191,6 +1195,8 @@ Podobnosti i dílčí rozdíly ve výsledných ekologických nárocích obou dru
 #pagebreak(weak: true)
 == _Saxifraga blavii_
 
+Pro prezentaci výsledků modelování druhu Saxifraga blavii jsem v rámci větve na všech prediktorech i větve na extrapolovatelných prediktorech vybral ESM v prostorovém rozlišení 1000 m. Podrobné výstupy všech vytvořených modelů, včetně prostorových projekcí a bivariátních grafů metriky Shape, uvádím v druhové příloze (append_SB.pdf).
+
 #heading(level: 3, outlined: false, numbering: none)[Všechny prediktory ‒ 1000 m]
 
 #figure(
@@ -1212,7 +1218,7 @@ Podobnosti i dílčí rozdíly ve výsledných ekologických nárocích obou dru
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Saxifraga blavii_ v rozlišení 1000 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
   )
