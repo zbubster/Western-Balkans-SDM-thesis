@@ -75,7 +75,7 @@
 #align(center)[
   Studijní program:
   #v(-1mm)
-  Botanika ‒ Geobotanika
+  Botanika ‒ Geobotanika
 ]
 
 #v(10mm)
@@ -112,7 +112,7 @@
   #supervisor
 ]
 
-#v(1fr)
+#v(0.5fr)
 
 #align(center)[Praha, 2026]
 
@@ -122,28 +122,58 @@
 // prohlaseni, podekovani
 
 #pagebreak()
+
+#v(10pt)
+
 #heading(level: 1, numbering: none, outlined: false)[Prohlášení]
-[[[prohlaseni]]]
-//Prohlašuji, že jsem tuto diplomovou práci vypracoval samostatně, že jsem řádně citoval všechny použité prameny a literaturu a že práce nebyla využita k získání jiného nebo stejného titulu.
 
-#v(16mm)
+#v(10pt)
 
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 20mm,
-  [V Praze dne #datum],
-  [#align(right)[
-    ........................................
-    #v(1mm)
-    Jakub Rataj
-  ]],
+#align(
+  left,
+)[
+  #block(
+    width: 90%,
+  )[
+    Prohlašuji, že jsem tuto diplomovou práci vypracoval samostatně, že jsem uvedl a řádně citoval všechny použité prameny a že práce nebyla využita k získání jiného nebo stejného titulu.
+  ]
+]
+
+#v(10pt)
+
+#block(
+  [
+    V Praze dne #datum
+  ]
 )
 
-#v(20mm)
+#block(
+      width: 90%,
+    )[
+      #align(
+        right,
+        [
+          Jakub Rataj
+        ]
+      )
+    ]
+
+
+#v(300pt)
 
 #heading(level: 1, numbering: none, outlined: false)[Poděkování]
-[[[podekovani]]]
 
+#v(10pt)
+
+#align(
+  left,
+)[
+  #block(
+    width: 90%,
+  )[
+    Na tomto místě bych rád poděkoval všem, kteří mě během psaní této práce a během celého studia podporovali. V první řadě patří vděk mému školiteli Honzovi za neutuchající podporu a trpělivost, díky nimž mohla tato práce vzniknout, za všechny vzpomínky z terénu i za četné vhledy a poznámky, které tuto práci posouvaly dál. Veliké díky patří také mé rodině, která nade mnou nezlomila hůl a trpělivě mě podporovala, a přátelům, kteří byli vždy poblíž, když má frustrace přerůstala únosnou mez. V neposlední řadě bych rád poděkoval celému pedagogickému sboru a studenstvu Katedry za četné připomínky k podobě práce, především však za přátelskou atmosféru, která se nesla celým studiem.
+  ]
+]
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
 // abstrakty
