@@ -75,7 +75,7 @@
 #align(center)[
   Studijní program:
   #v(-1mm)
-  Botanika ‒ Geobotanika
+  Botanika ‒ Geobotanika
 ]
 
 #v(10mm)
@@ -112,7 +112,7 @@
   #supervisor
 ]
 
-#v(1fr)
+#v(0.5fr)
 
 #align(center)[Praha, 2026]
 
@@ -122,28 +122,58 @@
 // prohlaseni, podekovani
 
 #pagebreak()
+
+#v(10pt)
+
 #heading(level: 1, numbering: none, outlined: false)[Prohlášení]
-[[[prohlaseni]]]
-//Prohlašuji, že jsem tuto diplomovou práci vypracoval samostatně, že jsem řádně citoval všechny použité prameny a literaturu a že práce nebyla využita k získání jiného nebo stejného titulu.
 
-#v(16mm)
+#v(10pt)
 
-#grid(
-  columns: (1fr, 1fr),
-  gutter: 20mm,
-  [V Praze dne #datum],
-  [#align(right)[
-    ........................................
-    #v(1mm)
-    Jakub Rataj
-  ]],
+#align(
+  left,
+)[
+  #block(
+    width: 90%,
+  )[
+    Prohlašuji, že jsem tuto diplomovou práci vypracoval samostatně, že jsem uvedl a řádně citoval všechny použité prameny a že práce nebyla využita k získání jiného nebo stejného titulu.
+  ]
+]
+
+#v(10pt)
+
+#block(
+  [
+    V Praze dne #datum
+  ]
 )
 
-#v(20mm)
+#block(
+      width: 90%,
+    )[
+      #align(
+        right,
+        [
+          Jakub Rataj
+        ]
+      )
+    ]
+
+
+#v(300pt)
 
 #heading(level: 1, numbering: none, outlined: false)[Poděkování]
-[[[podekovani]]]
 
+#v(10pt)
+
+#align(
+  left,
+)[
+  #block(
+    width: 90%,
+  )[
+    Na tomto místě bych rád poděkoval všem, kteří mě během psaní této práce a během celého studia podporovali. V první řadě patří vděk mému školiteli Honzovi za neutuchající podporu a trpělivost, díky nimž mohla tato práce vzniknout, za všechny vzpomínky z terénu i za četné vhledy a poznámky, které tuto práci posouvaly dál. Veliké díky patří také mé rodině, která nade mnou nezlomila hůl a trpělivě mě podporovala, a přátelům, kteří byli vždy poblíž, když má frustrace přerůstala únosnou mez. V neposlední řadě bych rád poděkoval celému pedagogickému sboru a studenstvu Katedry za četné připomínky k podobě práce, především však za přátelskou atmosféru, která se nesla celým studiem.
+  ]
+]
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
 // abstrakty
@@ -346,7 +376,7 @@ Do modelů SDM vstupují dva základní typy dat (viz @fig:schema_sdm*(a)*). Prv
 
 Před samotným modelováním je vždy nutné učinit několik zásadních rozhodnutí, která silně ovlivňují výstupy modelů i jejich interpretaci. Jedním z nich je volba prostorového měřítka, tedy velikosti základní prostorové jednotky analýzy, tzv. _grain_. Vhodně zvolené měřítko musí odpovídat přesnosti lokalizace výskytových záznamů, prostorovému rozlišení prediktorů a škále, na níž daný organismus na konkrétní faktory prostředí reaguje @levin1992problem. Zatímco klima obvykle vymezuje rozšíření na širších měřítkách, topografie, vegetační struktura nebo půdní faktory mohou určovat vhodnost stanoviště na podstatně jemnější úrovni. Změna měřítka modelu tak může měnit zachycenou variabilitu prostředí, tvar odhadovaných vztahů i celkovou predikční výkonnost modelu @moudry2023scale.
 
-Dalším ze zásadních rozhodnutí je výběr prediktorů, který by měl vycházet z předem formulované ekologické hypotézy. V tomto kontextu je důležité uvědomnění, jak jednotlivé faktory prostředí působí na přežívání populací daného druhu. Nepřímé prediktory, jako jsou nadmořská výška nebo poloha ve svahu, mohou sice být v modelu velmi úspěšné, ale jejich konkrétní biologický význam může být jenom složitě interpretovatelný. Naopak přímé prediktory, reprezentující faktory prostředí s biologicky vysvětlitelným vlivem (např. dostupnost vody, _growing degree days_, limitující teploty), jsou většinou hůře dostupné v kontinuálním pokrytí prostoru, avšak poskytují lepší interpretovatelnost @guisan2000predictive. Volba prediktorů by tedy měla být podmíněna několika souběžnými kritérii: (i) účelu modelování, tedy zda jde o co nejvěrohodnější vystižení současného stavu a prostorovou predikci vhodnosti habitatů, či o přenositelnost modelu do jiných environmentálních podmínek a osvětlení rozdílů mezi současným versus minulým/budoucím rozšířením @merow2014we, pak (ii) jak působí jednotlivé prediktory na rozšíření druhu a jakým způsobem interpretovat odvozené vztahy, aby nedocházelo ke kořistění ekologie @houlahan2017priority a (iii) v neposlední řadě jaké jsou statistické vztahy mezi prediktory. V závislosti na účelu modelování tak může být upřednostněna buď predikční výkonnost, či ekologická interpretovatelnost odvozených vztahů. V této práci jsou sledovány oba cíle: vedle tvorby prostorových projekcí potenciálně vhodných stanovišť je pozornost věnována také vztahům mezi výskytem studovaných druhů a jednotlivými environmentálními prediktory. Pro časové projekce je navíc důležitá přenositelnost těchto vztahů do jiných časových rámců a tím pádem i přenositelnost těchto prediktorů.
+Dalším ze zásadních rozhodnutí je výběr prediktorů, který by měl vycházet z předem formulované ekologické hypotézy. V tomto kontextu je důležité uvědomnění, jak jednotlivé faktory prostředí působí na přežívání populací daného druhu. Nepřímé prediktory, jako jsou nadmořská výška nebo poloha ve svahu, mohou sice být v modelu velmi úspěšné, ale jejich konkrétní biologický význam může být jenom složitě interpretovatelný. Naopak přímé prediktory, reprezentující faktory prostředí s biologicky vysvětlitelným vlivem (např. dostupnost vody, _growing degree days_, limitující teploty), jsou většinou hůře dostupné v kontinuálním pokrytí prostoru, avšak poskytují lepší interpretovatelnost @guisan2000predictive @austin2002spatial. Volba prediktorů by tedy měla být podmíněna několika souběžnými kritérii: (i) účelu modelování, tedy zda jde o co nejvěrohodnější vystižení současného stavu a prostorovou predikci vhodnosti habitatů, či o přenositelnost modelu do jiných environmentálních podmínek a osvětlení rozdílů mezi současným versus minulým/budoucím rozšířením @merow2014we, pak (ii) jak působí jednotlivé prediktory na rozšíření druhu a jakým způsobem interpretovat odvozené vztahy, aby nedocházelo ke kořistění ekologie @houlahan2017priority a (iii) v neposlední řadě jaké jsou statistické vztahy mezi prediktory. V závislosti na účelu modelování tak může být upřednostněna buď predikční výkonnost, či ekologická interpretovatelnost odvozených vztahů. V této práci jsou sledovány oba cíle: vedle tvorby prostorových projekcí potenciálně vhodných stanovišť je pozornost věnována také vztahům mezi výskytem studovaných druhů a jednotlivými environmentálními prediktory. Pro časové projekce je navíc důležitá přenositelnost těchto vztahů do jiných časových rámců a tím pádem i přenositelnost těchto prediktorů.
 
 == Dosavadní využití SDM v alpinském prostředí
 
@@ -378,15 +408,15 @@ Stejná prostorová heterogenita, která činí horské oblasti zajímavými z h
 
 Změna zrnitosti navíc neovlivňuje pouze prostorové vykreslení výsledku, ale také samotné vztahy odhadované modelem. Ve studii postavené na modelování virtuálních druhů s předem známými křivkami odpovědí dosahovaly modely nejlepších výsledků zpravidla při rozlišení odpovídajícím měřítku, na němž byl vztah definován. S rostoucí velikostí buněk se měnila relativní důležitost prediktorů, význam nadmořské výšky rostl, zatímco význam orientace svahu klesal. Modely na hrubších měřítcích než na kterých probíhal "skutečný" vztah druhu k prostředí současně výrazně nadhodnocovaly rozlohu vhodného prostředí, v krajním případě téměř čtrnáctinásobně. Tyto výsledky ukazují, že modely postavené na hrubých škálách (a tím pádem na homogenizovanějším prostředí) a s přijatelnou diskriminační schopností nemusí správně zachycovat prostorový rozsah ani strukturu a tvar ekologických vztahů @connor2018effects.
 
-Z toho však nevyplývá, že nejjemnější dostupné rozlišení je vždy nejvhodnější. Je třeba rozlišovat mezi nominální velikostí rastrové buňky a skutečným prostorovým informačním obsahem prediktoru. Řada globálních klimatických a půdních vrstev nepředstavuje přímé měření v každé buňce, ale prostorový model vytvořený interpolací určitého počtu bodových měření za pomoci topografie a dalších kovariát (např. #cite(<chelsa_bioclim_model>, form: "prose")). Jejich přesnost je přímo ovlivněna hustotou a rozmístěním měřicích stanic, použitou interpolační metodou a schopností modelu zachytit lokální podmínky. V členitém horském terénu navíc standardní meteorologická měření často nereprezentují mikroklima skutečně působící na rostliny @guisan2000predictive. Převzorkování takové vrstvy do jemnějšího rastru ‒ na příklad jak jsem provedl v této práci ‒ nevytváří novou informaci, ale pouze prostorově zjemňuje již modelovaný odhad. Naproti tomu data dálkového průzkumu Země, letecké snímkování nebo LiDAR poskytují relativně přesné měření zemského povrchu, z něhož lze v jemném rozlišení odvodit proměnné typu digitální model reliéfu, strukturu vegetace, spektrální indexy či krajinný pokryv @leitao2019improving @schwager2021remote. V kontextu měřítka ‒ _grainu_ ‒ studie je také nutné uvažovat přesnost a prostorové rozlišení výskytových dat. Výsledky studií naznačují, že u druhů vázaných na vzácná nebo maloplošná stanoviště je vhodné upřednostnit jemnější prediktory i tehdy, jsou-li výskytová data dostupná v hrubším rozlišení, zatímco u druhů asociovaných s široce rozšířenými podmínkami mohou být dostačující i prediktory hrubší @simova2019fine. Dopady změny rozlišení je vhodné posuzovat _apriori_ pomocí prostorové autokorelace, případně podle měnícího se zastoupení úrovní faktorových prediktorů. Další cestou je zohlednění většího množství rozlišení v jednom modelu, což může zachytit působení různorodých procesů na odlišných prostorových škálách. Na druhou stranu pozorované zvýšení predikční výkonnosti víceškálových modelů bývá zpravidla pouze mírné a užitečných výsledků lze dosáhnout i pomocí modelu v jediném měřítku @moudry2023scale.
+Z toho však nevyplývá, že nejjemnější dostupné rozlišení je vždy nejvhodnější. Je třeba rozlišovat mezi nominální velikostí rastrové buňky a skutečným prostorovým informačním obsahem prediktoru. Řada globálních klimatických a půdních vrstev nepředstavuje přímé měření v každé buňce, ale prostorový model vytvořený interpolací určitého počtu bodových měření za pomoci topografie a dalších kovariát (např. #cite(<chelsa_bioclim_model>, form: "prose")). Jejich přesnost je přímo ovlivněna hustotou a rozmístěním měřicích stanic, použitou interpolační metodou a schopností modelu zachytit lokální podmínky. V členitém horském terénu navíc standardní meteorologická měření často nereprezentují mikroklima skutečně působící na rostliny @guisan2000predictive. Převzorkování takové vrstvy do jemnějšího rastru ‒ na příklad jak jsem provedl v této práci ‒ nevytváří novou informaci, ale pouze prostorově zjemňuje již modelovaný odhad. Naproti tomu data dálkového průzkumu Země, letecké snímkování nebo LiDAR poskytují relativně přesné měření zemského povrchu, z něhož lze v jemném rozlišení odvodit proměnné typu digitální model reliéfu, strukturu vegetace, spektrální indexy či krajinný pokryv @leitao2019improving @schwager2021remote. V kontextu měřítka ‒ _grainu_ ‒ studie je také nutné uvažovat přesnost a prostorové rozlišení výskytových dat. Výsledky studií naznačují, že u druhů vázaných na vzácná nebo maloplošná stanoviště je vhodné upřednostnit jemnější prediktory i tehdy, jsou-li výskytová data dostupná v hrubším rozlišení, zatímco u druhů asociovaných s široce rozšířenými podmínkami mohou být dostačující i prediktory hrubší @simova2019fine. Dopady změny rozlišení je vhodné posuzovat _apriori_ pomocí prostorové autokorelace, případně podle měnícího se zastoupení úrovní faktorových prediktorů. Další cestou je zohlednění většího množství rozlišení v jednom modelu, což může zachytit působení různorodých procesů na odlišných prostorových škálách @lomba_2010. Na druhou stranu pozorované zvýšení predikční výkonnosti víceškálových modelů bývá zpravidla pouze mírné a užitečných výsledků lze dosáhnout i pomocí modelu v jediném měřítku @moudry2023scale.
 
 === Výskytová data
 
 #v(7pt)
 
-Pro studium areálů alpinských rostlin je dalším významným omezením dostupnost kvalitních výskytových dat. Velká část alpinských endemitů má přirozeně malý areál a malý počet populací, přičemž jejich stanoviště bývají izolovaná a obtížně přístupná [[[]]]. Datové soubory jsou proto často tvořeny malým počtem přesně zaměřených terénních pozorování doplněných herbářovými nebo databázovými záznamy. Tyto zdroje mohou být nerovnoměrně rozmístěné ‒ soustředěné v blízkosti cest a známých botanických lokalit ‒ a mohou obsahovat rozdílnou polohovou nebo taxonomickou přesnost. V západobalkánských horách je tento problém zvlášť relevantní, jelikož jsou v důsledku historického vývoje obecně méně navštěvované odbornou obcí [[[gbif??]]].
+Pro studium areálů alpinských rostlin je dalším významným omezením dostupnost kvalitních výskytových dat. Velká část alpinských endemitů má přirozeně malý areál a malý počet populací, přičemž jejich stanoviště bývají izolovaná a obtížně přístupná @rahbek_2019_MGH. Datové soubory jsou proto často tvořeny malým počtem přesně zaměřených terénních pozorování doplněných herbářovými nebo databázovými záznamy. Tyto zdroje mohou být nerovnoměrně rozmístěné ‒ soustředěné v blízkosti cest a známých botanických lokalit ‒ a mohou obsahovat rozdílnou polohovou nebo taxonomickou přesnost @kadmon2004roadsidebias. V západobalkánských horách je tento problém zvlášť relevantní, jelikož jsou v důsledku historického vývoje obecně méně navštěvované odbornou obcí @uotila2017fifty.
 
-Malá velikost vzorku zvyšuje nejistotu parametrů a citlivost modelu na jednotlivá pozorování. Na příklad #cite(<wisz2008effects>, form: "prose") při porovnání dvanácti modelovacích metod zjistili, že s klesajícím počtem pozorování klesala průměrná predikční výkonnost a rostla variabilita výsledků mezi druhy a algoritmy. Výsledky modelů s počtem pozorování $"< 30"$ neposkytovaly u žádného z testovaných algoritmů konzistentní výsledky, přičemž problém se zesiloval s rostoucím počtem prediktorů. Autoři tento trend vysvětlují jako nemožnost omezeného souboru pozorování dostatečně reprezentovat odpověď druhu na prostředí. Jednou z možností, jak snížit riziko spojené s modelováním na malém souboru observačních dat, je kalibrování velkého množství jednoduchých modelů s pouze několika prediktory a následné vážené spojení jejich predikcí @lomba_2010.
+Malá velikost vzorku zvyšuje nejistotu parametrů a citlivost modelu na jednotlivá pozorování. Na příklad #cite(<wisz2008effects>, form: "prose") při porovnání dvanácti modelovacích metod zjistili, že s klesajícím počtem pozorování klesala průměrná predikční výkonnost a rostla variabilita výsledků mezi druhy a algoritmy. Výsledky modelů s počtem pozorování $"< 30"$ neposkytovaly u žádného z testovaných algoritmů konzistentní výsledky, přičemž problém se zesiloval s rostoucím počtem prediktorů. Autoři tento trend vysvětlují jako nemožnost omezeného souboru pozorování dostatečně reprezentovat odpověď druhu na prostředí. Jednou z možností, jak snížit riziko spojené s modelováním na malém souboru observačních dat, je kalibrování velkého množství jednoduchých modelů s pouze několika prediktory a následné vážené spojení jejich predikcí @lomba_2010 @breiner_2015.
 
 Spolehlivost SDM v alpinském prostředí je tedy výsledkem společného působení ekologického měřítka studovaného druhu, velikosti _grain_ a kvality environmentálních prediktorů a přesnosti i reprezentativnosti výskytových dat. Jemné rozlišení může zachytit lokální gradienty a mikrorefugia, ale pouze tehdy, pokud mu odpovídá skutečný informační obsah vstupních prediktorových vrstev. Rozsah a kvalita souboru observačních dat zase přímo ovlivňuje, do jaké míry lze pomocí modelu popsat chování druhu na gradientech prostředí a jaká ze statistických technik je pro daná data nejvhodnější.
 
@@ -506,14 +536,14 @@ V rámci této práce byla využita pozorování druhů získaná ze dvou hlavn�
 + terénní práce provedené za účelem sběru dat pro modelování rozšíření vhodných stanovišť
 + data z _Flora Croatica Database_ @flora_croatica_database.
 
-==== Terénní sběr dat
+==== Terénní sběr dat <chap:terrain_occur>
 #v(5pt)
 Terénní sběr výskytových dat probíhal na předem vybraných lokalitách, u nichž jsem na základě nadmořské výšky a charakteru prostředí předpokládal zastoupení alpinské vegetace. Průzkum jsem směřoval především do horských oblastí nad 1700 metrů nad mořem. Jednotlivé trasy terénního průzkumu jsem vedl směrem k vrcholovým partiím a tak, aby co nejlépe pokrývaly variabilitu stanovištních podmínek, ideálně v severo-jižní orientaci.
 Při pohybu v terénu jsem využíval zejména značené cesty, které umožňovaly lepší průchodnost terénem. Terénní práce probíhaly v letech 2020 ‒ 2023.
 
 Během průzkumu jsem zaznamenával presenční body nalezených fokálních druhů a v případě, že se studované druhy podél trasy nevyskytovaly, také body absenční. Polohu jednotlivých záznamů jsem určoval pomocí GPS/*v mobilním zařízení v aplikaci QField*/ v souřadnicovém systému WGS 84 (EPSG:4326). U každého záznamu jsem kromě polohy zaznamenával identifikátor nálezu, název druhu, stručný popis lokality a datum sběru. V okolí přibližně 30 m od každého nálezu jsem kontroloval přítomnost dalších fokálních druhů a při jejich nalezení jsem pro ně zaznamenával samostatné presenční body. V úsecích, kde druh souvisle pokrýval delší část trasy, jsem body zapisoval přibližně po 100 m.
 
-==== Příprava výskytových dat
+==== Příprava výskytových dat <chap:get_occur_ready>
 #v(5pt)
 
 Výskytová data jsem před modelováním převedl do jednotné podoby a připravil samostatně pro jednotlivé modelované druhy. V prvním kroku jsem sjednotil názvy taxonů a odstranil nekonzistence vzniklé při zápisu terénních dat, jako na příklad překlepy a observační body s evidentně chybným prostorovým zaměřením. Pro každý fokální druh jsem následně vytvořil samostatnou vrstvu obsahující všechny dostupné presence a absence, přičemž za absence daného druhu jsem považoval globální absence (žádný z fokálních druhů se na lokalitě nevyskytuje) a presence jiných druhů (na lokalitě se vyskytuje druh X → absence pro všechny ostatní druhy). Terénní data druhů _Gentiana tergestina_ a _Primula kitaibeliana_ jsem rozšířil o externí nálezové záznamy z _Flora Croatica Database_ @flora_croatica_database, které nesly pouze informaci o přítomnosti. Tyto záznamy jsem proto do dat zahrnul až později a výhradně jako presence. Z databáze jsem vybral pouze pozorování georeferencovaná podle GPS.
@@ -526,7 +556,7 @@ V dalším kroku jsem jednotlivým pozorováním přiřadil váhy, abych vyrovna
 
 #v(5pt)
 
-Pro hodnocení výkonu modelů jsem připravil prostorově oddělené cross-validační soubory výskytových dat (také _CV foldy_). Tento proces jsem provedl pro každou kombinaci druhu a prostorového rozlišení samostatně. Cílem tohoto dělení bylo omezit prostorovou autokorelaci výskytových dat a zamezit tak nadhodnocení predikční úspěšnosti. @dormann_2007 @bahn_2013 @roberts_2016 Nejprve jsem pomocí funkce _cv_spatial_autocor_ z balíčku _blockCV_ @blockCV odhadnul prostorovou autokorelaci výskytových dat. Na základě vypočteného dosahu jsem stanovil velikost prostorových bloků. Tyto bloky jsem následně přiřadil do cross-validačních foldů pomocí iterativního náhodného rozdělování tak, aby počet výskytových záznamů byl mezi foldy co nejvíce vyvážen. Druhou důležitou podmínkou bylo, aby v každém foldu byly pro daný druh jak presenční, tak absenční záznamy. Aby byly obě podmínky vyváženosti splněny, optimalizoval jsem konečný počet cross-validačních foldů pro každý druh zvlášť.
+Pro hodnocení výkonu modelů jsem připravil prostorově oddělené cross-validační soubory výskytových dat (také _CV foldy_). Tento proces jsem provedl pro každou kombinaci druhu a prostorového rozlišení samostatně. Cílem tohoto dělení bylo omezit prostorovou autokorelaci výskytových dat a zamezit tak nadhodnocení predikční úspěšnosti. @dormann_2007 @bahn_2013 @roberts_2016 Nejprve jsem pomocí funkce _cv_spatial_autocor_ z balíčku _blockCV_ @blockCV odhadnul prostorovou autokorelaci výskytových dat. Na základě vypočteného dosahu jsem stanovil velikost prostorových bloků. Tyto bloky jsem následně přiřadil do cross-validačních foldů pomocí iterativního náhodného rozdělování tak, aby počet výskytových záznamů byl mezi foldy co nejvíce vyvážen. Druhou důležitou podmínkou bylo, aby v každém foldu byly pro daný druh jak presenční, tak absenční záznamy. Aby byly obě podmínky vyváženosti splněny, optimalizoval jsem konečný počet CV foldů pro každý druh zvlášť.
 
 === Prediktory <chap:preds_methods>
 #v(5pt)
@@ -682,7 +712,7 @@ $
 
 kde $w_"efektivní"$ vyjadřuje intenzitu příspěvku bivariátního modelu do celkového ESM, $w_"bivariátní model"$ vyjadřuje váhu daného bivariátního modelu mezi všemi ostatními bivariátními modely stejného algoritmu a $w_"mateřský algo-ESM"$ vyjadřuje váhu celého algoritmu.
 
-Finální predikční výkonnost celého ensemble modelu jsem vyjádřil pomocí jediné hodnoty Somersova D. Tuto souhrnnou hodnotu jsem vypočítal během jednotlivých cross validačních kroků z (i) projekce vážených predikcí bivariátních modelů na testovací část datového souboru v rámci jednoho algoritmu a (ii) projekce vážených predikcí jednotlivých algoritmických ESM na testovací část datového souboru. Tím jsem získal dvojitě váženou predikci pro každý jeden testovací bod a po proběhnutí procesu na všech cross validačních souborech jsem tyto predikce spojil do jednoho vektoru, na němž jsem spočítal finální Somersovo D pro celý model @breiner_2015.
+Finální predikční výkonnost celého ensemble modelu jsem vyjádřil pomocí jediné hodnoty Somersova D. Tuto souhrnnou hodnotu jsem vypočítal během jednotlivých cross-validačních kroků z (i) projekce vážených predikcí bivariátních modelů na testovací část datového souboru v rámci jednoho algoritmu a (ii) projekce vážených predikcí jednotlivých algoritmických ESM na testovací část datového souboru. Tím jsem získal dvojitě váženou predikci pro každý jeden testovací bod a po proběhnutí procesu na všech CV foldech jsem tyto predikce spojil do jednoho vektoru, na němž jsem spočítal finální Somersovo D pro celý model @breiner_2015.
 
 #figure(
   image("obj/pic/ESM_schema.png", height: 90%),
@@ -759,7 +789,7 @@ Skripty využité v rámci této diplomové práce jsou dohledatelné ve veřejn
 
 [[[vytvořit release a odkazovat na něj]]]
 
-== Modelové sady
+== Modelové větve
 #v(5pt)
 
 Pro každý ze šesti studovaných druhů a každé ze čtyř prostorových rozlišení (1000 m, 500 m, 200 m a 100 m) jsem vytvořil tři samostatné varianty ensemble of small models (ESM), které se lišily sadou vstupních prediktorů.
@@ -773,15 +803,16 @@ Pro každý ze šesti studovaných druhů a každé ze čtyř prostorových rozl
 Napříč všemi druhy a rozlišeními jsem tedy celkem vytvořil 72 finálních ESM, ze kterých vzniklo 72 projekcí současné vhodnosti stanovišť, 36 historických projekcí a 540 budoucích projekcí (tyto jsem však zprůměroval přes klimatické modely do 108 projekcí budoucích environmentálních podmínek). Celkem tedy v rámci této práce prezentuji 216 projekcí.
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
-// výsledky
+
+// výsledky a diskuse
 #pagebreak()
-= Výsledky
+= Výsledky a diskuse
+== Souhrnný přehled modelů
 
-#v(5pt)
+V úvodní části této kapitoly jsou prezentovány souhrnné výsledky všech tří modelovacích větví napříč studovanými druhy a prostorovými rozlišeními. Následují druhově specifické podkapitoly, v nichž jsou společně prezentovány a diskutovány výstupy jednotlivých modelovacích větví. V případě modelů na extrapolovatelných a na všech dostupných prediktorech jsou prezentovány výstupy ESM v rozlišení, které v rámci příslušné modelovací větve dosáhlo nejvyšší hodnoty Somersova D, zatímco u modelů na společných prediktorech jsou výsledky prezentovány napříč všemi rozlišeními. Na druhově specifické podkapitoly navazuje souhrnná diskuse.
 
-Níže prezentované výsledky jsou členěny do tří modelovacích větví. Tyto se liší sadou použitých environmentálních prediktorů, účelem vytvořených modelů a z těchto důvodů jsou odděleny do samostatných kapitol. V první části jsou prezentovány výsledky modelů založených na _extrapolovatelných prediktorech_ (@chap:res_extrapol), v druhé části modely na _všech dostupných_ prediktorech, které v daném rozlišení prošly podmínkami kolinearity (@chap:res_noextrapol_all) & ve poslední třetí části jsou prezentovány modely založené na _prediktorech společných_ všem prostorovým rozlišením u daného druhu (@chap:res_noextrapol_common).
-#v(-5pt)
-Všechny modelové sady byly trénovány na stejném základním souboru pozorování výskytu studovaných druhů, jehož velikost se však mezi prostorovými rozlišeními měnila v důsledku prostorové agregace a odstranění duplicitních záznamů. Počty presenčních a absenčních pozorování použitých při trénování modelů jsou shrnuty v @tab:observ.
+Všechny modelové sady byly trénovány na stejném základním souboru pozorování výskytu studovaných druhů, jehož velikost se však mezi prostorovými rozlišeními měnila v důsledku prostorové agregace a odstraňování duplicit. Počty presenčních a absenčních pozorování použitých při trénování modelů jsou shrnuty v @tab:observ.
+
 #v(-5pt)
 #line(length: 100%)
 #v(-10pt)
@@ -789,73 +820,35 @@ Všechny modelové sady byly trénovány na stejném základním souboru pozorov
 #import "typst/tables/res_observ.typ": observ_table
 #observ_table
 
-== Modely na extrapolovatelných prediktorech <chap:res_extrapol>
+V navazujících třech souhrnných tabulkách uvádím kompletní výsledky pro jednotlivé druhy v rámci všech tří modelovacích větvích. Každá tabulka představuje pro danou modelovací větev napříč druhy a prostorovými rozlišeními (i) prediktory, na nichž byl daný model trénován, (ii) počty fitovaných a (iii) ponechaných bivariátních modelů a (iv) výsledné Somersovo D. V rámci navazujících druhově specifických výsledků prezentuji výsledky pro jednotlivé modely v rozlišení s nejvyšším výsledným Somersovým D. Všechny ostatní výsledky jednotlivých modelovacích větví, včetně modelů s nižším než nejvyšším Somersovým D a podrobnými výstupy metriky Shape, jsou uvedeny v druhově specifických přílohách.
 
-#v(10pt)
+#heading(level: 3, outlined: false, numbering: none)[Modely na extrapolovatelných prediktorech]
 
-V rámci této kapitoly jsou uvedeny výsledky modelů založených na extrapolovatelných prediktorech. Představené projekce tak představují odhad prostorového rozložení vhodnosti stanovišť v současnosti a jeho změn při projekci do odlišných klimatických podmínek minulosti či budoucnosti. Nejprve je uveden souhrnný přehled všech vytvořených modelů, soupis vybraných prediktorů, dále počet trénovaných a ponechaných bivariátních modelů a výsledné predikční výkonnosti vyjádřené pomocí souhrnného Somersova D (@tab:extrapol_result_table). Následně jsou výsledky jsou členěny podle jednotlivých studovaných druhů. Pro každý druh je zobrazen souhrnný mapový přehled projekcí nejúspěšnějšího ESM, tedy modelu s nejvyšší hodnotou Somersova D napříč hodnocenými prostorovými rozlišeními. Přehled zahrnuje projekci současné vhodnosti stanovišť, rekonstrukce pro poslední glaciální maximum a holocenní klimatické optimum a budoucí projekce pro období 2041–2070 & 2071–2100 podle scénářů SSP1-2.6, SSP3-7.0 a SSP5-8.5. Výstupy ostatních prostorových rozlišení, podrobné křivky odpovědí, mapy metriky Shape a další modelové výstupy pro jednotlivá období jsou uvedeny v druhově specifických přílohách.
+Modely na časově extrapolovatelných prediktorech (@tab:extrapol_result_table) umožňují porovnat současnou vhodnost stanovišť s projekcemi pro poslední glaciální maximum, holocenní klimatické optimum a období 2041–2070 a 2071–2100 podle scénářů SSP1-2.6, SSP3-7.0 a SSP5-8.5. Pro jednotlivé druhy následně prezentuji model v rozlišení s nejvyšším Somersovým D, konkrétně projekci odvozených vztahů na současných podmínkách, projekci do LGM, projekci do HCO a dvě trojice projekcí do budoucnosti: pro dva časové řezy (2041–2070 a 2071–2100) projekce podle tří scénářů SSP, které vznikly průměrováním pěti projekcí založených na různých klimatických modelech (earth system models).
+
+#heading(level: 3, outlined: false, numbering: none)[Modely na všech prediktorech]
+
+V rámci této modelovací větve nedocházelo k časové projekci odvozených vztahů, což mi umožnilo využít i prediktory, jejichž přenos v čase je nemožný, nebo problematický. Do výběru prediktorů podle kolinearity tudíž vstupovaly v této větvi také půdní proměnné a krajinný pokryv (@tab:noextrapol_all_result_table). V rámci druhových podkapitol opět prezentuji model v rozlišení s nejvyšším Somersovým D. Projekci současné vhodnosti stanovišť doplňují křivky odpovědí druhu na gradient prediktoru a projekce metriky Shape, která vyjadřuje míru odlišnosti podmínek v oblasti projekce od podmínek zastoupených v trénovacích datech.
+
+#heading(level: 3, outlined: false, numbering: none)[Modely na společných prediktorech]
+
+V této modelovací větvi byla pro daný druh využita stejné sada prediktorů napříč všemi rozlišeními modelů (@tab:noextrapol_common_result_table). U jednoho druhu tedy dochází mezi modely ke změnám v počtu platných pozorování a částečně i ke změně informace doručené prediktory (platí u prediktorů s jemným rozlišením originálních dat). Vliv prostorového rozlišení lze proto porovnat na relativních příspěvcích prediktorů, výkonnosti modelů prezentované jako predikce pro skutečné presence a absence a na křivkách odpovědí.
 
 #import "typst/tables/res_extrapol.typ": extrapol_result_table
 #extrapol_result_table
 
-=== _Gentiana dinarica_ ‒ 500 m
-
-#extrapol_proj_grid(
-  species: "GD",
-  grain: 500,
-  caption: "Projekce pro nejúspěšnější ESM druhu Gentiana dinarica v rozlišení 500 m (Somersovo D: 0,721).",
-)
-
-=== _Gentiana tergestina_ ‒ 200 m
-
-#extrapol_proj_grid(
-  species: "GT",
-  grain: 200,
-  caption: "Projekce pro nejúspěšnější ESM druhu Gentiana tergestina v rozlišení 200 m (Somersovo D: 0,48).",
-)
-
-=== _Primula kitaibeliana_ ‒ 200 m
-
-#extrapol_proj_grid(
-  species: "PK",
-  grain: 200,
-  caption: "Projekce pro nejúspěšnější ESM druhu Primula kitaibeliana v rozlišení 200 m (Somersovo D: 0,839).",
-)
-
-=== _Phyteuma orbiculare_ ‒ 1000 m
-
-#extrapol_proj_grid(
-  species: "PO",
-  grain: 1000,
-  caption: "Projekce pro nejúspěšnější ESM druhu Phyteuma orbiculare v rozlišení 1000 m (Somersovo D: 0,778).",
-)
-
-=== _Phyteuma pseudorbiculare_ ‒ 200 m
-
-#extrapol_proj_grid(
-  species: "PP",
-  grain: 200,
-  caption: "Projekce pro nejúspěšnější ESM druhu Phyteuma pseudorbiculare v rozlišení 200 m (Somersovo D: 0,706).",
-)
-
-=== _Saxifraga blavii_ ‒ 1000 m
-
-#extrapol_proj_grid(
-  species: "SB",
-  grain: 1000,
-  caption: "Projekce pro nejúspěšněnší ESM druhu Saxifraga blavii v rozlišení 1000 m (Somersovo D: 0,693).",
-)
-
-== Modely na všech prediktorech <chap:res_noextrapol_all>
-
-#v(10pt)
-
-V této kapitole jsou uvedeny výsledky modelů založených na všech prediktorech, které u daného druhy a v daném prostorovém rozlišení prošly filtrem kolinearity, avšak oproti @chap:res_extrapol jsou v této modelovací sadě zahrnuty i prediktory, u kterých není možné předpokládat stabilitu v čase (půdní, krajinný pokryv). V úvodu je uvedena souhrnná tabulka popisující prediktorové sady, počty trénovaných a ponechaných bivariátních modelů a predikční výkonnost všech kombinací druhu a prostorového rozlišení (@tab:noextrapol_all_result_table). V druhových podkapitolách je zobrazena projekce současné vhodnosti stanovišť vytvořená na základě nejúspěšnějšho ESM, doplněná prostorovým rozložením metriky Shape, která vyjadřuje míru environmentální odlišnosti projekčních podmínek od podmínek zastoupených v trénovacích datech a pro každý z vybraných modelů jsou následně vyobrazeny křivky odpovědí druhů. Výstupy ostatních prostorových rozlišení, včetně křivek odpovědí druhu, mapy & bivariátní grafy metriky Shape a další výstupy jsou uvedeny v druhově specifických přílohách.
-
 #import "typst/tables/res_noextrapol_all.typ": noextrapol_all_result_table
 #noextrapol_all_result_table
 
-=== _Gentiana dinarica_ ‒ 1000 m
+#import "typst/tables/res_noextrapol_common.typ": noextrapol_common_result_table
+#noextrapol_common_result_table
+
+#pagebreak(weak: true)
+== _Gentiana dinarica_
+
+Pro prezentaci výsledků modelování druhu Gentiana dinarica jsem v rámci větve na všech prediktorech vybral ESM v prostorovém rozlišení 1000 m a v rámci větve na extrapolovatelných prediktorech ESM v rozlišení 500 m. Podrobné výstupy všech vytvořených modelů, včetně prostorových projekcí a bivariátních grafů metriky Shape, uvádím v druhové příloze (append_GD.pdf).
+
+#heading(level: 3, outlined: false, numbering: none)[Všechny prediktory ‒ 1000 m]
 
 #figure(
   esm_shape_noextrapol(
@@ -876,14 +869,62 @@ V této kapitole jsou uvedeny výsledky modelů založených na všech prediktor
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Gentiana dinarica_ v rozlišení 1000 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
   )
 ]
 
+#heading(level: 3, outlined: false, numbering: none)[Společné prediktory]
 
-=== _Gentiana tergestina_ ‒ 200 m
+#figure(
+  image(
+    "outputs/summary/figures/predictor_contributions/recent_noextrapol_weights_common/GD/heatmap.png",
+    height: 40%,
+  ),
+  caption: [Relativní příspěvek jednotlivých prediktorů do finálního ESM. Jednotlivé příspěvky byly odvozeny z efektivních vah ponechaných bivariátních modelů ve finálním ensemble, přičemž váha každého bivariátního modelu byla rovným dílem rozdělena mezi oba prediktory.],
+)
+
+#figure(
+  image("outputs/ESM/recent_noextrapol_weights_common/GD/OOF_prediction_common_grains.png", height: 30%),
+  caption: [Krabicové grafy představují rozložení predikovaných hodnot mezi jednotlivými úrovněmi prostorového rozlišení. Predikce pro absence a presence jsou zobrazeny odděleně, přičemž barva reprezentuje dané prostorové rozlišení.],
+)
+
+#figure(
+  response-curves-common-grid(
+    "GD",
+    columns: 3,
+  ),
+  caption: [Křivky odpovědí druhu _Gentiana dinarica_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
+)
+
+#heading(level: 3, outlined: false, numbering: none)[Časově extrapolovatelné prediktory ‒ 500 m]
+
+#extrapol_proj_grid(
+  species: "GD",
+  grain: 500,
+  caption: "Projekce pro nejúspěšnější ESM druhu Gentiana dinarica v rozlišení 500 m (Somersovo D: 0,721).",
+)
+
+#heading(level: 3, outlined: false, numbering: none)[Diskuse výsledků]
+
+Pro modelování rozšíření _Gentiana dinarica_ bylo v závislosti na prostorovém rozlišení dostupných 32 až 49 presenčních a 240 až 552 absenčních pozorování, přičemž všechny presence pocházely z vlastního terénního průzkumu. V modelovací větvi trénované na společných prediktorech a na všech dostupných prediktorech patřily mezi nejvýznamnější prediktory především _minimální teplota nejchladnějšího měsíce_ (bio06), _roční úhrn srážek_ (bio12), _srážky nejsuššího měsíce_ (bio14) a dále _hloubka půdy_ a _krajinný pokryv_. Křivky odpovědí ukazují vyšší vhodnost stanovišť na lokalitách s nízkou minimální zimní teplotou a vyšším úhrnem srážek v průběhu roku i nejsuššího měsíce. Z půdních charakteristik byly jako vhodnější hodnoceny oblasti s mělčí půdou, avšak nikoli půdy s nejnižší schopností zadržovat vodu. Celkový příspěvek krajinného pokryvu stoupal se snižujícícm se rozlišením, přičemž nejvyšší predikovaná vhodnost spadala do kategorie 30 (_Grassland_). Při ananlýze modelů trénovaných na společných prediktorech vykazoval druh velmi podobné reakce na výše zmíněné prediktory. Zajímavý je nicméně nárůst predikované vhodnosti u kategorie 40 (_Cropland_) krajinného pokryvu, který je patrný při rozlišení 100 m. Tento vzestup je pravděpodobně zpsoben chybnou klasifikací některých buňěk krajinného pokryvu v disturbovaných částech travinných biotopů, což dokládá úplné vymizení této kategorie při agregaci do větších rozlišení. Ve větvi určené pro časové projekce byly výše zmíněné bioklimatické prediktory (bio06, bio12, bio14) nahrazeny _průměrnou teplotou během nejteplejšího čtvrtletí_ (bio10) a _srážkami nejteplejšího čtvrtletí_ (bio18). Tyto prediktory však naznačovaly analogický vztah, kdy vhodnost stanoviště vzrůstala se snižující se průměrnou teplotou a zvyšujícícmi se srážkami. Výsledné křivky odpovědi druhu je možné interpretovat jako vazbu na otevřená horská prostředí, vyznačující se nižšími teplotami a vyššími srážkami v průběhu celého roku. Zároveň vazba na lokality s mělkou půdou a současně vyhýbání se půdám s nejnižší vodní kapacitou může ukazovat na vazbu k místům, která omezují rozvoj zapojené vegetace, ale zároveň nevysychají natolik, aby znemožňovala dlouhodobé přežívání druhu. Tato představa je v souladu s popisem stanoviště v #cite(<josifovic_5>, form: "prose")
+
+Zahrnutí půdních proměnných a krajinného pokryvu vedlo ve srovnání s časově extrapolovatelnou větví ke zvýšení diskriminační schopnosti ve třech ze čtyř prostorových rozlišení. Somersovo D se při 1000 m zvýšilo z 0,671 na 0,733, při 200 m z 0,453 na 0,597 a při 100 m z 0,616 na 0,702; pouze při 500 m zůstalo prakticky neměnné. Zlepšení bylo tedy nejvýraznější v rozlišení 200 m, zatímco u nejúspěšnějšího časově extrapolovatelného modelu (500 m) nepřinesly dodatečné proměnné téměř žádný přínos. Toto naznačuje, že půdní podmínky a krajinný pokryv mohou pomáhat rozlišit lokální vhodnost uvnitř klimaticky vhodných horských oblastí, avšak základní regionální rozmístění druhu je již poměrně dobře určeno klimatem, topografií a podložím. Zde je však nutné zdůraznit, že výsledek není vhodné interpretovat jako čistý vliv půdních a vegetačních prediktorů, jelikož mezi modelovacími větvemi a rozlišeními částečně měnilo i složení ostatních prediktorů.
+
+Projekce na současné podmínky porstředí lokalizovaly nejvyšší vhodnost do izolovaných horských oblastí centrálních a jihovýchodních Dinarid, navazujících západobalkánských pohoří a středně vysokou vhodnost stanovišť predikovaly i v severozápadní části studované oblasti. Na druhou stranu nížiny a i vyšší polohy na jihovýchodě oblasti byly predikovány jako nevhodné. Tento základní prostorový vzorec byl stabilní napříč modelovacími větvemi i prostorovými rozlišeními a jemnější modely dále rozdělovaly vhodné horské celky do podrobnější mozaiky. Projekce se tak dobře shodují s dosavadní rámcovou znalostí západobalkánské části areálu @josifovic_5.
+
+Pro časové projekce byl jako nejúspěšnější vybrán model v rozlišení 500 m se Somersovým D 0,721. Křivky odpovědí tohoto modelu spojovaly vhodnost především s chladnějšími letními podmínkami a vyššími srážkami během teplého a suchého období. Během posledního glaciálního maxima model předpovídal zeslabení vhodnosti stanovišť v současných centrech výskytu v centrálních Dinaridech a naopak zvýšení potenciální vhodnosti v severozápadní části studovaného území. Takový posun jde proti očekávání, že by se vhodné lokality pro výskyt druhu mohly vyskytovat v obvodových částech pohoří a pravděpodobně také v jejich centrálních částech @holderegger2009discussion. Současně byla projekce doprovázena relativně nízkými hodnotami Shape a nelze tudíž předpokládát, že by byl výsledek pro LGM utvářen chybovostí způsobenou extrapolací odvozených vztahů mimo environmentální podmínky dostupné v trénovacích datech. Skutečné rozšíření vhodných stanovišť během glaciálu však vedle klimatu pravděpodobně ovlivňovalo velké množství dalších faktorů jako na příklad reakce jiných druhů společenstva a dostupnost vhodných mikroklimaticky ovlivněných stanovišť.
+Projekce do holocenního klimatického optima ukazovala téměř úplné vymizení vhodných podmínek, současně však právě tato projekce vykazovala rozsáhlé oblasti vysokých hodnot Shape ‒ zvláště s přibývající kontinentalitou. Model tedy napovídá, že během HCO mohlo dojít k razantnímu omezení vhodných podmínek ve studované oblasti, ale celková predikce je zatížena vyšší mírou extrapolace než je tomu v podmínkách LGM. Toto omezení mohlo být způsobeno přímo oteplením a rozvojem zapojené vegetace i ve vyšších polohách.
+
+Budoucí projekce shodně naznačovaly postupné omezování a fragmentaci vhodných podmínek, přičemž rozdíly mezi emisními scénáři byly menší v období 2041–2070 než v období 2071–2100. Nejméně výrazný úbytek byl predikován ve scénáři SSP1-2.6, zatímco při SSP3-7.0 a zejména SSP5-8.5 zůstávaly na konci století pouze malé izolované oblasti vyšší vhodnosti v oblasti pohoří Prokletije. Směrodatná odchylka mezi projekcemi na základě jednotlivých _earth system models_ byla ve všech scénářích i časových řezech ve většině území relativně nízká (maximálně okolo 0,1), což ukazuje na obecnou shodu v predikované změně podmínek napříč modely. Z hlediska environmentální extrapolace vykazovaly jádrové oblasti současného rozšíření poměrně nízké hodnoty Shape, což podobně jako u projekce do LGM poukazuje na skutečnost, že změna v rozložení predikovaných vhodných stanovišť pravděpodobně není způsobena extrapolační chybou, nýbrž změnou podmínek reprezentovaných prediktory. Vysoké hodnoty této metriky jsou patrné pouze v nížinách, severovýchodní a jihovýchodní části studovaného území. Předpokládané budoucí zmenšování a fragmentace vhodných stanovišť mohou být závažné kvůli omezenému prostoru pro další elevační posun a rostoucí izolaci vrcholových populací. Je zároveň možné, že lokální mikrorefugia mohou ústup druhu částečně zpomalit a umožní populacím přežívat na izolovaných lokalitách i přes změny v okolním prostředí.
+
+#pagebreak(weak: true)
+== _Gentiana tergestina_
+
+Pro prezentaci výsledků modelování druhu Gentiana tergestina jsem v rámci větve na všech prediktorech i větve na extrapolovatelných prediktorech vybral ESM v prostorovém rozlišení 200 m. Podrobné výstupy všech vytvořených modelů, včetně prostorových projekcí a bivariátních grafů metriky Shape, uvádím v druhové příloze (append_GT.pdf).
+
+#heading(level: 3, outlined: false, numbering: none)[Všechny prediktory ‒ 200 m]
 
 #figure(
   esm_shape_noextrapol(
@@ -904,13 +945,59 @@ V této kapitole jsou uvedeny výsledky modelů založených na všech prediktor
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Gentiana tergestina_ v rozlišení 200 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
   )
 ]
 
-=== _Primula kitaibeliana_ ‒ 200 m
+#heading(level: 3, outlined: false, numbering: none)[Společné prediktory]
+
+#figure(
+  image(
+    "outputs/summary/figures/predictor_contributions/recent_noextrapol_weights_common/GT/heatmap.png",
+    height: 40%,
+  ),
+  caption: [Relativní příspěvek jednotlivých prediktorů do finálního ESM. Jednotlivé příspěvky byly odvozeny z efektivních vah ponechaných bivariátních modelů ve finálním ensemble, přičemž váha každého bivariátního modelu byla rovným dílem rozdělena mezi oba prediktory.],
+)
+
+#figure(
+  image("outputs/ESM/recent_noextrapol_weights_common/GT/OOF_prediction_common_grains.png", height: 30%),
+  caption: [Krabicové grafy představují rozložení predikovaných hodnot mezi jednotlivými úrovněmi prostorového rozlišení. Predikce pro absence a presence jsou zobrazeny odděleně, přičemž barva reprezentuje dané prostorové rozlišení.],
+)
+
+#figure(
+  response-curves-common-grid(
+    "GT",
+    columns: 3,
+  ),
+  caption: [Křivky odpovědí druhu _Gentiana tergestina_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
+)
+
+#heading(level: 3, outlined: false, numbering: none)[Časově extrapolovatelné prediktory ‒ 200 m]
+
+#extrapol_proj_grid(
+  species: "GT",
+  grain: 200,
+  caption: "Projekce pro nejúspěšnější ESM druhu Gentiana tergestina v rozlišení 200 m (Somersovo D: 0,48).",
+)
+
+#heading(level: 3, outlined: false, numbering: none)[Diskuse výsledků]
+
+Pro modelování rozšíření druhu _Gentiana tergestina_ bylo v závislosti na prostorovém rozlišení dostupných 136 až 242 presenčních a 179 až 418 absenčních pozorování, což představovalo nejpočetnější soubor presencí ze všech studovaných druhů. Přesto modely vykazovaly napříč všemi modelovacími větvemi pouze poměrně nízkou diskriminační schopnost. Somersovo D se u časově extrapolovatelných modelů pohybovalo mezi 0,390 a 0,480 a po zahrnutí všech dostupných prediktorů došlo jenom k malému posunu na hodnoty mezi 0,356 a 0,519. Nejvyšší hodnoty bylo konzistentně dosaženo při rozlišení 200 m, avšak ani zde nebylo rozdělení predikcí pro presence a absence zřetelně oddělené. Samotný vysoký počet výskytových záznamů tedy v tomto případě nevedl k přesnějšímu vymezení environmentálních podmínek asociovaných s výskytem druhu. To může souviset s jeho relativně širokou ekologickou amplitudou, ale také s tím, že presence a absence ve studované oblasti zaujímají značně podobný environmentální prostor. Zároveň byla část presenčních dat převzata z databáze Flora Croatica Database, zatímco absence pocházely pouze z vlastního terénního průzkumu. Tento fakt způsobil nerovnoměrné zastoupení presnecí a absencí v prostoru, kdy pro chorvatské lokality absence chyběly, což se pravděpodobně promítlo i do rozložení observačních hodnot v prostoru environmentálním.
+
+Na rozdíl od _Gentiana dinarica_ neposkytovaly křivky odpovědí _Gentiana tergestina_ jednoznačný obraz klimatických nároků druhu. U téměř všech bioklimatických proměnných byly patrné nepravidelné průběhy s několika lokálními optimy vhodnosti oddělenými různě hlubokými propady. Takové tvary jsou obtížně ekologicky interpretovatelné a pravděpodobně neodpovídají skutečným fyziologickým optimům druhu. Situaci nezlepšovaly ani topografické proměnné, jelikož křivky odpovědí druhu na jejich gradienty vykazovaly téměř vždy plochý průběh, pouze občas s mírným náznakem změny vhodnosti (např. sklon u prediktoru TWI). Výraznější a ekologicky lépe interpretovatelné vztahy poskytoval krajinný pokryv, kde byly jako vhodnější hodnoceny především kategorie 30 (_Grassland_) a 60 (_Bare/Sparse vegetation_), a horninový substrát, u kterého modely zvýhodňovaly kategorii 1 zahrnující karbonátové a obecně bazické horniny. Takový výsledek odpovídá známému výskytu druhu na otevřených vápencových trávnících @josifovic_5. Zahrnutí půdních proměnných a krajinného pokryvu však nevedlo k systematickému zlepšení modelů. Ve srovnání s časově extrapolovatelnou větví vzrostlo Somersovo D při 200 m z 0,480 na 0,519 a při 100 m z 0,404 na 0,426, zatímco při 500 a 1000 m se diskriminační schopnost mírně snížila. Přidané proměnné tedy poskytly určitou informaci v jemnějších prostorových rozlišeních, ale nedokázaly odstranit základní překryv mezi environmentálními podmínkami presencí a absencí.
+
+Jedním z možných důvodů slabé diskriminační schopnosti může být také vynechání relevantních bioklimatických prediktorů. U ostatních studovaných druhů patřily teplotní prediktory mezi hlavní proměnné oddělující vysokohorské lokality od níže položených oblastí. U druhu _Gentiana tergestina_ sice například _průměrná teplota nejteplejšího čtvrtletí_ (bio10) patřila mezi významnější proměnné časově extrapolovatelné větve a _minimální teplota nejchladnějšího měsíce_ (bio06) byla zahrnuta v dalších modelovacích větvích, reakce druhu však nebyly dostatečně silné a konzistentní, aby modely jednoznačně omezily na vyšší horské polohy. Je tedy možné, že výběr prediktorů na základě kolinearity a skutečná širší teplotní tolerance druhu vedla k tomu, že modelům chybí silný gradient, který by oddělil vhodné a nevhodné oblasti. To samo o sobě nemusí být ekologicky nereálné, jelikož dle literatury druh _Gentiana tergestina_ není striktně alpinským druhem a na Balkáně se vyskytuje i ve výrazně nižších polohách (např. slovinský Kras @gt_col).
+
+Ačkoli je interpretovatelnost prostorových projekcí nejistá, vykazovaly podobný obecný trend jako u druhu _Gentiana dinarica_.  Během posledního glaciálního maxima došlo podle modelu k poklesu vhodnosti v centrální části Dinarid a naopak ke zvýšení vhodnosti některých horských masivů na periferii studované oblasti a projekce do holocenního klimatického optima ukazovala výrazné omezení vhodných podmínek v centrální části studovaného území a jejich přetrvávání především na severozápadě. Budoucí scénáře shodně ukazovaly postupný pokles vhodnosti, který se však projevoval spíše celkovým snížením predikovaných hodnot než významnější změnou jejich prostorového rozložení. Vzhledem k nízké diskriminační schopnosti výchozího modelu a nepravidelným křivkám odpovědí je však nutné k těmto výsledkům přistupovat s rezervou. Široké projekce modelu na všech dostupných prediktorech mohou zároveň souviset se strukturou výskytových dat a vysokým významem krajinného pokryvu, jelikož kategorie 30 (_Grassland_) nerozlišuje ekologicky odlišná travinná společenstva. Zaměření terénního sběru bylo výhradně na horské lokality, kde byla předpokládána přítomnost zájmových druhů, což mohlo způsobit, že model neměl možnost rozlišit horská travinná stanoviště s výskytem druhu od nížinných travinných biotopů. Doplnění cíleně sbíraných absencí z těchto stanovišť by proto mohlo ukázat, zda je rozsáhlá predikovaná vhodnost skutečným projevem široké ekologické valence druhu _Gentiana tergestina_, či částečně důsledkem nedostatečného pokrytí environmentálního prostoru absenčními daty.
+
+#pagebreak(weak: true)
+== _Primula kitaibeliana_
+
+Pro prezentaci výsledků modelování druhu Primula kitaibeliana jsem v rámci větve na všech prediktorech i větve na extrapolovatelných prediktorech vybral ESM v prostorovém rozlišení 200 m. Podrobné výstupy všech vytvořených modelů, včetně prostorových projekcí a bivariátních grafů metriky Shape, uvádím v druhové příloze (append_PK.pdf).
+
+#heading(level: 3, outlined: false, numbering: none)[Všechny prediktory ‒ 200 m]
 
 #figure(
   esm_shape_noextrapol(
@@ -931,13 +1018,71 @@ V této kapitole jsou uvedeny výsledky modelů založených na všech prediktor
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Primul kitaibeliana_ v rozlišení 200 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
-  )
+  ) <fig:PK_response_all>
 ]
 
-=== _Phyteuma orbiculare_ ‒ 1000 m
+#heading(level: 3, outlined: false, numbering: none)[Společné prediktory]
+
+#figure(
+  image(
+    "outputs/summary/figures/predictor_contributions/recent_noextrapol_weights_common/PK/heatmap.png",
+    height: 40%,
+  ),
+  caption: [Relativní příspěvek jednotlivých prediktorů do finálního ESM. Jednotlivé příspěvky byly odvozeny z efektivních vah ponechaných bivariátních modelů ve finálním ensemble, přičemž váha každého bivariátního modelu byla rovným dílem rozdělena mezi oba prediktory.],
+)
+
+#figure(
+  image("outputs/ESM/recent_noextrapol_weights_common/PK/OOF_prediction_common_grains.png", height: 30%),
+  caption: [Krabicové grafy představují rozložení predikovaných hodnot mezi jednotlivými úrovněmi prostorového rozlišení. Predikce pro absence a presence jsou zobrazeny odděleně, přičemž barva reprezentuje dané prostorové rozlišení.],
+)
+
+#figure(
+  response-curves-common-grid(
+    "PK",
+    columns: 3,
+  ),
+  caption: [Křivky odpovědí druhu _Primula kitaibeliana_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
+) <fig:PK_response_common>
+
+#heading(level: 3, outlined: false, numbering: none)[Časově extrapolovatelné prediktory ‒ 200 m]
+
+#extrapol_proj_grid(
+  species: "PK",
+  grain: 200,
+  caption: "Projekce pro nejúspěšnější ESM druhu Primula kitaibeliana v rozlišení 200 m (Somersovo D: 0,839).",
+)
+
+#heading(level: 3, outlined: false, numbering: none)[Diskuse výsledků]
+
+Pro modelování rozšíření _Primula kitaibeliana_ bylo v závislosti na prostorovém rozlišení dostupných 43 až 70 presenčních a 272 až 601 absenčních pozorování. Na rozdíl od ostatních studovaných druhů však všechny presence pocházely výhradně z Flora Croatica Database @flora_croatica_database, zatímco během vlastního terénního průzkumu nebyla zaznamenána ani jediná presence druhu. Tato struktura dat představuje zásadní interpretační omezení výsledků, jelikož jsou modely postaveny primárně na datech, která byla sebrána podle neznámé metodiky a v geograficky izolovaném prostoru.
+
+Nápadným výsledkem byla mimořádně silná závislost diskriminační schopnosti modelů na prostorovém rozlišení. U časově extrapolovatelné větve vzrostlo Somersovo D z −0,137 při rozlišení 1000 m na 0,697 při 500 m a 0,839 při 200 m, zatímco při 100 m mírně pokleslo na 0,787. Obdobný, ještě výraznější trend vykazovaly modely se všemi dostupnými prediktory, kde Somersovo D vzrostlo z 0,433 při 1000 m na 0,690 při 500 m a 0,904 při 200 m, přičemž při 100 m zůstalo velmi vysoké (0,895). Význam samotného prostorového rozlišení podporuje také větev modelů založená na společné sadě prediktorů, v níž se Somersovo D měnilo z 0,514 přes 0,665 až na 0,895 při 200 m a při dalším zjemnění na 100 m se již nezvyšovalo. Zvláštní pozornost si v tomto případě zasluhuje záporný výsledek extrapolovatelné větve při rozlišení 1000 m, kdy souhrnné Somersovo D vyšlo -0,137. Tento výsledek je pravděpodobně částečně způsoben prostorově oddělenou cross-validací, kdy v některých bězích modelu odvozené vztahy nebyly schopny správně predikovat testovací část foldu, avšak při opakovaném průměrování (nejprve uvnitř jednoho algoritmu a následně mezi algoritmy, viz @fig:ESM), nebylo nikdy dosaženo hodnot $<0$ a tento výsledek emergoval až při výpočtu finálního Somersova D z vážených průměrných predikcí. Dalším zajímavým aspektem tohoto výsledku je, že ve větvích na společných prediktorech a na všech prediktorech dosahoval model již kladných výsledků (0,514, resp. 0,433). Ttyto modely byly trénovány na stejných observačních datech, včetně jejich identického rozdělení do CV foldů, a není tedy možné vysvětlit zápornou hodnotu Somersova D pouze rozložením observačních dat. Jedná se tedy o dosažitelnou hodnotu z hlediska modelovacího procesu, který je ale silným varováním, že výsledky modelů jsou zatíženy konkrétní volbou prediktorů, prostorovým rozložením pozorování (a jejich rozdělením do CV foldů) a perspektivou ‒ _grain_ ‒ z jaké na rozšíření druhu pohlížíme.
+
+Silný nárůst výkonnosti směrem k 200 m je nicméně ekologicky zajímavý vzhledem k charakteru stanovišť druhu. _Primula kitaibeliana_ je popisována především z kamenitých pastvin a skalních štěrbin @zhang2004, tedy z prostorově omezených habitatů, jejichž signál může být při hrubé agregaci ztracen. Na druhou stranu další zjemnění ze 200 na 100 m již modelovou výkonnost nezlepšovalo, což odpovídá poznatku, že nejjemnější dostupné rozlišení nemusí být automaticky optimální @manzoor2018species.
+
+U nejúspěšnějších modelů _Primula kitaibeliana_ se napříč modelovacími větvemi opakovala především vazba na poměrně úzce vymezenou kombinaci klimatických podmínek. Ve větvi založené na všech dostupných prediktorech patřily mezi nejvýznamnější proměnné _minimální měsíční průměr teplot v průběhu roku_ (bio06), _roční úhrn srážek_ (bio12) a _nejnižší měsíční úhrn srážek v průběhu roku_ (bio14), jejichž křivky vykazovaly zřetelná optima. Predikovaná vhodnost byla nízká při velmi chladných zimách, prudce vzrůstala ke středně nízkým zimním teplotám a při nejmírnějších podmínkách opět klesala. Obdobně byla nejvyšší vhodnost spojena s ročními srážkami přibližně kolem 1800–2100 mm a se středními hodnotami srážek nejsuššího měsíce, zatímco výrazně sušší i vlhčí podmínky byly hodnoceny jako méně vhodné. Ve větvi se společnými prediktory byly tato optima velmi konzistetní napříč všemi rozlišeními. Analogický obraz poskytovala i větev určená pro časové projekce, přestože zde byly použity jiné klimatické proměnné. Mezi nejvýznamnější patřily _průměrná teplota nejteplejšího čtvrtletí_ (bio10), _srážky nejchladnějšího čtvrtletí_ (bio19), _teplotní sezonalita_ (bio04) a _srážky nejteplejšího čtvrtletí_ (bio18). Vhodnost byla velmi nízká při nejchladnějších letních podmínkách a výrazně rostla směrem k relativně teplejším horským létům, zatímco u bio18 a bio19 byla nejvyšší převážně ve středních částech srážkových gradientů a při jejich nejvyšších hodnotách opět klesala. Velmi konzistentní byla současně silná preference kategorie 1 horninového substrátu zahrnující karbonátové a bazické horniny, která dobře odpovídá uváděnému výskytu druhu na vápencových stanovištích @zhang2004. Zároveň ale k výsledné podobě modelů významěji přispívaly prediktory _hloubka půdy_ a _krajinný pokryv_, jejichž výsledky nepředstavují ekologicky rozumně interpretovatelné odpovědi. Dle modelů vzrůstala vhodnost se zvětšující se hloubkou půdy a zároveň byla nejvhodněji klasifikována kategorie 1 krajinného pokryvu (_Tree cover_). Tento výsledek je v rozporu s dosavadní znalostí ekologie druhu uváděného z otevřených horských pastvin a skalních štěrbin @zhang2004.
+
+Modely tedy charakterizovaly druh _Primula kitaibeliana_ jako vázaný na karbonátové podloží a poměrně úzce vymezenou část bioklimatických gradientů v jejich středech. Tato představa je slučitelná s doloženým rozšířením druhu, které je omezeno na disjunktní oblasti Velebitu a centrální Bosny a Hercegoviny. Nezodpovězenou otázkou však zůstává, nakolik zřetelná optima klimatických křivek představují skutečné fyziologické limity druhu. Chladnější a srážkově bohatší části gradientů jsou v použitých datech zastoupeny absencemi z centrálních Dinarid, zatímco všechny modelované presence pocházejí ze západního Chorvatska. Model tak nutně vysvětluje extrémější podmínky vyšších oblastí Dinarid jako pro druh nevhodné. Takový výsledek může tedy opravdu znamenat, že druh se vyhýbá klimaticky extrémějším lokalitám, ale stejně tak reálné může být vysvětlení, že druh nekolonizoval vyšší polohy kvůli omezené disperzi, případně stanovištní historii.
+
+Tento rozkol dobře ilustrují prostorové projekce odvozených vztahů. Současná projekce nejúspěšnějšího modelu se všemi dostupnými prediktory vymezuje rozsáhlé oblasti s vyšší vhodností napříč celým studovaným územím, avšak systematicky vynechává nejvyšší partie centrálních Dinarid. Právě v těchto oblastech probíhala značná část terénního průzkumu a v trénovacích datech jsou reprezentovány výhradně absencemi. Prostorový obraz tak odpovídá výše popsaným křivkám odpovědí: podmínky charakteristické pro nejvyšší a klimaticky extrémnější části Dinarid jsou modelem hodnoceny jako nevhodné, ale jak již bylo popsáno výše, těžko rozhodnout, zda jde o skutečné omezení druhu, nebo důsledek struktury vstupních dat.
+
+Časové projekce se u druhu _Primula kitaibeliana_ chovají odlišně od ostatních studovaných druhů. Projekce do LGM naznačuje změnu prostorového rozložení vhodných stanovišť, kdy vhodnější podmínky zůstávají zachovány zejména v horských masivech podél jadranského pobřeží, zatímco v kontinentálnější části studovaného území jejich zastoupení klesá. Naopak v jižní části studovaného území, zejména v Albánii, dochází k nárůstu predikované vhodnosti. Ještě výraznější odlišnost od ostatních studovaných druhů představuje projekce do holocénního klimatického optima. Nedochází zde k rozsáhlému úbytku vhodnosti a naopak některé vysokohorské oblasti centrálních Dinarid, které jsou v současné projekci hodnoceny jako nevhodné, se stávají vhodnějšími. Opět ale dochází u této projekce k nárůstu hodnot metriky Shape, jejíž nízké hodnoty jsou lokalizovány téměř výhradně podél pobřeží Jadranu, což snižuje důvěryhodnost predikované vhodnosti v centrálních Dinaridech.
+
+Pro projekce do potenciálního budoucího klimatu modely nenaznačují plošný úbytek vhodných stanovišť, jako u jiných studovaných druhů, ale naopak zvýšení vhodnosti některých nejvyšších částí Dinarid, které jsou za současných podmínek hodnoceny jako nevhodné. Tento výsledek je tedy podobný projekci do HCO, avšak v případě budoucích projekcí nedosahuje metrika Shape tak vysokých hodnot. V tomto ohledu představuje _Primula kitaibeliana_ mezi studovanými druhy poměrně neobvyklý případ, jelikož u všech ostatních druhů budoucí projekce ukazují spíše zmenšování a fragmentaci vhodných stanovišť. Avšak při rychlosti současných klimatických změn a současném omezeném rozšíření druhu, jde jen těžko předpokládat, že by se druh do lokalit s potenciálním budoucím rozvojem vhodných stanovišť zvládl rozšířit.
+
+#pagebreak(weak: true)
+== _Phyteuma orbiculare_ a _Phyteuma pseudorbiculare_
+
+#v(10pt)
+
+V rámci této kapitoly jsou společně prezentovány výsledky pro oba druhy rodu _Phyteuma_. K tomuto uspořádání jsem přistoupil na základě nekonsensuálního přijetí obou druhů odbornou obcí a lepší čitelnosti, jelikož jsou oba druhy diskutovány společně. V rámci prezentace výsledků jsou neprve představeny výsledky pro druh _P. orbiculare_ (@chap:PO_results) a navazují výsledky pro druh _P. pseudorbiculare_ (@chap:PP_results).
+
+=== _Phyteuma orbiculare_ <chap:PO_results>
+
+#heading(level: 4, outlined: false, numbering: none)[Všechny prediktory ‒ 1000 m]
 
 #figure(
   esm_shape_noextrapol(
@@ -958,13 +1103,46 @@ V této kapitole jsou uvedeny výsledky modelů založených na všech prediktor
       "complex",
       colinearity: "all_selected",
       extrapolation: "noextrapol",
-      columns: 4,
+      columns: 5,
     ),
     caption: [Křivky odpovědí druhu _Phyteuma orbiculare_ v rozlišení 1000 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
   )
 ]
 
-=== _Phyteuma pseudorbiculare_ ‒ 200 m
+#heading(level: 4, outlined: false, numbering: none)[Společné prediktory]
+
+#figure(
+  image(
+    "outputs/summary/figures/predictor_contributions/recent_noextrapol_weights_common/PO/heatmap.png",
+    height: 40%,
+  ),
+  caption: [Relativní příspěvek jednotlivých prediktorů do finálního ESM. Jednotlivé příspěvky byly odvozeny z efektivních vah ponechaných bivariátních modelů ve finálním ensemble, přičemž váha každého bivariátního modelu byla rovným dílem rozdělena mezi oba prediktory.],
+)
+
+#figure(
+  image("outputs/ESM/recent_noextrapol_weights_common/PO/OOF_prediction_common_grains.png", height: 30%),
+  caption: [Krabicové grafy představují rozložení predikovaných hodnot mezi jednotlivými úrovněmi prostorového rozlišení. Predikce pro absence a presence jsou zobrazeny odděleně, přičemž barva reprezentuje dané prostorové rozlišení.],
+)
+
+#figure(
+  response-curves-common-grid(
+    "PO",
+    columns: 3,
+  ),
+  caption: [Křivky odpovědí druhu _Phyteuma orbiculare_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
+)
+
+#heading(level: 4, outlined: false, numbering: none)[Časově extrapolovatelné prediktory ‒ 1000 m]
+
+#extrapol_proj_grid(
+  species: "PO",
+  grain: 1000,
+  caption: "Projekce pro nejúspěšnější ESM druhu Phyteuma orbiculare v rozlišení 1000 m (Somersovo D: 0,778).",
+)
+
+=== _Phyteuma pseudorbiculare_ <chap:PP_results>
+
+#heading(level: 4, outlined: false, numbering: none)[Všechny prediktory ‒ 200 m]
 
 #figure(
   esm_shape_noextrapol(
@@ -991,142 +1169,7 @@ V této kapitole jsou uvedeny výsledky modelů založených na všech prediktor
   )
 ]
 
-=== _Saxifraga blavii_ ‒ 1000 m
-
-#figure(
-  esm_shape_noextrapol(
-    "SB",
-    1000,
-    colin: "all_selected",
-  ),
-  caption: [Vlevo projekce nejúspěšnějšího ESM pro druh _Saxifraga blavii_ v rozlišení 1000 m (Somersovo D: 0,65). Vpravo prostorová ditribuce metriky Shape pro data, na která byl model projektován.],
-)
-
-#[
-  #show figure.where(kind: image): set block(breakable: true)
-
-  #figure(
-    response-curves-grid(
-      "SB",
-      1000,
-      "complex",
-      colinearity: "all_selected",
-      extrapolation: "noextrapol",
-      columns: 4,
-    ),
-    caption: [Křivky odpovědí druhu _Saxifraga blavii_ v rozlišení 1000 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
-  )
-]
-
-#pagebreak()
-== Modely na společných prediktorech <chap:res_noextrapol_common>
-
-#v(10pt)
-
-V poslední kapitole výsledků jsou uvedeny výstupy modelů založených na společných prediktorech pro daný druh napříč prostorovými rozlišeními. Tyto výstupy jsou určeny především k porovnání vlivu prostorového rozlišení na výsledky modelů. V úvodu je zobrazena souhrnná tabulka (@tab:noextrapol_common_result_table) svou logikou odpovídající předchozím dvěma kapitolám. Následně u každého jednotlivého druhu je zobrazena variabilita v příspěvcích jednotlivých prediktorů napříč rozlišeními, krabicové diagramy reprezentující variabilitu v predikcích modelů a křivky odpovědí druhu napříč prostorovými rozlišeními. Úplné prostorové projekce, mapy metriky Shape vč. bivariátních grafů, samostatné křivky odpovědí a další podrobné modelové výstupy jsou uvedeny v příslušných druhově specifických přílohách.
-
-#line(length: 100%)
-
-#import "typst/tables/res_noextrapol_common.typ": noextrapol_common_result_table
-#noextrapol_common_result_table
-
-=== _Gentiana dinarica_
-
-#figure(
-  image(
-    "outputs/summary/figures/predictor_contributions/recent_noextrapol_weights_common/GD/heatmap.png",
-    height: 40%,
-  ),
-  caption: [Relativní příspěvek jednotlivých prediktorů do finálního ESM. Jednotlivé příspěvky byly odvozeny z efektivních vah ponechaných bivariátních modelů ve finálním ensemble, přičemž váha každého bivariátního modelu byla rovným dílem rozdělena mezi oba prediktory.],
-)
-
-#figure(
-  image("outputs/ESM/recent_noextrapol_weights_common/GD/OOF_prediction_common_grains.png", height: 30%),
-  caption: [Krabicové grafy představují rozložení predikovaných hodnot mezi jednotlivými úrovněmi prostorového rozlišení. Predikce pro absence a presence jsou zobrazeny odděleně, přičemž barva reprezentuje dané prostorové rozlišení.],
-)
-
-#figure(
-  response-curves-common-grid(
-    "GD",
-    columns: 3,
-  ),
-  caption: [Křivky odpovědí druhu _Gentiana dinarica_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
-)
-
-
-=== _Gentiana tergestina_
-
-#figure(
-  image(
-    "outputs/summary/figures/predictor_contributions/recent_noextrapol_weights_common/GT/heatmap.png",
-    height: 40%,
-  ),
-  caption: [Relativní příspěvek jednotlivých prediktorů do finálního ESM. Jednotlivé příspěvky byly odvozeny z efektivních vah ponechaných bivariátních modelů ve finálním ensemble, přičemž váha každého bivariátního modelu byla rovným dílem rozdělena mezi oba prediktory.],
-)
-
-#figure(
-  image("outputs/ESM/recent_noextrapol_weights_common/GT/OOF_prediction_common_grains.png", height: 30%),
-  caption: [Krabicové grafy představují rozložení predikovaných hodnot mezi jednotlivými úrovněmi prostorového rozlišení. Predikce pro absence a presence jsou zobrazeny odděleně, přičemž barva reprezentuje dané prostorové rozlišení.],
-)
-
-#figure(
-  response-curves-common-grid(
-    "GT",
-    columns: 3,
-  ),
-  caption: [Křivky odpovědí druhu _Gentiana tergestina_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
-)
-
-
-=== _Primula kitaibeliana_
-
-#figure(
-  image(
-    "outputs/summary/figures/predictor_contributions/recent_noextrapol_weights_common/PK/heatmap.png",
-    height: 40%,
-  ),
-  caption: [Relativní příspěvek jednotlivých prediktorů do finálního ESM. Jednotlivé příspěvky byly odvozeny z efektivních vah ponechaných bivariátních modelů ve finálním ensemble, přičemž váha každého bivariátního modelu byla rovným dílem rozdělena mezi oba prediktory.],
-)
-
-#figure(
-  image("outputs/ESM/recent_noextrapol_weights_common/PK/OOF_prediction_common_grains.png", height: 30%),
-  caption: [Krabicové grafy představují rozložení predikovaných hodnot mezi jednotlivými úrovněmi prostorového rozlišení. Predikce pro absence a presence jsou zobrazeny odděleně, přičemž barva reprezentuje dané prostorové rozlišení.],
-)
-
-#figure(
-  response-curves-common-grid(
-    "PK",
-    columns: 3,
-  ),
-  caption: [Křivky odpovědí druhu _Primula kitaibeliana_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
-)
-
-
-=== _Phyteuma orbiculare_
-
-#figure(
-  image(
-    "outputs/summary/figures/predictor_contributions/recent_noextrapol_weights_common/PO/heatmap.png",
-    height: 40%,
-  ),
-  caption: [Relativní příspěvek jednotlivých prediktorů do finálního ESM. Jednotlivé příspěvky byly odvozeny z efektivních vah ponechaných bivariátních modelů ve finálním ensemble, přičemž váha každého bivariátního modelu byla rovným dílem rozdělena mezi oba prediktory.],
-)
-
-#figure(
-  image("outputs/ESM/recent_noextrapol_weights_common/PO/OOF_prediction_common_grains.png", height: 30%),
-  caption: [Krabicové grafy představují rozložení predikovaných hodnot mezi jednotlivými úrovněmi prostorového rozlišení. Predikce pro absence a presence jsou zobrazeny odděleně, přičemž barva reprezentuje dané prostorové rozlišení.],
-)
-
-#figure(
-  response-curves-common-grid(
-    "PO",
-    columns: 3,
-  ),
-  caption: [Křivky odpovědí druhu _Phyteuma orbiculare_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
-)
-
-
-=== _Phyteuma pseudorbiculare_
+#heading(level: 4, outlined: false, numbering: none)[Společné prediktory]
 
 #figure(
   image(
@@ -1149,7 +1192,69 @@ V poslední kapitole výsledků jsou uvedeny výstupy modelů založených na sp
   caption: [Křivky odpovědí druhu _Phyteuma pseudorbiculare_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
 )
 
-=== _Saxifraga blavii_
+#heading(level: 4, outlined: false, numbering: none)[Časově extrapolovatelné prediktory ‒ 200 m]
+
+#extrapol_proj_grid(
+  species: "PP",
+  grain: 200,
+  caption: "Projekce pro nejúspěšnější ESM druhu Phyteuma pseudorbiculare v rozlišení 200 m (Somersovo D: 0,706).",
+)
+
+#heading(level: 3, outlined: false, numbering: none)[Společná diskuse druhů _P. orbiculare_ a _P. pseudorbiculare_]
+
+Pro modelování rozšíření druhů _Phyteuma orbiculare_ a _Phyteuma pseudorbiculare_ bylo dostupných nejméně presenčních pozorování ze všech studovaných druhů. V závislosti na prostorovém rozlišení bylo pro _P. orbiculare_ dostupných 21 až 31 presencí a 251 až 570 absencí, zatímco pro _P. pseudorbiculare_ 20 až 22 presencí a 252 až 579 absencí a všechna tato pozorování pocházela z vlastního terénního průzkumu. Navzdory malému počtu pozorování vykazovaly modely obou druhů poměrně dobré diskriminační schopnosti. Somersovo D se v časově extrapolovatelné větvi pohybovalo mezi 0,627 a 0,778 u _P. orbiculare_ a mezi 0,565 a 0,706 u _P. pseudorbiculare_. Zajímavým rozdílem byla závislost výkonnosti na prostorovém rozlišení: zatímco u _P. orbiculare_ bylo ve všech třech modelovacích větvích dosaženo nejvyššího Somersova D při rozlišení 1000 m, u _P. pseudorbiculare_ byly nejúspěšnější modely při rozlišení 200 m. V časově extrapolovatelné větvi však byla výkonnost _P. pseudorbiculare_ při 1000 m velmi podobná (0,694 oproti 0,706). Toto poměrně ostré a konzistetní rozdělení výkonnosti je možné interpretovat dvojím způsobem. V prvním případě by se mohlo jednat o skutečnou ekologickou odpověď druhu na měnící se environmentální faktory, což by znamenalo, že _P. orbiculare_ na základě sebraných dat reaguje spíše na hrubším měřítku, zatímco pro _P. pseudorbiculare_ je jemnější diverzita environmnetálních dat schopná lépe vysvětlit její rozšíření. Na druhou stranu v případě těchto dat se pravděpodobněji jedná o specifické rozložení malého počtu pozorování v prostoru, jehož struktura se vlivem zjemnění měřítka dostatečně nezmění.
+
+U obou druhů byly při odpovídajícím prostorovém rozlišení a v rámci stejné modelovací větve použity totožné sady prediktorů, což umožňuje porovnávat mezi oběma druhy odvozené odpovědi na měnící se environmentální podmínky. Rozdíly mezi modely byly však zachovány v konkrétních ponechaných bivariátních modelech a v jejich relativních váhách a vnitřní struktura těchto modelů tedy zůstává odlišná, což je nevyvratitelným limitem takového srovnání. Zajímavým výsledkem, kterým se oba druhy rodu _Phyteuma_ vymykají ostatním studovaným druhům, je skutečnost, že zahrnutí časově nepřenositelných prediktorů nevedlo ‒ na rozdíl od ostatních studovaných druhů ‒ k systematickému zvýšení diskriminační schopnosti: u _P. orbiculare_ byla výkonnost této větve ve všech rozlišeních nižší než u časově extrapolovatelných modelů, zatímco u _P. pseudorbiculare_ došlo ke zlepšení pouze při 500 m.
+
+Napříč modelovacími větvemi vykazovaly oba druhy podobný základní vztah ke klimatickým podmínkám. V časově extrapolovatelné větvi predikovaná vhodnost výrazně klesala s rostoucí _průměrnou teplotou nejteplejšího čtvrtletí_ (bio10), zatímco ve větvích na všech a na společných prediktorech obdobně klesala směrem k mírnějším zimám, reprezentovaným _minimální teplotou nejchladnějšího měsíce_ (bio06). Současně byly jako méně vhodné hodnoceny nejsušší části srážkových gradientů. Tento obraz doplňovala vyšší vhodnost travinného pokryvu (_landcover_ 60) a holého povrchu (_landcover_ [[[60]]]) oproti stromovému pokryvu (_landcover_ [[[60]]]). Oba modelované taxony tak byly v rámci studovaného území charakterizovány především vazbou na otevřená, chladnější a srážkově bohatší horská stanoviště. V odpovědích na horninový substrát oba druhy spojovala především nízká vhodnost silikátové kategorie (_bedrock_ 2), zatímco karbonátová (_bedrock_ 1) i smíšená (_bedrock_ 3) podloží byla z hlediska predikované vhodnosti příznivější.
+
+Z hlediska klimatických proměnných docházelo opakovaně k nejzajímavějším rozdílům mezi druhy u šrážkových prediktorů. U _P. orbiculare_ měly v časově extrapolovatelné větvi nejvyšší příspěvek _srážky nejchladnějšího čtvrtletí_ (bio19), zatímco u _P. pseudorbiculare_ měly výrazně vyšší příspěvek _srážky nejteplejšího čtvrtletí_ (bio18). Obdobný rozdíl byl patrný i ve větvi se společnými prediktory, kde u _P. orbiculare_ více vystupoval _roční úhrn srážek_ (bio12), kdežto u _P. pseudorbiculare_ byly výrazněji zastoupeny _srážky nejsuššího měsíce_ (bio14). Srážkové křivky _P. pseudorbiculare_ současně vykazovaly výraznější lokální maxima a propady, zejména u bio14 a bio18, zatímco u _P. orbiculare_ po počátečním vzestupu vhodnost většinou zůstávala vysoká nebo dále rostla. Interpretace této členitosti je však problematická vzhledem k malému počtu presencí. Opakovaně vyšší příspěvek srážek teplé a suché části roku u _P. pseudorbiculare_ nicméně nabízí hypotézu, že tento druh preferuje stanoviště, která udržují vláhu i přes relativně sušší období. Má terénní zkušenost tuto domněnku do jisté míry podporuje, jelikož jsem _P. pseudorbiculare_ nalézal častěji v zapojené vegetaci s vyvinutou půdou a ve sníženinách podélně se spádnicí.
+
+Vedle srážkových poměrů se druhy lišily také ve vztahu k půdním a topografickým prediktorům. Ve větvi se společnými prediktory dosahovala vhodnost pro _P. orbiculare_ širokého maxima ve střední části gradientu hloubky půdy, zatímco u _P. pseudorbiculare_ byla zvýšená především v mělčí až střední části gradientu a u hlubších půd výrazně klesala. Při rozlišení 100 m se druhy odlišovaly také reakcí na vnitřní _elevační variabilitu buňky_ (dem_sd), s jejímž růstem vhodnost pro _P. orbiculare_ vzrůstala, ale u _P. pseudorbiculare_ při vyšších hodnotách klesala. Důležitým faktem však nadále zůstává, že topografické prediktory měly ve všech modelech relativně menší příspěvek k finálnímu ESM modelu než prediktory klimatické.
+
+Společné rysy odvozených vztahů byly patrné i v prostorových projekcích na současné podmínky./* Při jejich porovnání je třeba zohlednit rozdílné rozlišení nejúspěšnějších modelů obou druhů a sledovat také projekce při shodném grain. */ Oba druhy vykazovaly zvýšenou vhodnost v horském pásu centrálních Dinarid, s výrazným jádrem v oblasti Černé Hory a severní Albánie. U _P. orbiculare_ byl vyšší predikovaná vhodnost do této oblasti koncentrována, zatímco zbytek studovaného území byl predikován jako relativně málo vhodný. Tento výsledek působí poněkud nedůvěryhodně, jelikož známý areál tohoto druhu se rozkládá po velké části Evropy @tutin_4, včetně České republiky, kde je tento druh nalézán v planárním až submontánním stupni @kovanda2000phyteuma. Výsledky modelování tohoto druhu tak pravděpodobně představují ukázkový případ _niche truncation_, kdy v důsledku absence pozorování z určité části environmentálního prostoru dochází k neúplnému zachycení ekologické niky druhu @chevalier2022accounting. Pro druh _P. pseudorbiculare_ je soustředění vyšší predikované vhodnosti do vyšších poloh centrálních Dinarid očekávatelné. U tohoto druhu však modely také vymezovaly oblasti s vyšší vhodností v horských polohách severozápadní části studovaného území, zejména v časově extrapolovatelné větvi. Vzhledem k vágně formulovaným dosavadním znalostem o rozšíření tohoto druhu ‒ obvykle formulovaných jako "rostlina západního Balkánu" @tutin_4 ‒ je výsledek modelu přijatelný.
+
+Podobnost obou druhů se promítala také do projekcí rozšíření vhodných podmínek v minulosti. Projekce do LGM naznačují oslabení současného výrazného jádra v jihovýchodní části Dinarid a naopak nárůst potenciálně vhodných podmínek v ostatních částech studovaného území. U druhu _P. orbiculare_ při tom bylo oslabení tohoto jádra slabší a doprovázené nárůstem predikované vhodnosti v níže položených vnitrozemských oblastech. Predikce pro druh _P. pseudorbiculare_ naopak ukazuje výrazně radikálnější ztrátu vhodných podmínek v nejvyšších polohách Dinarid se zvýšenou vhodností v severozápadní části studovaného území, tj. slovinském Krasu a navazujících oblastech Chorvatsko-Bosenských pohoří. Izolované ostrovy vyšší predikované vhodnosti se však nacházejí také v horském pásmu na jihozápadě Srbska. Chladnější klima tedy v těchto projekcích nevedlo k jednoduchému plošnému zvýšení vhodnosti, které by bylo možné očekávat pouze na základě klesající odpovědi na letní teplotu, ačkoli částečným vysvětlením by u druhu _P. pseudorbiculare_ mohla být vazba na relativně kontinentálnější klima, reprezentované vyšší predikovanou vhodností u vyšších hodnot klimatického prediktoru bio04 (_teplotní sezonalita_). Vedle teploty je proto třeba uvažovat také změny srážkových poměrů, na něž oba druhy vykazovaly výrazné odpovědi. Zejména zvýšení srážek v nejteplejším (bio18) i nejchladnějším (bio19) čtvrtletí mohlo přispívat k nárůstu vhodnosti v severozápadní části studovaného území. Naopak pokles srážek nejteplejšího čtvrtletí v jihovýchodních Dinaridech mohl příznivý účinek ochlazení tlumit a spolu se změnami teplotní sezonality přispívat k úbytku současného jádra vhodnosti. Projekce do období holocénního klimatického optima u obou druhů předpovídaly výrazné oslabení současné vhodnosti a převahu nízkých predikovaných hodnot. Výsledky tak naznačují, že v tomto období mohlo ddojít k zásadnímu úbytku vhodných stanovišť. Na druhou stranu jsou tyto projekce kozistentně zatíženy vysokými hodnotami metriky Shape, zejména v severní a vnitrozemské části studovaného území. Tato výraznější environmentální odlišnost od trénovacích dat omezuje jistotu, s jakou lze předpokládaný úbytek vhodných podmínek během HCO na základě výsledků modelu interpretovat/* a je tedy dobře možné, že druhy toto období přežívaly v refugiích, která mohla být facilitována lokálními topografickými podmínkami,případně činností člověka. */.
+
+Také budoucí projekce obou druhů naznačovaly pokles vhodnosti patrný již v období 2041–2070. V tomto časovém řezu byly rozdíly mezi scénáři SSP poměrně malé a prostorové rozložení potenciálně vhodných stanovišť zůstávalo podobné. Výrazněji se scénáře rozcházely v pozdějším období 2071–2100: u scénáře SSP1-2.6 docházelo pouze k malým změnám, zatímco při SSP3-7.0 a zejména SSP5-8.5 docházelo k silnému úbytku potenciálně vhodných stanovišť. Intenzita úbytku predikované vhodnosti při tom byla výrazně vyšší u druhu _P. orbiculare_, kde projekce směrem ke konci století naznačovala úplné vymizení vhodných stanovišť, včetně významného poklesu vhodnosti v oblasti jihozápadních Dinarid. U _P. pseudorbiculare_ naproti tomu přetrvávaly rozsáhlejší oblasti slabé až střední vhodnosti také v severozápadní části studovaného území, a to i na konci století při SSP5-8.5. Výsledky tak naznačují podobný směr reakce na budoucí klimatické podmínky, avšak s rozdílným prostorovým průběhem a intenzitou.
+
+Podobnost modelových výsledků je zajímavá také vzhledem k nejednotnému taxonomickému pojetí obou druhů. Zatímco zpracování čeledi _Campanulaceae_ v Euro+Med PlantBase uznává _P. pseudorbiculare_ jako samostatný druh (Castroviejo et al., 2010), databáze Plants of the World Online jej zahrnuje mezi synonyma _P. orbiculare_ @kew2026phyteuma. Možnost jeho zahrnutí do šířeji pojatého _P. orbiculare_ výslovně uvádějí také Dimopoulos et al. (2013 in #cite(<strid_flora_greece>, form: "prose"). Výsledky této práce ukazují, že oba samostatně modelované taxony sdílejí výraznou část odvozených klimatických vztahů, současně však vykazují opakované rozdíly v odpovědích na srážky, půdu a topografii. Samotné SDM proto neposkytují jednoznačnou oporu ani pro jejich sloučení, ani pro jejich taxonomické oddělení. Podobné odpovědi na použité environmentální prediktory jsou slučitelné s existencí rozdílů, které tyto prediktory nezachycují, zatímco odlišné křivky mohou částečně vyplývat z malého počtu a prostorového rozmístění presencí. Výsledky tak poskytují podklad pro cílené porovnání stanovišť a populací obou taxonů, především jejich vztahu k dostupnosti vláhy během teplé a suché části roku, hloubce půdy a charakteru reliéfu.
+
+Podobnosti i dílčí rozdíly ve výsledných ekologických nárocích obou druhů jsou zajímavé také v kontextu jejich nejednotného taxonomického pojetí. Zatímco pojetí čeledi _Campanulaceae_ v Euro+Med PlantBase uznává _P. pseudorbiculare_ jako samostatný druh @castroviejo2010campanulaceae @tutin_4 @josifovic_6 a tuto domněnku potvrzují i studie postavené na molekulárních znacích @schneeweiss2013 @smycka2022tempo, databáze Plants of the World Online jej zahrnuje mezi synonyma _P. orbiculare_ @kew2026phyteuma. Možnost jeho zahrnutí do šířeji pojatého P. orbiculare připouštějí také Dimopoulos et al. (2013 in #cite(<strid_flora_greece>, form: "prose")). Výsledky této práce naznačují značnou podobnost ekologických nároků obou taxonů, přestože opakované rozdíly v odpovědích na srážkové, půdní a topografické prediktory mohou poukazovat na určitou míru jejich ekologické diferenciace. Na druhou stranu jsou tyto výsledky postaveny na poměrně malém počtu pozorování, což zobecnitelnost odvozených odpovědí na environmentální gradienty komplikuje. Zajímavým předmětem dalšího studia by proto bylo prozkoumání genetické struktury populací zastoupených ve vstupních datech a posouzení, do jaké míry se případná genetická diferenciace shoduje se zde pozorovanými rozdíly v ekologických nárocích.
+
+#pagebreak(weak: true)
+== _Saxifraga blavii_
+
+Pro prezentaci výsledků modelování druhu Saxifraga blavii jsem v rámci větve na všech prediktorech i větve na extrapolovatelných prediktorech vybral ESM v prostorovém rozlišení 1000 m. Podrobné výstupy všech vytvořených modelů, včetně prostorových projekcí a bivariátních grafů metriky Shape, uvádím v druhové příloze (append_SB.pdf).
+
+#heading(level: 3, outlined: false, numbering: none)[Všechny prediktory ‒ 1000 m]
+
+#figure(
+  esm_shape_noextrapol(
+    "SB",
+    1000,
+    colin: "all_selected",
+  ),
+  caption: [Vlevo projekce nejúspěšnějšího ESM pro druh _Saxifraga blavii_ v rozlišení 1000 m (Somersovo D: 0,65). Vpravo prostorová ditribuce metriky Shape pro data, na která byl model projektován.],
+)
+
+#[
+  #show figure.where(kind: image): set block(breakable: true)
+
+  #figure(
+    response-curves-grid(
+      "SB",
+      1000,
+      "complex",
+      colinearity: "all_selected",
+      extrapolation: "noextrapol",
+      columns: 5,
+    ),
+    caption: [Křivky odpovědí druhu _Saxifraga blavii_ v rozlišení 1000 m. Vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.],
+  )
+]
+
+#heading(level: 3, outlined: false, numbering: none)[Společné prediktory]
 
 #figure(
   image(
@@ -1172,83 +1277,17 @@ V poslední kapitole výsledků jsou uvedeny výstupy modelů založených na sp
   caption: [Křivky odpovědí druhu _Saxifraga blavii_ na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.],
 )
 
+#heading(level: 3, outlined: false, numbering: none)[Časově extrapolovatelné prediktory ‒ 1000 m]
 
-// # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
-// diskuse
-#pagebreak()
-= Diskuse
+#extrapol_proj_grid(
+  species: "SB",
+  grain: 1000,
+  caption: "Projekce pro nejúspěšněnší ESM druhu Saxifraga blavii v rozlišení 1000 m (Somersovo D: 0,693).",
+)
 
-#v(10pt)
+#heading(level: 3, outlined: false, numbering: none)[Diskuse výsledků]
 
-Cílem této práce bylo prostřednictvím modelů rozšíření druhů popsat vztahy mezi výskytem 6 západobalkánských horských rostlin a dostupnými environmentálními prediktory a tyto vztahy následně využít k prostorovým projekcím vhodnosti stanovišť v současných, minulých a hypotetických budoucích podmínkách. Napříč studovanými druhy se podařilo shromáždit variabilní množství výskytových dat, která se lišila svým původem a prostorovým rozložením. Výsledky ukazují, že rozšíření studovaných druhů lze do různé míry vysvětlit kombinací zvolených prediktorů, ale výsledky se zásadně liší mezi jednotlivými druhy i velikostmi _grain_.
-Projekce odvozených vztahů na současné podmínky prostředí ukazují převážně ostrůvkovité rozložení vhodných stanovišť, soustředěné do vyšších poloh západobalkánských pohoří. Projekce do posledního glaciálního maxima naznačují druhově specifické změny prostorového rozložení vhodných podmínek: u některých druhů se projevovalo jejich větší rozšíření i do podhorských oblastí, zatímco u jiných přesun mezi jednotlivými částmi studovaného území, případně docházelo pouze ke kvalitativní změně vhodných stanovišt na stejných loklaitách. Pro období holocénního klimatického optima modely obecně předpovídaly omezení ploch s vyšší vhodností, tyto projekce však byly často spojeny s vyšší mírou environmentální extrapolace. Budoucí projekce napříč druhy převážně naznačují postupné zmenšování a fragmentaci vhodných stanovišť, přičemž intenzita i prostorový průběh těchto změn se mezi druhy liší. Prostorová struktura projekcí byla napříč velikostmi grain pro jeden druh většinou podobná. Výrazné rozdíly mezi druhy i velikostmi grain byly patrné také v predikční výkonnosti jednotlivých modelů. Porovnání prostorových rozlišení nepotvrdilo existenci jednoho obecně optimálního měřítka, jelikož některé druhy byly lépe modelovány v jemnějších a jiné v hrubších zrnech. Metrika Shape zároveň ukázala, že míra opory projekcí v trénovacích datech je v prostoru a mezi časovými řezy různá, poměrně dobrou oporu mají predikce vhodných stanovišť na současných environmentálních podmínkách, zatímco projekce v čase vykazují o výrazně vyšší míru environmentální novosti.
-
-== _Gentiana dinarica_
-
-Pro modelování rozšíření _Gentiana dinarica_ bylo v závislosti na prostorovém rozlišení dostupných 32 až 49 presenčních a 240 až 552 absenčních pozorování, přičemž všechny presence pocházely z vlastního terénního průzkumu. V modelovací větvi trénované na společných prediktorech a na všech dostupných prediktorech patřily mezi nejvýznamnější prediktory především _minimální teplota nejchladnějšího měsíce_ (bio06), _roční úhrn srážek_ (bio12), _srážky nejsuššího měsíce_ (bio14) a dále _hloubka půdy_ a _krajinný pokryv_. Křivky odpovědí ukazují vyšší vhodnost stanovišť na lokalitách s nízkou minimální zimní teplotou a vyšším úhrnem srážek v průběhu roku i nejsuššího měsíce. Z půdních charakteristik byly jako vhodnější hodnoceny oblasti s mělčí půdou, avšak nikoli půdy s nejnižší schopností zadržovat vodu. Celkový příspěvek krajinného pokryvu stoupal se snižujícícm se rozlišením, přičemž nejvyšší predikovaná vhodnost spadala do kategorie 30 (_Grassland_). Při ananlýze modelů trénovaných na společných prediktorech vykazoval druh velmi podobné reakce na výše zmíněné prediktory. Zajímavý je nicméně nárůst predikované vhodnosti u kategorie 40 (_Cropland_) krajinného pokryvu, který je patrný při rozlišení 100 m. Tento vzestup je pravděpodobně zpsoben chybnou klasifikací některých buňěk krajinného pokryvu v disturbovaných částech travinných biotopů, což dokládá úplné vymizení této kategorie při agregaci do větších rozlišení. Ve větvi určené pro časové projekce byly výše zmíněné bioklimatické prediktory (bio06, bio12, bio14) nahrazeny _průměrnou teplotou během nejteplejšího čtvrtletí_ (bio10) a _srážkami nejteplejšího čtvrtletí_ (bio18). Tyto prediktory však naznačovaly analogický vztah, kdy vhodnost stanoviště vzrůstala se snižující se průměrnou teplotou a zvyšujícícmi se srážkami. Výsledné křivky odpovědi druhu je možné interpretovat jako vazbu na otevřená horská prostředí, vyznačující se nižšími teplotami a vyššími srážkami v průběhu celého roku. Zároveň vazba na lokality s mělkou půdou a současně vyhýbání se půdám s nejnižší vodní kapacitou může ukazovat na vazbu k místům, která omezují rozvoj zapojené vegetace, ale zároveň nevysychají natolik, aby znemožňovala dlouhodobé přežívání druhu. Tato představa je v souladu s popisem stanoviště v #cite(<josifovic_5>, form: "prose")  
-
-Zahrnutí půdních proměnných a krajinného pokryvu vedlo ve srovnání s časově extrapolovatelnou větví ke zvýšení diskriminační schopnosti ve třech ze čtyř prostorových rozlišení. Somersovo D se při 1000 m zvýšilo z 0,671 na 0,733, při 200 m z 0,453 na 0,597 a při 100 m z 0,616 na 0,702; pouze při 500 m zůstalo prakticky neměnné. Zlepšení bylo tedy nejvýraznější v rozlišení 200 m, zatímco u nejúspěšnějšího časově extrapolovatelného modelu (500 m) nepřinesly dodatečné proměnné téměř žádný přínos. Toto naznačuje, že půdní podmínky a krajinný pokryv mohou pomáhat rozlišit lokální vhodnost uvnitř klimaticky vhodných horských oblastí, avšak základní regionální rozmístění druhu je již poměrně dobře určeno klimatem, topografií a podložím. Zde je však nutné zdůraznit, že výsledek není vhodné interpretovat jako čistý vliv půdních a vegetačních prediktorů, jelikož mezi modelovacími větvemi a rozlišeními částečně měnilo i složení ostatních prediktorů.
-
-Projekce na současné podmínky porstředí lokalizovaly nejvyšší vhodnost do izolovaných horských oblastí centrálních a jihovýchodních Dinarid, navazujících západobalkánských pohoří a středně vysokou vhodnost stanovišť predikovaly i v severozápadní části studované oblasti. Na druhou stranu nížiny a i vyšší polohy na jihovýchodě oblasti byly predikovány jako nevhodné. Tento základní prostorový vzorec byl stabilní napříč modelovacími větvemi i prostorovými rozlišeními a jemnější modely dále rozdělovaly vhodné horské celky do podrobnější mozaiky. Projekce se tak dobře shodují s dosavadní rámcovou znalostí západobalkánské části areálu @josifovic_5.
-
-Pro časové projekce byl jako nejúspěšnější vybrán model v rozlišení 500 m se Somersovým D 0,721. Křivky odpovědí tohoto modelu spojovaly vhodnost především s chladnějšími letními podmínkami a vyššími srážkami během teplého a suchého období. Během posledního glaciálního maxima model předpovídal zeslabení vhodnosti stanovišť v současných centrech výskytu v centrálních Dinaridech a naopak zvýšení potenciální vhodnosti v severozápadní části studovaného území. Takový posun jde proti očekávání, že by se vhodné lokality pro výskyt druhu mohly vyskytovat v obvodových částech pohoří a pravděpodobně také v jejich centrálních částech @holderegger2009discussion. Současně byla projekce doprovázena relativně nízkými hodnotami Shape a nelze tudíž předpokládát, že by byl výsledek pro LGM utvářen chybovostí způsobenou extrapolací odvozených vztahů mimo environmentální podmínky dostupné v trénovacích datech. Skutečné rozšíření vhodných stanovišť během glaciálu však vedle klimatu pravděpodobně ovlivňovalo velké množství dalších faktorů jako na příklad reakce jiných druhů společenstva a dostupnost vhodných mikroklimaticky ovlivněných stanovišť.
-Projekce do holocenního klimatického optima ukazovala téměř úplné vymizení vhodných podmínek, současně však právě tato projekce vykazovala rozsáhlé oblasti vysokých hodnot Shape ‒ zvláště s přibývající kontinentalitou. Model tedy napovídá, že během HCO mohlo dojít k razantnímu omezení vhodných podmínek ve studované oblasti, ale celková predikce je zatížena vyšší mírou extrapolace než je tomu v podmínkách LGM. Toto omezení mohlo být způsobeno přímo oteplením a rozvojem zapojené vegetace i ve vyšších polohách.
-
-Budoucí projekce shodně naznačovaly postupné omezování a fragmentaci vhodných podmínek, přičemž rozdíly mezi emisními scénáři byly menší v období 2041–2070 než v období 2071–2100. Nejméně výrazný úbytek byl predikován ve scénáři SSP1-2.6, zatímco při SSP3-7.0 a zejména SSP5-8.5 zůstávaly na konci století pouze malé izolované oblasti vyšší vhodnosti v oblasti pohoří Prokletije. Směrodatná odchylka mezi projekcemi na základě jednotlivých _earth system models_ byla ve všech scénářích i časových řezech ve většině území relativně nízká (maximálně okolo 0,1), což ukazuje na obecnou shodu v predikované změně podmínek napříč modely. Z hlediska environmentální extrapolace vykazovaly jádrové oblasti současného rozšíření poměrně nízké hodnoty Shape, což podobně jako u projekce do LGM poukazuje na skutečnost, že změna v rozložení predikovaných vhodných stanovišť pravděpodobně není způsobena extrapolační chybou, nýbrž změnou podmínek reprezentovaných prediktory. Vysoké hodnoty této metriky jsou patrné pouze v nížinách, severovýchodní a jihovýchodní části studovaného území. Předpokládané budoucí zmenšování a fragmentace vhodných stanovišť mohou být závažné kvůli omezenému prostoru pro další elevační posun a rostoucí izolaci vrcholových populací. Je zároveň možné, že lokální mikrorefugia mohou ústup druhu částečně zpomalit a umožní populacím přežívat na izolovaných lokalitách i přes změny v okolním prostředí.
-
-== _Gentiana tergestina_
-
-Pro modelování rozšíření druhu _Gentiana tergestina_ bylo v závislosti na prostorovém rozlišení dostupných 136 až 242 presenčních a 179 až 418 absenčních pozorování, což představovalo nejpočetnější soubor presencí ze všech studovaných druhů. Přesto modely vykazovaly napříč všemi modelovacími větvemi pouze poměrně nízkou diskriminační schopnost. Somersovo D se u časově extrapolovatelných modelů pohybovalo mezi 0,390 a 0,480 a po zahrnutí všech dostupných prediktorů došlo jenom k malému posunu na hodnoty mezi 0,356 a 0,519. Nejvyšší hodnoty bylo konzistentně dosaženo při rozlišení 200 m, avšak ani zde nebylo rozdělení predikcí pro presence a absence zřetelně oddělené. Samotný vysoký počet výskytových záznamů tedy v tomto případě nevedl k přesnějšímu vymezení environmentálních podmínek asociovaných s výskytem druhu. To může souviset s jeho relativně širokou ekologickou amplitudou, ale také s tím, že presence a absence ve studované oblasti zaujímají značně podobný environmentální prostor. Zároveň byla část presenčních dat převzata z databáze Flora Croatica Database, zatímco absence pocházely pouze z vlastního terénního průzkumu. Tento fakt způsobil nerovnoměrné zastoupení presnecí a absencí v prostoru, kdy pro chorvatské lokality absence chyběly, což se pravděpodobně promítlo i do rozložení observačních hodnot v prostoru environmentálním.
-
-Na rozdíl od _Gentiana dinarica_ neposkytovaly křivky odpovědí _Gentiana tergestina_ jednoznačný obraz klimatických nároků druhu. U téměř všech bioklimatických proměnných byly patrné nepravidelné průběhy s několika lokálními optimy vhodnosti oddělenými různě hlubokými propady. Takové tvary jsou obtížně ekologicky interpretovatelné a pravděpodobně neodpovídají skutečným fyziologickým optimům druhu. Situaci nezlepšovaly ani topografické proměnné, jelikož křivky odpovědí druhu na jejich gradienty vykazovaly téměř vždy plochý průběh, pouze občas s mírným náznakem změny vhodnosti (např. sklon u prediktoru TWI). Výraznější a ekologicky lépe interpretovatelné vztahy poskytoval krajinný pokryv, kde byly jako vhodnější hodnoceny především kategorie 30 (_Grassland_) a 60 (_Bare/Sparse vegetation_), a horninový substrát, u kterého modely zvýhodňovaly kategorii 1 zahrnující karbonátové a obecně bazické horniny. Takový výsledek odpovídá známému výskytu druhu na otevřených vápencových trávnících @josifovic_5. Zahrnutí půdních proměnných a krajinného pokryvu však nevedlo k systematickému zlepšení modelů. Ve srovnání s časově extrapolovatelnou větví vzrostlo Somersovo D při 200 m z 0,480 na 0,519 a při 100 m z 0,404 na 0,426, zatímco při 500 a 1000 m se diskriminační schopnost mírně snížila. Přidané proměnné tedy poskytly určitou informaci v jemnějších prostorových rozlišeních, ale nedokázaly odstranit základní překryv mezi environmentálními podmínkami presencí a absencí.
-
-Jedním z možných důvodů slabé diskriminační schopnosti může být také vynechání relevantních bioklimatických prediktorů. U ostatních studovaných druhů patřily teplotní prediktory mezi hlavní proměnné oddělující vysokohorské lokality od níže položených oblastí. U druhu _Gentiana tergestina_ sice například _průměrná teplota nejteplejšího čtvrtletí_ (bio10) patřila mezi významnější proměnné časově extrapolovatelné větve a _minimální teplota nejchladnějšího měsíce_ (bio06) byla zahrnuta v dalších modelovacích větvích, reakce druhu však nebyly dostatečně silné a konzistentní, aby modely jednoznačně omezily na vyšší horské polohy. Je tedy možné, že výběr prediktorů na základě kolinearity a skutečná širší teplotní tolerance druhu vedla k tomu, že modelům chybí silný gradient, který by oddělil vhodné a nevhodné oblasti. To samo o sobě nemusí být ekologicky nereálné, jelikož dle literatury druh _Gentiana tergestina_ není striktně alpinským druhem a na Balkáně se vyskytuje i ve výrazně nižších polohách (např. slovinský Kras @gt_col).
-
-Ačkoli je interpretovatelnost prostorových projekcí nejistá, vykazovaly podobný obecný trend jako u druhu _Gentiana dinarica_.  Během posledního glaciálního maxima došlo podle modelu k poklesu vhodnosti v centrální části Dinarid a naopak ke zvýšení vhodnosti některých horských masivů na periferii studované oblasti a projekce do holocenního klimatického optima ukazovala výrazné omezení vhodných podmínek v centrální části studovaného území a jejich přetrvávání především na severozápadě. Budoucí scénáře shodně ukazovaly postupný pokles vhodnosti, který se však projevoval spíše celkovým snížením predikovaných hodnot než významnější změnou jejich prostorového rozložení. Vzhledem k nízké diskriminační schopnosti výchozího modelu a nepravidelným křivkám odpovědí je však nutné k těmto výsledkům přistupovat s rezervou. Široké projekce modelu na všech dostupných prediktorech mohou zároveň souviset se strukturou výskytových dat a vysokým významem krajinného pokryvu, jelikož kategorie 30 (_Grassland_) nerozlišuje ekologicky odlišná travinná společenstva. Zaměření terénního sběru bylo výhradně na horské lokality, kde byla předpokládána přítomnost zájmových druhů, což mohlo způsobit, že model neměl možnost rozlišit horská travinná stanoviště s výskytem druhu od nížinných travinných biotopů. Doplnění cíleně sbíraných absencí z těchto stanovišť by proto mohlo ukázat, zda je rozsáhlá predikovaná vhodnost skutečným projevem široké ekologické valence druhu _Gentiana tergestina_, či částečně důsledkem nedostatečného pokrytí environmentálního prostoru absenčními daty.
-
-== _Primula kitaibeliana_
-
-Pro modelování rozšíření _Primula kitaibeliana_ bylo v závislosti na prostorovém rozlišení dostupných 43 až 70 presenčních a 272 až 601 absenčních pozorování. Na rozdíl od ostatních studovaných druhů však všechny presence pocházely výhradně z Flora Croatica Database @flora_croatica_database, zatímco během vlastního terénního průzkumu nebyla zaznamenána ani jediná presence druhu. Tato struktura dat představuje zásadní interpretační omezení výsledků, jelikož jsou modely postaveny primárně na datech, která byla sebrána podle neznámé metodiky a v geograficky izolovaném prostoru.
-
-Nápadným výsledkem byla mimořádně silná závislost diskriminační schopnosti modelů na prostorovém rozlišení. U časově extrapolovatelné větve vzrostlo Somersovo D z −0,137 při rozlišení 1000 m na 0,697 při 500 m a 0,839 při 200 m, zatímco při 100 m mírně pokleslo na 0,787. Obdobný, ještě výraznější trend vykazovaly modely se všemi dostupnými prediktory, kde Somersovo D vzrostlo z 0,433 při 1000 m na 0,690 při 500 m a 0,904 při 200 m, přičemž při 100 m zůstalo velmi vysoké (0,895). Význam samotného prostorového rozlišení podporuje také větev modelů založená na společné sadě prediktorů, v níž se Somersovo D měnilo z 0,514 přes 0,665 až na 0,895 při 200 m a při dalším zjemnění na 100 m se již nezvyšovalo. Zvláštní pozornost si v tomto případě zasluhuje záporný výsledek extrapolovatelné větve při rozlišení 1000 m, kdy souhrnné Somersovo D vyšlo -0,137. Tento výsledek je pravděpodobně částečně způsoben prostorově oddělenou cross-validací, kdy v některých bězích modelu odvozené vztahy nebyly schopny správně predikovat testovací část foldu, avšak při opakovaném průměrování (nejprve uvnitř jednoho algoritmu a následně mezi algoritmy, viz @fig:ESM), nebylo nikdy dosaženo hodnot $<0$ a tento výsledek emergoval až při výpočtu finálního Somersova D z vážených průměrných predikcí. Dalším zajímavým aspektem tohoto výsledku je, že ve větvích na společných prediktorech a na všech prediktorech dosahoval model již kladných výsledků (0,514, resp. 0,433). Ttyto modely byly trénovány na stejných observačních datech, včetně jejich identického rozdělení do CV foldů, a není tedy možné vysvětlit zápornou hodnotu Somersova D pouze rozložením observačních dat. Jedná se tedy o dosažitelnou hodnotu z hlediska modelovacího procesu, který je ale silným varováním, že výsledky modelů jsou zatíženy konkrétní volbou prediktorů, prostorovým rozložením pozorování (a jejich rozdělením do CV foldů) a perspektivou ‒ _grain_ ‒ z jaké na rozšíření druhu pohlížíme.
-
-Silný nárůst výkonnosti směrem k 200 m je nicméně ekologicky zajímavý vzhledem k charakteru stanovišť druhu. _Primula kitaibeliana_ je popisována především z kamenitých pastvin a skalních štěrbin @zhang2004, tedy z prostorově omezených habitatů, jejichž signál může být při hrubé agregaci ztracen. Na druhou stranu další zjemnění ze 200 na 100 m již modelovou výkonnost nezlepšovalo, což odpovídá poznatku, že nejjemnější dostupné rozlišení nemusí být automaticky optimální @manzoor2018species.
-
-U nejúspěšnějších modelů _Primula kitaibeliana_ se napříč modelovacími větvemi opakovala především vazba na poměrně úzce vymezenou kombinaci klimatických podmínek. Ve větvi založené na všech dostupných prediktorech patřily mezi nejvýznamnější proměnné _minimální měsíční průměr teplot v průběhu roku_ (bio06), _roční úhrn srážek_ (bio12) a _nejnižší měsíční úhrn srážek v průběhu roku_ (bio14), jejichž křivky vykazovaly zřetelná optima. Predikovaná vhodnost byla nízká při velmi chladných zimách, prudce vzrůstala ke středně nízkým zimním teplotám a při nejmírnějších podmínkách opět klesala. Obdobně byla nejvyšší vhodnost spojena s ročními srážkami přibližně kolem 1800–2100 mm a se středními hodnotami srážek nejsuššího měsíce, zatímco výrazně sušší i vlhčí podmínky byly hodnoceny jako méně vhodné. Ve větvi se společnými prediktory byly tato optima velmi konzistetní napříč všemi rozlišeními. Analogický obraz poskytovala i větev určená pro časové projekce, přestože zde byly použity jiné klimatické proměnné. Mezi nejvýznamnější patřily _průměrná teplota nejteplejšího čtvrtletí_ (bio10), _srážky nejchladnějšího čtvrtletí_ (bio19), _teplotní sezonalita_ (bio04) a _srážky nejteplejšího čtvrtletí_ (bio18). Vhodnost byla velmi nízká při nejchladnějších letních podmínkách a výrazně rostla směrem k relativně teplejším horským létům, zatímco u bio18 a bio19 byla nejvyšší převážně ve středních částech srážkových gradientů a při jejich nejvyšších hodnotách opět klesala. Velmi konzistentní byla současně silná preference kategorie 1 horninového substrátu zahrnující karbonátové a bazické horniny, která dobře odpovídá uváděnému výskytu druhu na vápencových stanovištích @zhang2004. Zároveň ale k výsledné podobě modelů významěji přispívaly prediktory _hloubka půdy_ a _krajinný pokryv_, jejichž výsledky nepředstavují ekologicky rozumně interpretovatelné odpovědi. Dle modelů vzrůstala vhodnost se zvětšující se hloubkou půdy a zároveň byla nejvhodněji klasifikována kategorie 1 krajinného pokryvu (_Tree cover_). Tento výsledek je v rozporu s dosavadní znalostí ekologie druhu uváděného z otevřených horských pastvin a skalních štěrbin @zhang2004.
-
-Modely tedy charakterizovaly druh _Primula kitaibeliana_ jako vázaný na karbonátové podloží a poměrně úzce vymezenou část bioklimatických gradientů v jejich středech. Tato představa je slučitelná s doloženým rozšířením druhu, které je omezeno na disjunktní oblasti Velebitu a centrální Bosny a Hercegoviny. Nezodpovězenou otázkou však zůstává, nakolik zřetelná optima klimatických křivek představují skutečné fyziologické limity druhu. Chladnější a srážkově bohatší části gradientů jsou v použitých datech zastoupeny absencemi z centrálních Dinarid, zatímco všechny modelované presence pocházejí ze západního Chorvatska. Model tak nutně vysvětluje extrémější podmínky vyšších oblastí Dinarid jako pro druh nevhodné. Takový výsledek může tedy opravdu znamenat, že druh se vyhýbá klimaticky extrémějším lokalitám, ale stejně tak reálné může být vysvětlení, že druh nekolonizoval vyšší polohy kvůli omezené disperzi, případně stanovištní historii.
-
-Tento rozkol dobře ilustrují prostorové projekce odvozených vztahů. Současná projekce nejúspěšnějšího modelu se všemi dostupnými prediktory vymezuje rozsáhlé oblasti s vyšší vhodností napříč celým studovaným územím, avšak systematicky vynechává nejvyšší partie centrálních Dinarid. Právě v těchto oblastech probíhala značná část terénního průzkumu a v trénovacích datech jsou reprezentovány výhradně absencemi. Prostorový obraz tak odpovídá výše popsaným křivkám odpovědí: podmínky charakteristické pro nejvyšší a klimaticky extrémnější části Dinarid jsou modelem hodnoceny jako nevhodné, ale jak již bylo popsáno výše, těžko rozhodnout, zda jde o skutečné omezení druhu, nebo důsledek struktury vstupních dat.
-
-Časové projekce se u druhu _Primula kitaibeliana_ chovají odlišně od ostatních studovaných druhů. Projekce do LGM naznačuje změnu prostorového rozložení vhodných stanovišť, kdy vhodnější podmínky zůstávají zachovány zejména v horských masivech podél jadranského pobřeží, zatímco v kontinentálnější části studovaného území jejich zastoupení klesá. Naopak v jižní části studovaného území, zejména v Albánii, dochází k nárůstu predikované vhodnosti. Ještě výraznější odlišnost od ostatních studovaných druhů představuje projekce do holocénního klimatického optima. Nedochází zde k rozsáhlému úbytku vhodnosti a naopak některé vysokohorské oblasti centrálních Dinarid, které jsou v současné projekci hodnoceny jako nevhodné, se stávají vhodnějšími. Opět ale dochází u této projekce k nárůstu hodnot metriky Shape, jejíž nízké hodnoty jsou lokalizovány téměř výhradně podél pobřeží Jadranu, což snižuje důvěryhodnost predikované vhodnosti v centrálních Dinaridech.
-
-Pro projekce do potenciálního budoucího klimatu modely nenaznačují plošný úbytek vhodných stanovišť, jako u jiných studovaných druhů, ale naopak zvýšení vhodnosti některých nejvyšších částí Dinarid, které jsou za současných podmínek hodnoceny jako nevhodné. Tento výsledek je tedy podobný projekci do HCO, avšak v případě budoucích projekcí nedosahuje metrika Shape tak vysokých hodnot. V tomto ohledu představuje _Primula kitaibeliana_ mezi studovanými druhy poměrně neobvyklý případ, jelikož u všech ostatních druhů budoucí projekce ukazují spíše zmenšování a fragmentaci vhodných stanovišť. Avšak při rychlosti současných klimatických změn a současném omezeném rozšíření druhu, jde jen těžko předpokládat, že by se druh do lokalit s potenciálním budoucím rozvojem vhodných stanovišť zvládl rozšířit.
-
-== _Phyteuma orbiculare_ a _Phyteuma pseudorbiculare_
-
-Pro modelování rozšíření druhů _Phyteuma orbiculare_ a _Phyteuma pseudorbiculare_ bylo dostupných nejméně presenčních pozorování ze všech studovaných druhů. V závislosti na prostorovém rozlišení bylo pro _P. orbiculare_ dostupných 21 až 31 presencí a 251 až 570 absencí, zatímco pro _P. pseudorbiculare_ 20 až 22 presencí a 252 až 579 absencí a všechna tato pozorování pocházela z vlastního terénního průzkumu. Navzdory malému počtu pozorování vykazovaly modely obou druhů poměrně dobré diskriminační schopnosti. Somersovo D se v časově extrapolovatelné větvi pohybovalo mezi 0,627 a 0,778 u _P. orbiculare_ a mezi 0,565 a 0,706 u _P. pseudorbiculare_. Zajímavým rozdílem byla závislost výkonnosti na prostorovém rozlišení: zatímco u _P. orbiculare_ bylo ve všech třech modelovacích větvích dosaženo nejvyššího Somersova D při rozlišení 1000 m, u _P. pseudorbiculare_ byly nejúspěšnější modely při rozlišení 200 m. V časově extrapolovatelné větvi však byla výkonnost _P. pseudorbiculare_ při 1000 m velmi podobná (0,694 oproti 0,706). Toto poměrně ostré a konzistetní rozdělení výkonnosti je možné interpretovat dvojím způsobem. V prvním případě by se mohlo jednat o skutečnou ekologickou odpověď druhu na měnící se environmentální faktory, což by znamenalo, že _P. orbiculare_ na základě sebraných dat reaguje spíše na hrubším měřítku, zatímco pro _P. pseudorbiculare_ je jemnější diverzita environmnetálních dat schopná lépe vysvětlit její rozšíření. Na druhou stranu v případě těchto dat se pravděpodobněji jedná o specifické rozložení malého počtu pozorování v prostoru, jehož struktura se vlivem zjemnění měřítka dostatečně nezmění. 
-
-U obou druhů byly při odpovídajícím prostorovém rozlišení a v rámci stejné modelovací větve použity totožné sady prediktorů, což umožňuje porovnávat mezi oběma druhy odvozené odpovědi na měnící se environmentální podmínky. Rozdíly mezi modely byly však zachovány v konkrétních ponechaných bivariátních modelech a v jejich relativních váhách a vnitřní struktura těchto modelů tedy zůstává odlišná, což je nevyvratitelným limitem takového srovnání. Zajímavým výsledkem, kterým se oba druhy rodu _Phyteuma_ vymykají ostatním studovaným druhům, je skutečnost, že zahrnutí časově nepřenositelných prediktorů nevedlo ‒ na rozdíl od ostatních studovaných druhů ‒ k systematickému zvýšení diskriminační schopnosti: u _P. orbiculare_ byla výkonnost této větve ve všech rozlišeních nižší než u časově extrapolovatelných modelů, zatímco u _P. pseudorbiculare_ došlo ke zlepšení pouze při 500 m.
-
-Napříč modelovacími větvemi vykazovaly oba druhy podobný základní vztah ke klimatickým podmínkám. V časově extrapolovatelné větvi predikovaná vhodnost výrazně klesala s rostoucí _průměrnou teplotou nejteplejšího čtvrtletí_ (bio10), zatímco ve větvích na všech a na společných prediktorech obdobně klesala směrem k mírnějším zimám, reprezentovaným _minimální teplotou nejchladnějšího měsíce_ (bio06). Současně byly jako méně vhodné hodnoceny nejsušší části srážkových gradientů. Tento obraz doplňovala vyšší vhodnost travinného pokryvu (_landcover_ 60) a holého povrchu (_landcover_ [[[60]]]) oproti stromovému pokryvu (_landcover_ [[[60]]]). Oba modelované taxony tak byly v rámci studovaného území charakterizovány především vazbou na otevřená, chladnější a srážkově bohatší horská stanoviště. V odpovědích na horninový substrát oba druhy spojovala především nízká vhodnost silikátové kategorie (_bedrock_ 2), zatímco karbonátová (_bedrock_ 1) i smíšená (_bedrock_ 3) podloží byla z hlediska predikované vhodnosti příznivější.
-
-Z hlediska klimatických proměnných docházelo opakovaně k nejzajímavějším rozdílům mezi druhy u šrážkových prediktorů. U _P. orbiculare_ měly v časově extrapolovatelné větvi nejvyšší příspěvek _srážky nejchladnějšího čtvrtletí_ (bio19), zatímco u _P. pseudorbiculare_ měly výrazně vyšší příspěvek _srážky nejteplejšího čtvrtletí_ (bio18). Obdobný rozdíl byl patrný i ve větvi se společnými prediktory, kde u _P. orbiculare_ více vystupoval _roční úhrn srážek_ (bio12), kdežto u _P. pseudorbiculare_ byly výrazněji zastoupeny _srážky nejsuššího měsíce_ (bio14). Srážkové křivky _P. pseudorbiculare_ současně vykazovaly výraznější lokální maxima a propady, zejména u bio14 a bio18, zatímco u _P. orbiculare_ po počátečním vzestupu vhodnost většinou zůstávala vysoká nebo dále rostla. Interpretace této členitosti je však problematická vzhledem k malému počtu presencí. Opakovaně vyšší příspěvek srážek teplé a suché části roku u _P. pseudorbiculare_ nicméně nabízí hypotézu, že tento druh preferuje stanoviště, která udržují vláhu i přes relativně sušší období. Má terénní zkušenost tuto domněnku do jisté míry podporuje, jelikož jsem _P. pseudorbiculare_ nalézal častěji v zapojené vegetaci s vyvinutou půdou a ve sníženinách podélně se spádnicí.
-
-Vedle srážkových poměrů se druhy lišily také ve vztahu k půdním a topografickým prediktorům. Ve větvi se společnými prediktory dosahovala vhodnost pro _P. orbiculare_ širokého maxima ve střední části gradientu hloubky půdy, zatímco u _P. pseudorbiculare_ byla zvýšená především v mělčí až střední části gradientu a u hlubších půd výrazně klesala. Při rozlišení 100 m se druhy odlišovaly také reakcí na vnitřní _elevační variabilitu buňky_ (dem_sd), s jejímž růstem vhodnost pro _P. orbiculare_ vzrůstala, ale u _P. pseudorbiculare_ při vyšších hodnotách klesala. Důležitým faktem však nadále zůstává, že topografické prediktory měly ve všech modelech relativně menší příspěvek k finálnímu ESM modelu než prediktory klimatické.
-
-Společné rysy odvozených vztahů byly patrné i v prostorových projekcích na současné podmínky./* Při jejich porovnání je třeba zohlednit rozdílné rozlišení nejúspěšnějších modelů obou druhů a sledovat také projekce při shodném grain. */ Oba druhy vykazovaly zvýšenou vhodnost v horském pásu centrálních Dinarid, s výrazným jádrem v oblasti Černé Hory a severní Albánie. U _P. orbiculare_ byl vyšší predikovaná vhodnost do této oblasti koncentrována, zatímco zbytek studovaného území byl predikován jako relativně málo vhodný. Tento výsledek působí poněkud nedůvěryhodně, jelikož známý areál tohoto druhu se rozkládá po velké části Evropy @tutin_4, včetně České republiky, kde je tento druh nalézán v planárním až submontánním stupni @kovanda2000phyteuma. Pro druh _P. pseudorbiculare_ je soustředění vyšší predikované vhodnosti do vyšších poloh centrálních Dinarid očekávatelné. U tohoto druhu však modely také vymezovaly oblasti s vyšší vhodností v horských polohách severozápadní části studovaného území, zejména v časově extrapolovatelné větvi. Vzhledem k vágně formulovaným dosavadním znalostem o rozšíření tohoto druhu ‒ obvykle formulovaných jako "rostlina západního Balkánu" @tutin_4 ‒ je výsledek modelu přijatelný.
-
-Podobnost obou druhů se promítala také do projekcí rozšíření vhodných podmínek v minulosti. Projekce do LGM naznačují oslabení současného výrazného jádra v jihovýchodní části Dinarid a naopak nárůst potenciálně vhodných podmínek v ostatních částech studovaného území. U druhu _P. orbiculare_ při tom bylo oslabení tohoto jádra slabší a doprovázené nárůstem predikované vhodnosti v níže položených vnitrozemských oblastech. Predikce pro druh _P. pseudorbiculare_ naopak ukazuje výrazně radikálnější ztrátu vhodných podmínek v nejvyšších polohách Dinarid se zvýšenou vhodností v severozápadní části studovaného území, tj. slovinském Krasu a navazujících oblastech Chorvatsko-Bosenských pohoří. Izolované ostrovy vyšší predikované vhodnosti se však nacházejí také v horském pásmu na jihozápadě Srbska. Chladnější klima tedy v těchto projekcích nevedlo k jednoduchému plošnému zvýšení vhodnosti, které by bylo možné očekávat pouze na základě klesající odpovědi na letní teplotu, ačkoli částečným vysvětlením by u druhu _P. pseudorbiculare_ mohla být vazba na relativně kontinentálnější klima, reprezentované vyšší predikovanou vhodností u vyšších hodnot klimatického prediktoru bio04 (_teplotní sezonalita_). Vedle teploty je proto třeba uvažovat také změny srážkových poměrů, na něž oba druhy vykazovaly výrazné odpovědi. Zejména zvýšení srážek v nejteplejším (bio18) i nejchladnějším (bio19) čtvrtletí mohlo přispívat k nárůstu vhodnosti v severozápadní části studovaného území. Naopak pokles srážek nejteplejšího čtvrtletí v jihovýchodních Dinaridech mohl příznivý účinek ochlazení tlumit a spolu se změnami teplotní sezonality přispívat k úbytku současného jádra vhodnosti. Projekce do období holocénního klimatického optima u obou druhů předpovídaly výrazné oslabení současné vhodnosti a převahu nízkých predikovaných hodnot. Výsledky tak naznačují, že v tomto období mohlo ddojít k zásadnímu úbytku vhodných stanovišť. Na druhou stranu jsou tyto projekce kozistentně zatíženy vysokými hodnotami metriky Shape, zejména v severní a vnitrozemské části studovaného území. Tato výraznější environmentální odlišnost od trénovacích dat omezuje jistotu, s jakou lze předpokládaný úbytek vhodných podmínek během HCO na základě výsledků modelu interpretovat/* a je tedy dobře možné, že druhy toto období přežívaly v refugiích, která mohla být facilitována lokálními topografickými podmínkami,případně činností člověka. */. 
-
-Také budoucí projekce obou druhů naznačovaly pokles vhodnosti patrný již v období 2041–2070. V tomto časovém řezu byly rozdíly mezi scénáři SSP poměrně malé a prostorové rozložení potenciálně vhodných stanovišť zůstávalo podobné. Výrazněji se scénáře rozcházely v pozdějším období 2071–2100: u scénáře SSP1-2.6 docházelo pouze k malým změnám, zatímco při SSP3-7.0 a zejména SSP5-8.5 docházelo k silnému úbytku potenciálně vhodných stanovišť. Intenzita úbytku predikované vhodnosti při tom byla výrazně vyšší u druhu _P. orbiculare_, kde projekce směrem ke konci století naznačovala úplné vymizení vhodných stanovišť, včetně významného poklesu vhodnosti v oblasti jihozápadních Dinarid. U _P. pseudorbiculare_ naproti tomu přetrvávaly rozsáhlejší oblasti slabé až střední vhodnosti také v severozápadní části studovaného území, a to i na konci století při SSP5-8.5. Výsledky tak naznačují podobný směr reakce na budoucí klimatické podmínky, avšak s rozdílným prostorovým průběhem a intenzitou.
-
-Podobnost modelových výsledků je zajímavá také vzhledem k nejednotnému taxonomickému pojetí obou druhů. Zatímco zpracování čeledi _Campanulaceae_ v Euro+Med PlantBase uznává _P. pseudorbiculare_ jako samostatný druh (Castroviejo et al., 2010), databáze Plants of the World Online jej zahrnuje mezi synonyma _P. orbiculare_ @kew2026phyteuma. Možnost jeho zahrnutí do šířeji pojatého _P. orbiculare_ výslovně uvádějí také Dimopoulos et al. (2013 in #cite(<strid_flora_greece>, form: "prose"). Výsledky této práce ukazují, že oba samostatně modelované taxony sdílejí výraznou část odvozených klimatických vztahů, současně však vykazují opakované rozdíly v odpovědích na srážky, půdu a topografii. Samotné SDM proto neposkytují jednoznačnou oporu ani pro jejich sloučení, ani pro jejich taxonomické oddělení. Podobné odpovědi na použité environmentální prediktory jsou slučitelné s existencí rozdílů, které tyto prediktory nezachycují, zatímco odlišné křivky mohou částečně vyplývat z malého počtu a prostorového rozmístění presencí. Výsledky tak poskytují podklad pro cílené porovnání stanovišť a populací obou taxonů, především jejich vztahu k dostupnosti vláhy během teplé a suché části roku, hloubce půdy a charakteru reliéfu.
-
-Podobnosti i dílčí rozdíly ve výsledných ekologických nárocích obou druhů jsou zajímavé také v kontextu jejich nejednotného taxonomického pojetí. Zatímco pojetí čeledi _Campanulaceae_ v Euro+Med PlantBase uznává _P. pseudorbiculare_ jako samostatný druh @castroviejo2010campanulaceae @tutin_4 @josifovic_6 a tuto domněnku potvrzují i studie postavené na molekulárních znacích @schneeweiss2013 @smycka2022tempo, databáze Plants of the World Online jej zahrnuje mezi synonyma _P. orbiculare_ @kew2026phyteuma. Možnost jeho zahrnutí do šířeji pojatého P. orbiculare připouštějí také Dimopoulos et al. (2013 in #cite(<strid_flora_greece>, form: "prose")). Výsledky této práce naznačují značnou podobnost ekologických nároků obou taxonů, přestože opakované rozdíly v odpovědích na srážkové, půdní a topografické prediktory mohou poukazovat na určitou míru jejich ekologické diferenciace. Na druhou stranu jsou tyto výsledky postaveny na poměrně malém počtu pozorování, což zobecnitelnost odvozených odpovědí na environmentální gradienty komplikuje. Zajímavým předmětem dalšího studia by proto bylo prozkoumání genetické struktury populací zastoupených ve vstupních datech a posouzení, do jaké míry se případná genetická diferenciace shoduje se zde pozorovanými rozdíly v ekologických nárocích.
-
-== _Saxifraga blavii_
-
-Pro modelování rozšíření _Saxifraga blavii_ bylo v závislosti na prostorovém rozlišení dostupných 53 až 88 presenčních a 219 až 513 absenčních pozorování, přičemž všechna pocházela z vlastního terénního průzkumu. Modely vykazovaly napříč všemi modelovacími větvemi poměrně dobrou diskriminační schopnost, přičemž nejvyššího Somersova D bylo vždy dosaženo při rozlišení 1000 m. Výkonnost modelů v rozlišení 200 m však byla ‒ zejména ve větvích se všemi a se společnými prediktory ‒ velmi podobná, zatímco výraznější pokles nastával až při rozlišení 100 m. Ačkoli se výkonnost modelů lišila, základní tvary odpovědí druhu na nejvýznamnější environmentální gradienty byly mezi jednotlivými velikostmi grain poměrně stabilní. Napříč modelovacími větvemi se opakovala především vazba na chladné a srážkově bohaté horské prostředí. V časově extrapolovatelné větvi měly největší příspěvek _průměrná teplota nejteplejšího čtvrtletí_ (bio10), _srážky nejchladnějšího čtvrtletí_ (bio19), _srážky nejteplejšího čtvrtletí_ (bio18) a horninový substrát. Predikovaná vhodnost výrazně klesala s rostoucí letní teplotou, zatímco u obou srážkových proměnných byly vyšší hodnoty vhodnosti spojeny převážně se střední až vlhčí částí gradientu. Analogický obraz poskytovaly modely zahrnující všechny dostupné prediktory, v nichž dominovaly _minimální teplota nejchladnějšího měsíce_ (bio06), krajinný pokryv, _roční úhrn srážek_ (bio12) a horninový substrát. Také zde vhodnost prudce klesala směrem k mírnějším zimám a naopak rostla s ročním úhrnem srážek. Ve větvi se společnou sadou prediktorů byly tyto vztahy doplněny vysokým příspěvkem _srážek nejsuššího měsíce_ (bio14), přičemž tvary odpovědí bio06, bio12, bio14, krajinného pokryvu i podloží zůstávaly mezi rozlišeními velmi podobné. /*Při 200 m se mezi významnější prediktory ve větvi se všemi proměnnými zařadila také _roční teplotní amplituda_ (bio07), vyjazující nejvyšší vhodnost u vysokých hodnot teplotního rozsahu.*/ Odvozené reakce na gradienty prediktorů tak zachycují druh _Saxifraga blavii_ jako druh horských stanovišť reprezentovaných vyššími úhrny srážek a průměrně nižšími teplotami, což je v souladu se známým rozšířením.
+Pro modelování rozšíření _Saxifraga blavii_ bylo v závislosti na prostorovém rozlišení dostupných 53 až 88 presenčních a 219 až 513 absenčních pozorování, přičemž všechna pocházela z vlastního terénního průzkumu. Modely vykazovaly napříč všemi modelovacími větvemi poměrně dobrou diskriminační schopnost, přičemž nejvyššího Somersova D bylo vždy dosaženo při rozlišení 1000 m. Výkonnost modelů v rozlišení 200 m však byla ‒ zejména ve větvích se všemi a se společnými prediktory ‒ velmi podobná, zatímco výraznější pokles nastával až při rozlišení 100 m. Ačkoli se výkonnost modelů lišila, základní tvary odpovědí druhu na nejvýznamnější environmentální gradienty byly mezi jednotlivými velikostmi _grain_ poměrně stabilní. Napříč modelovacími větvemi se opakovala především vazba na chladné a srážkově bohaté horské prostředí. V časově extrapolovatelné větvi měly největší příspěvek _průměrná teplota nejteplejšího čtvrtletí_ (bio10), _srážky nejchladnějšího čtvrtletí_ (bio19), _srážky nejteplejšího čtvrtletí_ (bio18) a horninový substrát. Predikovaná vhodnost výrazně klesala s rostoucí letní teplotou, zatímco u obou srážkových proměnných byly vyšší hodnoty vhodnosti spojeny převážně se střední až vlhčí částí gradientu. Analogický obraz poskytovaly modely zahrnující všechny dostupné prediktory, v nichž dominovaly _minimální teplota nejchladnějšího měsíce_ (bio06), krajinný pokryv, _roční úhrn srážek_ (bio12) a horninový substrát. Také zde vhodnost prudce klesala směrem k mírnějším zimám a naopak rostla s ročním úhrnem srážek. Ve větvi se společnou sadou prediktorů byly tyto vztahy doplněny vysokým příspěvkem _srážek nejsuššího měsíce_ (bio14), přičemž tvary odpovědí bio06, bio12, bio14, krajinného pokryvu i podloží zůstávaly mezi rozlišeními velmi podobné. /*Při 200 m se mezi významnější prediktory ve větvi se všemi proměnnými zařadila také _roční teplotní amplituda_ (bio07), vyjazující nejvyšší vhodnost u vysokých hodnot teplotního rozsahu.*/ Odvozené reakce na gradienty prediktorů tak zachycují druh _Saxifraga blavii_ jako druh horských stanovišť reprezentovaných vyššími úhrny srážek a průměrně nižšími teplotami, což je v souladu se známým rozšířením.
 
 Odpověď druhu na variabilitu krajinného pokryvu představu o ekologických preferencích druhu zajímavě doplňuje. Nejvyšší vhodnost byla spojena především s kategorií 30 (_Grassland_) a následně s kategorií 60 (_Bare/sparse vegetation_), zatímco zalesněná stanoviště dosahovala podstatně nižších hodnot. Vzhledem k tomu, že v literatuře je druh charakterizován jako vázaný na disturbovaná horská stanoviště, skalky, sutě a skalní štěrbiny, je modelem predikovaná vhodnost v kategorii 60 (_Bare/sparse vegetation_) věrohodným výsledkem. V případě vysoké predikované vhodnosti u kategorie 30 (_Grassland_) se pravděpodobně jedná o vliv prostorového rozlišení @moudry2023scale. Druh _Saxifraga blavii_ se nevyskytuje přímo v zapojených trávnících, ale v malých disturbovaných ploškách, které jsou pod rozlišovací schopností jakéhokoliv z využitých prostorových rozlišení, včetně originálních dat krajinného pokryvu (10 m, @landcover_data). Tato představa je podpořena mou terénní zkušeností z rozlehlých horských plató masivu Sinjajevina.
 
@@ -1256,15 +1295,13 @@ Odpověď druhu na variabilitu krajinného pokryvu představu o ekologických pr
 
 Zvlášť zajímavý je v kontextu ekologické interpretace opakovaně vysoký příspěvek horninového substrátu. Model jednoznačně hodnotil jako nejvhodnější kategorii 1, která při použité reklasifikaci zahrnuje především karbonátové a další bazické horniny. To dobře odpovídá nálezům druhu na vápencových vysokohorských masivech i popisované stanovištní ekologii @josifovic_4. Na druhou stranu, v literatuře existuje i nález, který obligátní vazbu na karbonáty popírá: #cite(<novak1927ad>, form: "prose") zaznamenal početnou populaci v puklinách serpentinitových skal na severně orientovaném svahu hory Crni vrh nedaleko Zlatiboru v přibližně 870 metrech nad mořem. Tento nález tak, navzdory svému stáří, rozporuje publikovanou vazbu druhu na vápencová bezlesá stanoviště a poukazuje na případnou širší ekologickou amplitudu druhu.
 
-Prostorové projekce současné vhodnosti vymezují především horské masivy centrálních a jihovýchodních Dinarid a navazujících pohoří, zatímco nížiny a většina pobřežních oblastí jsou hodnoceny jako nevhodné. Ostrůvkovité rozložení predikovaných vhodných habitatů je očekávatelné vzhledem k rozložení alpina v horách západního Balkánu a k výše popsaným odpovědím druhu na gradienty prediktorů.
-
-Z časových projekcí je biogeograficky nejzajímavější výrazné rozšíření vhodných podmínek během posledního glaciálního maxima. Na rozdíl od současné predikované distribuce model předpovídá široký spojitý pás vyšší vhodnosti napříč větší částí Dinarid. Vzhledem k velmi silné negativní odpovědi na letní teplotu je pravděpodobným vysvětlením sestup klimaticky vhodných podmínek do nižších poloh a jejich rozšíření mimo dnešní alpinské ostrůvky @holderegger2009discussion @ronikier2023high. Podobné elevační posuny jsou předpokládány také u jiných západobalkánských vysokohorských endemitů. Na příklad u _Cerastium dinaricum_ byly klimatické oscilace spojené s výškovými posuny označeny za jeden z procesů formujících dnešní fragmentovaný areál a studie dalších balkánských alpinských druhů ukazují existenci více horských refugií a dlouhodobě izolovaných evolučních center @kutnjak2014escaping.
+Prostorové projekce současné vhodnosti vymezují především horské masivy centrálních a jihovýchodních Dinarid a navazujících pohoří, zatímco nížiny a většina pobřežních oblastí jsou hodnoceny jako nevhodné. Ostrůvkovité rozložení predikovaných vhodných habitatů je očekávatelné vzhledem k rozložení alpina v horách západního Balkánu a k výše popsaným odpovědím druhu na gradienty prediktorů. Z časových projekcí je biogeograficky nejzajímavější výrazné rozšíření vhodných podmínek během posledního glaciálního maxima. Na rozdíl od současné predikované distribuce model předpovídá široký spojitý pás vyšší vhodnosti napříč větší částí Dinarid. Vzhledem k velmi silné negativní odpovědi na letní teplotu je pravděpodobným vysvětlením sestup klimaticky vhodných podmínek do nižších poloh a jejich rozšíření mimo dnešní alpinské ostrůvky @holderegger2009discussion @ronikier2023high. Podobné elevační posuny jsou předpokládány také u jiných západobalkánských vysokohorských endemitů. Na příklad u _Cerastium dinaricum_ byly klimatické oscilace spojené s výškovými posuny označeny za jeden z procesů formujících dnešní fragmentovaný areál a studie dalších balkánských alpinských druhů ukazují existenci více horských refugií a dlouhodobě izolovaných evolučních center @kutnjak2014escaping.
 
 Opačný obraz přináší projekce do holocenního klimatického optima, při níž predikovaná vhodná stanoviště ze studované oblasti téměř kompletně mizí. Takto silná reakce je dobře slučitelná s prudkým poklesem vhodnosti při vyšších letních a zimních teplotách. Vedle přímého klimatického omezení mohl rovněž důležitou roli hrát rozvoj lesní vegetace a obecný ústup bezlesých stanovišť. Na druhou stranu, v krajině pravděpodobně zůstala i stanoviště otevřená, která umožnila přežívání populací. Rozsah modelovaného ústupu je třeba hodnotit obezřetně navíc kvůli vysokým hodnotám Shape ve většině studovaného území. Tento výsledek naznačuje, že environmentální podmínky HCO jsou vzdáleny environmentálním podmínkám použitým pro trénování modelu a tudíž dochází k větší míře extrapolace odvozených vztahů.
 
 Rovněž budoucí projekce ukazují postupný ústup vhodných podmínek, jehož intenzita je však spojena spíše s emisním scénářem než časovým řezem. Rozdíly mezi SSP1-2.6, SSP3-7.0 a SSP5-8.5 jsou výraznější než rozdíly mezi obdobími 2041–2070 a 2071–2100 v rámci stejného scénáře. Se zvyšující se intenzitou scénáře zároveň v horských oblastech roste hodnota Shape, takže právě predikce nejsilnějšího úbytku jsou současně založeny na vyšší míře extrapolace. Ekologicky lze očekávaný ústup spojit s pravděpodobnou změnou charakteru jeho stanovišť. Dlouhodobá sledování evropských hor ukazují při oteplování nárůst vegetačního pokryvu a pronikání druhů nižších vegetačních stupňů do vysokohorského prostředí. Přímo na vápencových alpinských sutích v Apeninách byl zaznamenán nárůst montánních a subalpinských druhů a keříčků @frate2018climate. Současně však členitý skalní reliéf vytváří jemnou mikrostanovištní mozaiku a chladná mikrorefugia mohou některým alpinským rostlinám umožnit lokálně přetrvávat i tam, kde se makroklimatické podmínky stanou méně příznivými @scherrer2011topographically. Budoucí projekce je proto vhodné interpretovat jako předpokládané zmenšování regionálního klimatického prostoru vhodného pro druh než jako přímou předpověď zániku jednotlivých populací.
 
-== Ekologické a biogeografické souvislosti modelovaných rozšíření vhodných stanovišť
+== Ekologická a biogeografická diskuse modelovaných rozšíření vhodných stanovišť
 
 Ačkoli současné projekce většiny studovaných druhů vykazují podobný ostrůvkovitý charakter rozložení vhodných stanovišť, jejich časové projekce naznačují, že dynamika populací se od posledního glaciálního maxima mohla u jednotlivých druhů vyvíjet odlišně. Zatímco u některých druhů ‒ _G. tergestina_, _P. orbiculare_ & _S. blavii_ ‒ odpovídají projekce do LGM představě sestupu vhodných stanovišť do nižších poloh a jejich propojování, u zbylých naznačují spíše prostorové přesuny vhodných podmínek do jiných částí studované oblasti. Oba mechanismy jsou již popsané v literatuře jako teoretické scénáře glaciální dynamiky areálů horské květeny @birks2008alpines @holderegger2009discussion @flantua_flickering. Výsledky této práce jsou v tomto kontextu zajímavé zejména tím, že na rozdílnou dynamiku potenciálních areálů poukazují u druhů, které dnes obývají podobná stanoviště a jejichž odvozené klimatické nároky vykazují řadu společných rysů.
 
@@ -1276,52 +1313,85 @@ Rozdílný průběh změn dostupnosti a propojenosti vhodných stanovišť mohl 
 
 Oproti variabilním výsledkům projekcí do LGM vykazovaly projekce do holocenního klimatického optima u většiny studovaných druhů podobný trend v podobě výrazného poklesu vhodnosti podmínek napříč celou studijní oblastí. Tento trend tedy otevírá otázku možností přežívání alpinských druhů v obdobích s teplejším klimatem. Zajímavou paralelu k těmto výsledkům představuje studie na alpinském endemitu _Saxifraga florulenta_, u něhož byla v průběhu postglaciálu rovněž identifikována období téměř úplné absence modelovaných vhodných podmínek a vysvětlení dlouhodobého přežívání druhu poskytly až modely zohledňující existenci topoklimatických mikrorefugií @patsiou2014topo. Vzhledem k geomorfologické členitosti Dinarid lze existenci obdobných stanovišť předpokládat i ve studovaném území, jejich identifikaci však pravděpodobně neumožňuje prostorové rozlišení použitých klimatických prediktorů. Vysoká míra environmentální extrapolace projekcí do HCO navíc komplikuje posouzení samotné intenzity předpokládaného úbytku vhodných podmínek. Pro identifikaci potenciálních dlouhodobě stabilních refugií by proto bylo vhodné nejen zohlednit topograficky podmíněnou mikroklimatickou heterogenitu @scherrer2011topographically, ale také prozkoumat časovou kontinuitu vhodných podmínek v průběhu celého postglaciálu, jelikož v tomto období mohl již dostatečně zesílit vliv lidské činnosti podporující udržování bezlesých stanovišť @tasser2002impactlanduse.
 
-Projekce do budoucnosti u většiny studovaných druhů naznačují pokračující omezování a fragmentaci oblastí s vysokou vhodností, přičemž zejména v druhé polovině 21. století (predikce pro období 2071–2100) se výrazněji projevují rozdíly mezi jednotlivými klimatickými scénáři SSP. U druhů, jejichž rozšíření vhodných stanovišť je dle projekcí v současnosti limitováno na nejvyšší partie centrálních Dinarid (_G. dinarica_, _P. pseudorbiculare_ & _S. blavii_) tak u scénáře SSP5-8.5 dochází k téměř úplnému vymizení vhodných stanovišť. Tyto výsledky odpovídají dosavadním předpovědím vývoje potenciálních areálů evropských vysokohorských rostlin, u nichž je možnost dalšího elevačního posunu omezena @engler2011. Výrazně odlišný obraz poskytují modely pro druh _Primula kitaibeliana_, u níž bylo v projekcích do HCO i budoucích klimatických podmínek predikováno zvýšení vhodnosti nejvyšších poloh centrálních Dinarid. Tento výsledek odpovídá odvozené preferenci relativně mírnějšího horského klimatu a naznačuje, že v případě tohoto druhu by namísto nedostatku klimaticky vhodných stanovišť mohla být významným faktorem limitujícím jeho budoucí rozšíření geografická izolace současných populací od nově vhodných oblastí. Taková disperzní limitace byla popsána u řady evropských horských rostlin i v kontextu jejich postglaciálního vývoje @dullinger2012postglacmigration. Na druhou stranu v případě _P. kitaibeliana_ nelze v důsledku geografického omezení presenčních záznamů dostatečně oddělit vliv klimatických podmínek od vlivu historických a disperzních omezení rozšíření druhu, jelikož známý areál druhu je limitován na západní pohoří Chorvatska a Bosny a Herzegoviny. Výsledky modelů pro tento druh je tedy zapotřebí brát s rezervou, jelikož je pravděpodobné, že skutečné rozšíření druhu je limitováno disperzními schopnostmi druhu (případně jinými faktory nepodchycenými v rámci standardních SDM, jako na příklad biotickými interakcemi). Podobně u druhu _Phyteuma orbiculare_, jejíž skutečný areál daleko přesahuje studované území, nemusejí odvozené odpovědi na environmentální prediktory reprezentovat celý rozsah podmínek umožňujících přežívání populací tohoto druhu. Zvláště u těchto dvou druhů by proto bylo žádoucí rozšířit soubor výskytových pozorování o data z dalších částí jejich areálů a posoudit stabilitu odvozených ekologických vztahů.
+Projekce do budoucnosti u většiny studovaných druhů naznačují pokračující omezování a fragmentaci oblastí s vysokou vhodností, přičemž zejména v druhé polovině 21. století (predikce pro období 2071–2100) se výrazněji projevují rozdíly mezi jednotlivými klimatickými scénáři SSP. U druhů, jejichž rozšíření vhodných stanovišť je dle projekcí v současnosti limitováno na nejvyšší partie centrálních Dinarid (_G. dinarica_, _P. pseudorbiculare_ & _S. blavii_) tak u scénáře SSP5-8.5 dochází k téměř úplnému vymizení vhodných stanovišť. Tyto výsledky odpovídají dosavadním předpovědím vývoje potenciálních areálů evropských vysokohorských rostlin, u nichž je možnost dalšího elevačního posunu omezena @engler2011. Výrazně odlišný obraz poskytují modely pro druh _Primula kitaibeliana_, u níž bylo v projekcích do HCO i budoucích klimatických podmínek predikováno zvýšení vhodnosti nejvyšších poloh centrálních Dinarid. Tento výsledek odpovídá odvozené preferenci relativně mírnějšího horského klimatu a naznačuje, že v případě tohoto druhu by namísto nedostatku klimaticky vhodných stanovišť mohla být významným faktorem limitujícím jeho budoucí rozšíření geografická izolace současných populací od nově vhodných oblastí. Taková disperzní limitace byla popsána u řady evropských horských rostlin i v kontextu jejich postglaciálního vývoje @dullinger2012postglacmigration. Na druhou stranu v případě _P. kitaibeliana_ nelze v důsledku geografického omezení presenčních záznamů dostatečně oddělit vliv klimatických podmínek od vlivu historických a disperzních omezení rozšíření druhu, jelikož známý areál druhu je limitován na západní pohoří Chorvatska a Bosny a Herzegoviny. Výsledky modelů pro tento druh je tedy zapotřebí brát s rezervou, jelikož je pravděpodobné, že skutečné rozšíření druhu je limitováno disperzními schopnostmi druhu (případně jinými faktory nepodchycenými v rámci standardních SDM, jako na příklad biotickými interakcemi). Podobně u druhu _Phyteuma orbiculare_, jejíž skutečný areál daleko přesahuje studované území, nemusejí odvozené odpovědi na environmentální prediktory reprezentovat celý rozsah podmínek umožňujících přežívání populací tohoto druhu (_niche truncation_). Zvláště u těchto dvou druhů by proto bylo žádoucí rozšířit soubor výskytových pozorování o data z dalších částí jejich areálů a posoudit stabilitu odvozených ekologických vztahů.
 
 Obecně je však významným omezením časových projekcí nemožnost zahrnout některé ekologicky relevantní prediktory, které při modelování na současných podmínkách umožňují přesněji vymezit vhodná stanoviště jednotlivých druhů. Příkladem může být krajinný pokryv, který je možné v současnosti díky metodám dálkového průzkumu Země získávat ve velmi jemném prostorovém rozlišení, avšak pro ostatní časové roviny srovnatelná data neexistují. Význam tohoto prediktoru se projevil u všech studovaných druhů a u většiny modelovaných rozlišení dosahoval vysoké míry příspěvku do finálního ESM. Na druhou stranu ani při relativně jemném prostorovém rozlišení však nemusejí jednotlivé kategorie krajinného pokryvu dostatečně postihovat ekologickou heterogenitu stanovišť. Dobrým příkladem jsou odvozené vztahy druhů _G. tergestina_ a _S. blavii_, u nichž byla zvýšená vhodnost asociována s kategorií travinných porostů. Zatímco _G. tergestina_ je vázána přímo na otevřené travinné porosty, výskyt _S. blavii_ byl ‒ na příklad na náhorní plošině Sinjajevina ‒ omezen na drobné disturbované plošky uvnitř těchto porostů, přičemž rozloha těchto mikrostanovišť je pod rozlišovací schopností použitého krajinného pokryvu a podobné modelové odpovědi obou druhů na tento prediktor tak mohou odrážet značně odlišné ekologické nároky.
 
 Výsledky této práce tedy ukazují, že současné relativně podobné rozšíření studovaných druhů může vycházet z několika odlišných mechanismů, které se vzájemně nevylučují. Vedle rozdílných klimatických nároků může být pro dynamiku rozšíření vhodných stanovišť konkrétních druhů zásadní také míra specializace na konkrétní typy mikrostanovišť, jejichž dostupnost a prostorová propojenost se nemusejí měnit souběžně s klimatickou vhodností. Přestože studované druhy v současnosti často obývají stejné horské masivy, mohly se v průběhu pleistocénních klimatických oscilací výrazně lišit v reakci na tyto změny klimatu a právě v kombinací s preferencí konkrétního mikrostanoviště nejsou modely SDM schopné zachytit všechny potenciálně vhodné lokality. Zajímavým rozšířením k prezentovaným projekcím vhodnosti stanovišť by mohlo být propojení modelované dynamiky vhodnosti s poznatky o populační historii jednotlivých druhů. Tyto poznatky by v kombinaci s historickými projekcemi mohly představovat významný krok k lepšímu porozumění procesům, které formovaly současnou diverzitu západobalkánské horské flóry.
 
-#pagebreak()
+== Metodologická diskuse
+=== Výskytová data a prostorové rozlišení
 
-Zajímavý trend je, že s vyším počtem prezenčních záznamů u jednotlivých druhů se snižovala predikční výkonnost modelů.
+#v(10pt)
 
-Trend slabé reakce na nejjemnější měřítko
-Tento trend se opakuje u většího množství druhů studovaných v této práci, ačkoli terénní data byla sbírána zhruba právě v tomto měřítku. To naznačuje, že úskalí pravděpodobně tkví právě v originální informaci obsaženou v prediktorech. Jediné typy prediktorů, které byly originálně poskytovány v jemnějším měřítku než 100 m jsou prediktory topografické odvozené z 30 m rozlišení _Copernicus DEM 30_ a krajinný pokryv s původním rozlišením 10 m. Zbylé proměnné v jemnějších rozlišeních vznikaly různou formou interpolace (klimatické dceřiné buňky dědily stejnou informaci z mateřské buňky 1000 m, půdní prediktory byly utvářeny pro jemnější měřítka než originálních 250 m bilineární interpolací, hrubší průměrem a u geologického substrátu proběhla rasterizace podle centroidu). Většina prediktorů jemného měřítka tedy nepřinášela do modelů novou informaci a relativně přesná topografie ‒ s obecně slabou reakcí druhů na její variabilitu ‒ tento nedostatek již nedokázala zvrátit.
+Jedním z hlavních úskalí při sestavování modelů rozšíření studovaných druhů byl poměrně malý počet dostupných presenčních pozorování vzhledem k rozloze a environmentální heterogenitě studovaného území. Současně však cílem této práce bylo postihnout ekologii jednotlivých druhů v kontextu co možná nejširšího spektra environmentálních faktorů a nebylo tedy žádoucí omezovat počet vstupních prediktorů pouze z důvodu nedostatečného množství výskytových dat. V tomto ohledu se metoda ESM @lomba_2010 @breiner_2015 ukázala jako vhodný nástroj, jelikož mi i u druhů s malým počtem dostupných pozorování umožnila sestavit modely zahrnující poměrně velké množství environmentálních prediktorů. Výsledné modely přitom u většiny studovaných druhů vykazovaly relativně dobrou diskriminační schopnost, a to i při využití prostorových CV foldů, jejichž použití zpravidla vede k nižšímu ‒ avšak realističtějšímu ‒ odhadu predikční výkonnosti @bahn_2013 @roberts_2016. Daní za možnost využití většího množství prediktorů je nicméně omezení komplexity dílčích modelů, v nichž je odpověď druhu na podmínky prostředí vždy posuzována pouze v kontextu dvou environmentálních prediktorů, a není tedy možné explicitně zachytit komplexnější interakce mezi větším množstvím faktorů prostředí @breiner_2015.
 
+Zajímavá je v kontextu použité metody ESM skutečnost, že se vyšší počet dostupných presencí nepromítal do vyšší diskriminační schopnosti výsledných modelů. Naopak u druhu _Gentiana tergestina_, pro nějž bylo dostupné zdaleka největší množství presenčních pozorování (242 presencí v rozlišení 100 m), bylo konzistentně dosahováno nejnižších hodnot Somersova D. Tento výsledek neodpovídá obecnému trendu popsanému v práci #cite(<wisz2008effects>, form: "prose"), jejíž autoři však vedle poklesu průměrné predikční výkonnosti modelů se snižujícím se počtem pozorování zaznamenali také nárůst variability výkonnosti mezi jednotlivými druhy a algoritmy. Právě tato mezidruhová variabilita tak může být vysvětlením pozorovaného poklesu predikční výkonnosti. Pro posouzení vztahu mezi množstvím dostupných pozorování a výkonností modelů by tudíž bylo vhodné obdobným způsobem modelovat větší spektrum druhů s variabilnějším počtem pozorování, případně provést opakované modelování stejného druhu, ale s experimentálně upraveným počtem vstupních dat @wisz2008effects. Určitou roli mohlo v tomto ohledu hrát také přiřazení vah jednotlivým pozorováním, kterým jsem vyrovnal souhrnný příspěvek presencí a absencí k fitování modelů a relativně tak zvýšil vliv jednotlivých presencí u druhů s menším počtem pozorování.
 
-V této práci byla z důvodu metodické konzistence zvolena jednotná datová sada CHELSA-BIOCLIM @chelsa_bioclim_data & CHELSA-TraCE21k @chelsa_trace_data pro současné, budoucí i historické projekce. Tento přístup zajišťuje srovnatelnost mezi jednotlivými časovými řezy, avšak nezachycuje nejistotu spojenou s volbou klimatického datasetu. V oblastech s vyšší geomorfologickou členitostí je přesnost klimatických modelů sporná a volba konkrétního klimatického datasetu ovlivňuje výsledné křivky odpovědí druhů na konkrétní environmentální faktory i rozlohu a rozmístění modelem predikovaných vhodných stanovišť @input_matters_matter_2019
-Pro vyšší důvěryhodnost projekcí je proto vhodné pracovat s více klimatickými modely a jednotlivé výsledky mezi sebou porovnávat.
+Počet pozorování však v rámci této práce nebyl pouze druhově specifickou charakteristikou, ale měnil se také v závislosti na zvoleném prostorovém rozlišení. Zjemňováním rozlišení bylo možné nejen lépe postihnout lokální variabilitu prostředí, ale také zachovat větší množství výskytových pozorování, která při hrubších rozlišeních splývala v rámci jedné buňky. Ani v tomto případě se však možnost využití většího množství pozorování a detailnější informace o prostředí nepromítala konzistentně do vyšší výkonnosti modelů. U několika studovaných druhů naopak docházelo při přechodu k nejjemnějšímu testovanému rozlišení k poklesu diskriminační schopnosti modelů, přestože právě toto rozlišení přibližně odpovídalo prostorovému měřítku, na němž jsem prováděl terénní sběr dat. Výsledky modelovací větve založené na společných prediktorech tak podporují představu, že pro modelování rozšíření druhů neexistuje univerzálně vhodná velikost _grain_ (viz @tab:noextrapol_common_result_table) @guisan2007sensitivity @moudry2023scale. Na základě dosavadních poznatků by přitom bylo možné předpokládat, že nejlepších výsledků bude dosaženo při rozlišení odpovídajícím prostorovému měřítku, na němž druh skutečně reaguje na podmínky prostředí. Tuto představu podporují výsledky studie #cite(<connor2018effects>, form: "prose"), v níž se při modelování rozšíření virtuálních druhů podařilo nejvěrohodněji rekonstruovat prostorové rozložení vhodnosti stanovišť při využití stejného prostorového rozlišení, na němž byly původně definovány jejich ekologické odpovědi. V kontextu této představy jsou tyto výsledky práce poměrně překvapivé. Zatímco u druhu _Primula kitaibeliana_ docházelo se zmenšující se velikostí _grain_ k výraznému nárůstu diskriminační schopnosti, u _Saxifraga blavii_ a _Phyteuma orbiculare_ bylo nejvyšších hodnot Somersova D dosaženo při nejhrubším testovaném rozlišení. Zajímavý je tento výsledek především u _S. blavii_, jelikož vzhledem k vazbě druhu na maloplošná disturbovaná stanoviště bych na základě terénní zkušenosti očekával spíše opačný trend. Je však možné, že ani nejjemnější testované rozlišení nebylo dostatečné k zachycení podmínek těchto mikrostanovišť a hrubší modely lépe vystihovaly širší klimatické podmínky výskytu druhu. Na závěr je však také nutné zdůraznit, že rozdíly mezi diskriminačními schopnostmi modelů v jednotlivých úrovních _grain_ nebyly korektně statisticky testovány a také nebyl ošetřen vliv počtu pozorování.
 
-Dalším problematickým aspektem globálních klimatických modelů jsou extrapolace klimatu do historických období.
-#cite(<rentier_2025>, form: "prose") ukázali, že rekonstrukce ekologických fenoménů na základě klimatických projekcí se silně odlišují mezi jednotlivými datasety i mezi rekonstrukcemi založenými na proxy ukazatelích, přičemž slabší výsledky se projevovaly u klimatických datasetů s hrubším měřítkem.
-Chybovost klimatických modelů navíc vykazovala obecný trend k vyšším teplotám během LGM, obzvlášť v horských oblastech. @rentier_2025
-Dataset CHELSA-TraCE21k ve zmíněné studii vykazoval v horských oblastech nejhorší výsledky, a to pravděpodobně kvůli nadprůměrně složitému procesu interpolace a zjemňování originálních dat z meteorologických stanic, který v případě odlehlých horských oblastí vytvářel za velké množství statistického šumu s
+Tyto výsledky také poukazují na další vlastnost zjemňování prostorového měřítka, asice že se se změnou prostorového rozlišení měnil informační obsah pouze části environmentálních prediktorů. Zjemňováním rozlišení bylo možné postihnout větší část topografické variability a lépe zachytit maloplošné kategorie krajinného pokryvu, zatímco u klimatických proměnných nedocházelo k obohacení o novou informaci. Z křivek odpovědí jednotlivých druhů na gradienty společných prediktorů je patrné, že se zmenšující se velikostí _grain_ bylo možné postihnout širší spektrum hodnot topografických proměnných. Avšak ani zahrnutí větší části topografické variability u většiny studovaných druhů nevedlo k odvození výraznějších vztahů: křivky odpovědí nadále vykazovaly převážně plochý průběh. Tento výsledek může být způsoben nedostatečně jemným prostorovým rozlišením, kdy druhy reagují na menší škále, než postihují prediktory v modelu @moudry2023scale, a také neschopností použitých topografických prediktorů přímo vystihnout ekologicky relevantní vlastnosti stanoviště.
 
-Volba klimatického datasetu je tedy kruciální pro důvěryhodné modely současného a rekonstrukci historického rozšíření vhodných stanovišť.
+Pro hlubší porozumění vlivu prostorového měřítka na výslednou podobu SDM by tedy bylo vhodné upravit experimentální uspořádání této části práce tak, aby bylo možné posuzovat vliv velikosti _grain_ nezávisle na ostatních měnících se charakteristikách modelovacího procesu, jako je počet a prostorová distribuce výskytových pozorování, informační obsah jednotlivých prediktorů či předem stanovené uspořádání CV foldů. Vhodným nástrojem pro studium tohoto fenoménu se jeví modelování virtuálních druhů, které umožňuje nejen izolovat vliv jednotlivých výše zmíněných faktorů, ale také posoudit schopnost modelu rekonstruovat předem definovanou odpověď druhu na prostředí @connor2018effects. Na druhou stranu však vyvstává otázka, zda je vůbec žádoucí snažit se postihnout ekologii druhu na jediné prostorové škále. Alternativu v tomto ohledu představuje hierarchické modelování, které umožňuje zohlednit působení environmentálních faktorů na různých prostorových škálách v rámci jediného modelovacího procesu. Na příklad #cite(<mertes2020hierarchical>, form: "prose") pomocí tohoto přístupu hledali prostorové měřítko, na jehož úrovni je možné nejlépe postihnout odpověď studovaného druhu na podmínky prostředí, přičemž od tohoto měřítka odlišovali měřítko, na němž byla posuzována globální obsazenost prostoru. Poněkud odlišný přístup zvolili #cite(<lomba_2010>, form: "prose"), kteří nejprve na hrubé prostorové škále vymezili klimaticky vhodné oblasti a následně v rámci vybraného území pomocí jemnějších a ekologicky specifičtějších prediktorů zpřesnili odhad rozšíření vhodných stanovišť. Právě druhý ze zmíněných přístupů se jeví jako zajímavý v kontextu modelování rozšíření alpinských rostlin, kdy lze odlišit faktory limitující rozšíření druhu na úrovni jednotlivých pohoří od faktorů rozhodujících o vhodnosti konkrétních mikrostanovišť.
 
-V současné době je největší limitace datovými podklady, statistiku máme dostatečnou. Prediktorové sady vykazují značnou chybovost, obzvlášť v odlehlých oblastech. Geologické i půdní mapy jsou taky surově interpolované a založené na omezeném počtu pozorování. Nabízenou cestou jsou data z dálkového průzkumu Země, která se výše zmíněným nedostatkům vyhýbají: jsou měřena "přímo" na lokalitě, mají solidní časovou řadu a nadstandardní prostorové rozlišení. Na druhou stranu jsou produkty DPZ hůře ekologicky interpretovatelné a jejich zpracování vyžaduje vyšší nároky na výpočetní výkon.
+Při posuzování vhodnosti jednotlivých modelovacích přístupů je však vedle samotné diskriminační schopnosti výsledných modelů důležité hodnotit také jejich schopnost věrohodně zachytit odpovědi druhů na měnící se podmínky prostředí. Zatímco na příklad u _Gentiana dinarica_ a _Saxifraga blavii_ byly základní tvary křivek odpovědí na nejvýznamnější klimatické prediktory napříč prostorovými rozlišeními poměrně konzistentní a ekologicky relativně dobře interpretovatelné, u druhu _Gentiana tergestina_ vykazovaly často nepravidelné průběhy s lokálními optimy. Na základě odvozených vztahů v rámci modelů SDM však není možné posoudit, zda jsou tyto nepravidelnosti artefaktem vzniklým v důsledku struktury vstupních dat, zvolených prediktorů či modelovacích algoritmů, nebo zda je druh skutečně z části gradientu kompetičně vyloučen. Pro přesnější poznání fyziologických limitů jednotlivých druhů a posouzení přímého vlivu konkrétních faktorů prostředí by bylo zapotřebí provést kontrolované laboratorní či terénní experimenty @guisan2000predictive. Předností modelů SDM je tedy možnost získat alespoň rámcovou představu o ekologických nárocích druhu na základě již dostupných výskytových dat a environmentálních prediktorů bez nutnosti provádět finančně náročnější experimenty. V ohledu tohoto využití modelování tak zásadní roli hraje reprezentativnost dostupných výskytových dat, a to nejen z hlediska pokrytí geografického prostoru, ale především prostoru environmentálního @chevalier2022accounting @radomski2022poorlyknownspecies. Kvalita a reprezentativnost vstupních dat tak nakonec určují, do jaké míry je pomocí SDM vůbec možné ekologii druhu věrohodně popsat.
 
-Ačkoliv využití DPZ jako prediktorů v SDM je v současnosti zkoumáno a dosavadní výsledky ukazují na sporné vylepšení modelů, v jiných oblastech monitoringu přírody a krajiny nastává jejich rozvoj. Příkladem může být efektivní monitorování sucha a požárů,
+=== Prediktory
 
-vylepšení výkonu modelu pomocí EO @schwager2021remote
+#v(10pt)
 
-Modely je obecně potřeba interpretovat s opatrností.
+Vedle kvality výskytových dat je pro sestavení věrohodného modelu rozšíření druhu zásadní také kvalita environmentálních prediktorů. Tu je nutné posuzovat z několika hledisek, mezi něž patří prostorové rozlišení, přesnost hodnot, ekologická relevance a interpretovatelnost a také časová přenositelnost. Tyto vlastnosti spolu nemusejí nutně pozitivně korelovat a výběr vhodných prediktorů je tak do značné míry podmíněn účelem modelování @guisan2000predictive @austin2002spatial. V případě modelování rozšíření druhů v horském prostředí je navíc obzvlášť problematické prostorové měřítko, v němž jsou dostupné datové podklady schopny zachytit heterogenitu prostředí @moudry2023scale.
 
-vhodná by byla terénní validace a potvrzování/vyvracení výsledků, jiní to dělali a mělo to i úspěch @mccune_2016_SDM_rare
+Základním úskalím standardních SDM je skutečnost, že značná část běžně využívaných environmentálních prediktorů je sama produktem modelování. Především klimatické prediktory, které se v této práci ukázaly být pro většinu studovaných druhů významné, jsou zatíženy nejistotou vycházející z metod jejich konstrukce a následného zjemňování prostorového rozlišení. Na příklad #cite(<rentier_2025>, form: "prose") ve srovnávací práci ukázali, že ani metodologicky propracované klimatické datasety s relativně jemným prostorovým rozlišením nemusejí v horském prostředí poskytovat věrohodnější odhady než podstatně jednodušší přístupy. Výsledky této studie poukázaly na skutečnost, že při rekonstrukci míry ochlazení během LGM vykazoval dataset CHELSA-TraCE21k ‒ využitý v této práci ‒ v horských oblastech větší odchylky od paleoekologických proxy záznamů než jednoduchá metoda _global grid cooling_, založená na snížení současných lokálních teplot o globální odhad glaciálního ochlazení. Nejistota spojená s konstrukcí klimatických prediktorů se tak nutně promítá i do úrovně, na které je možné ekologické vztahy a projekce zobecňovat. Míra shody mezi jednotlivými klimatickými datasety je navíc v horském prostředí zpravidla vyšší u teplotních než u srážkových prediktorů, jejichž konstrukci komplikuje vliv reliéfu na lokální atmosférickou cirkulaci @bobrowski_2017 @fierke_2024. Vedle samotné přesnosti klimatických prediktorů je však nutné zohlednit i jejich původní prostorové rozlišení. Klimatické podklady s rozlišením cca 1 km mohou být dostačující pro charakterizaci klimaticky podmíněných změn rozšíření vhodných stanovišť na regionální úrovni, avšak pro studium ekologických nároků horských rostlin v rámci jednotlivých horských masivů či svahů je tento _grain_ příliš hrubý. Tento rozkol mezi regionálně charakterizovaným klimatem a skutečnými podmínkam, které na rostliny působí, demonstrovali #cite(<scherrer2011topographically>, form: "prose"), jejichž výsledky ukazují, že podmínky, které v horském prostředí skutečně ovlivňují přežívání populací rostlin, se mohou výrazně lišit i mezi bezprostředně sousedícími mikrostanovišti.
 
-Mountains of W Dinaric Alps in Croatia
-and W Bosnia (SNEZ, VELE, DINA,
-KLEK, and CINC). These are moder-
-ately high limestone mountains, but the
-high number of Arctic-Alpine species
-present may be caused by their proxim-
-ity to the Alps. Stevanovic Div and dist arctalp balkans
+Obdobným problémem jsou zatíženy také půdní prediktory, které v případě použitého datasetu SoilGrids250m představují ‒ podobně jako klimatické datasety ‒ prostorové interpolace půdních vlastností na základě dostupných lokálních půdních pozorování a dalších environmentálních proměnných @soilgrids_250m. Konkrétním příkladem možných důsledků nedostatečného zachycení mikrostanovištní variability je odvozená odpověď druhu _Primula kitaibeliana_ na prediktor _depth_to_bedrock_ (hloubka k horninovému podloží, @fig:PK_response_all). Narůstající vhodnost podmínek se zvyšující se hloubkou k podloží je v rozporu s terénními pozorováními druhu, jehož výskyty jsou typicky vázány na skalní stanoviště s jen minimálně vyvinutou půdou. Odvozená odpověď je tak pravděpodobně alespoň do určité míry artefaktem nedostatečného prostorového rozlišení @moudry2023scale či nepřesností použitého prediktoru způsobenou interpolačním procesem. 
+
+Přesnost odhadů environmentálních podmínek je obecně závislá na dostupnosti a prostorovém rozmístění primárních terénních dat, které jsou v rámci Evropy značně nerovnoměrné. Oblast západního Balkánu je v tomto ohledu poměrně problematická a ve srovnání s členskými státy Evropské unie zaostává. Dobře tento stav ilustruje geografický rozsah řady datových produktů poskytovaných Evropským centrem pro půdní data (ESDAC), které jsou vytvářeny primárně pro území Evropské unie a oblast studovaná v této práci v nich často chybí. Postupně však dochází i k rozšiřování některých monitorovacích programů na území západobalkánských států, jako na příklad rozšíření programu LUCAS Soil @ariasnavarro2026LUCAS_Balkans. Podobné iniciativy představují významný krok ke zlepšení dostupnosti environmentálních dat v regionu a mohou v budoucnu umožnit detailnější analýzy v celoevropském kontextu.
+
+V současné době již používaným perspektivním zdrojem environmentálních prediktorů jsou také data pocházející z dálkového průzkumu Země (DPZ), jejichž zásadní výhodou je možnost získávat prostorově souvislé informace založené na přímém pozorování zemského povrchu, a to i v oblastech s omezenou dostupností terénních měření. Řada těchto datových produktů je dnes navíc volně dostupná v téměř globálním rozsahu. V rámci této práce jsem se dotkl těchto datových podkladů pouze omezeně, sice v podobě digitálního modelu terénu Copernicus DEM @copernicus_DEM a krajinného pokryvu ESA WorldCover @landcover_data. Ačkoliv studované druhy obecně nevykazovaly výrazné odpovědi na většinu topografických proměnných, značnou výhodou těchto dat je možnost odvozovat široké spektrum charakteristik reliéfu. Další možnosti charakterizace prostředí poskytují v tomto ohledu multispektrální družicové snímky, na jejichž základě lze odvozovat charakteristiky vegetačního pokryvu, fenologie či vodního režimu stanovišť. Navíc na lokální úrovni umožňuje využití bezpilotních letounů vybavených multispektrálními či laserovými senzory získávání prostorově detailnějších dat, a to až na úrovni centimetrů. Vzhledem k časové, finanční a výpočetní náročnosti pořizování a zpracování takových dat je však jejich využití zpravidla omezeno na relativně malá území @wiman2025remote.
+
+Značný potenciál dat DPZ spočívá především v krátkém intervalu jejich akvizice, který umožňuje sledovat dynamiku prostředí i v průběhu jediné vegetační sezóny. Rozvíjí se proto jejich využití v praktické ochraně přírody, zejména v rámci monitoringu stavu stanovišť a vyhodnocování dopadů managementových zásahů (např. #cite(<wiman2025remote>, form: "prose")). Využití prediktorů odvozených z DPZ je však zkoumáno i v kontextu modelování rozšíření druhů. #cite(<poncefontela2021armeria>, form: "prose") například demonstrovali možnost modelovat rozšíření úzce rozšířených rostlinných endemitů hadcových substrátů výhradně na základě charakteristik sezónní dynamiky prostředí odvozených z multispektrálních snímků Sentinel-2. Na druhou stranu #cite(<schwager2021remote>, form: "prose") při modelování rozšíření alpinských rostlin kombinovali tradiční environmentální prediktory s vegetačním indexem NDVI a povrchovou teplotou, přičemž zahrnutí prediktorů DPZ vedlo pouze k mírnému zlepšení predikční výkonnosti modelů.
+
+Ačkoli přesnost a prostorová detailnost dat DPZ jsou nespornou výhodou těchto prediktorů, ekologická relevance je již problematičtější. Zatímco klimatické či půdní charakteristiky lze relativně snadno vztáhnout k fyziologickým nárokům rostlin, interpretace jejich odpovědí na spektrální či odvozené strukturní charakteristiky prostředí může být obtížnější @austin2002spatial. Významnou limitací dat z DPZ je také jejich časová přenositelnost, neboť zachycují konkrétní stav prostředí v době pořízení snímku a modely, které jsou na nich natrénované se tudíž nehodí k časově orientovaným projekcím. Pro hlubší poznání ekologických nároků studovaných druhů by se proto jako perspektivní jevilo propojení modelování na několika prostorových úrovních. Zatímco na regionální úrovni by bylo možné nadále využívat globálně dostupné klimatické prediktory k posouzení dlouhodobé dynamiky rozšíření vhodných podmínek, na lokální úrovni by bylo možné s využitím detailních dat DPZ a terénních měření zkoumat charakteristiky konkrétních mikrostanovišť, jejichž variabilitu regionální modely nebyly schopny dostatečně postihnout. Určitou praktickou limitací využití těchto dat však zůstává značná datová a výpočetní náročnost jejich zpracování, zejména při práci s rozsáhlými multispektrálními časovými řadami kombinujícími vysoké prostorové a časové rozlišení.
+
+=== Limitace projekcí
+
+#v(10pt)
+
+Při sestavování modelů SDM dochází ke kumulaci nejistot, které vycházejí nejen z kvality výskytových dat a samotného modelovacího procesu, ale také ze skutečnosti, že environmentální prediktory často samy představují výstupy jiných modelů @soley_2024_TOPTENHAZARDS. Při časové projekci odvozených vztahů pak navíc vznikají další roviny nejistoty. První z nich vychází z omezené schopnosti globálních klimatických modelů věrohodně charakterizovat minulé či budoucí podmínky prostředí @araujo_2007. Druhá spočívá v samotném předpokladu časové stability ekologických nároků druhu (_niche conservatism_), které se však mohou v důsledku evolučních procesů měnit @niche_conservatism @pearman2008niche. Třetí, neméně významnou rovinou je proměnlivost biotických interakcí. I za předpokladu stability fundamentální niky druhu se totiž může jeho pozorovaná odpověď na abiotické podmínky prostředí v čase měnit v důsledku proměn druhového složení společenstev, jichž je součástí @soberon2005interpretation.
+
+//jSDM
+
+Význam těchto předpokladů v kontextu alpinské vegetace dobře ilustruje experimentální studie #cite(<alexander2015novel>, form: "prose"), jejíž autoři prostřednictvím přesazování alpinských rostlin a celých rostlinných společenstev podél elevačního gradientu ve švýcarských Alpách simulovali různé scénáře reakce vegetace na klimatickou změnu. Negativní vliv kompetice s druhy z nižších elevačních stupňů na růst alpinských rostlin byl zpravidla výraznější než vliv samotného oteplení při zachování původního druhového složení společenstva. Pro přežívání populací alpinských druhů tedy může být zásadní nejen jejich vlastní reakce na měnící se klima, ale také rychlost a způsob, jakým na tuto změnu reagují ostatní druhy společenstva. Právě tuto dynamiku však použité modely SDM nejsou schopny postihnout, ačkoli určitou perspektivu v tomto ohledu představují modely JSDM (_joint species distribution models_), které umožňují při modelování rozšíření jednotlivých druhů zohlednit také jejich vzájemné asociace @pollock2014understanding. Výsledné časové projekce standardních SDM je tedy důležité interpretovat spíše jako hypotetické scénáře rozšíření vhodných stanovišť za předpokladu časové stability odvozených ekologických vztahů a správnosti použitých klimatických modelů než jako přímé rekonstrukce či předpovědi areálů jednotlivých druhů.
+
+Zajímavým rozšířením této práce by v kontextu omezené možnosti empirické validace časových projekcí mohlo být využití paleoekologických dat, jejichž prostřednictvím lze u některých druhů posoudit realističnost projekcí v čase @pearman2008prediction @svenning_LGM_modelling. V případě druhů studovaných v této práci by vzhledem k omezené možnosti taxonomické determinace fosilních pylových zrn bylo pravděpodobně obtížné využít tato data k přímé validaci jednotlivých druhových projekcí. Avšak na základě paleoekologických záznamů by bylo možné alespoň rámcově rekonstruovat charakter tehdejší vegetace a konfrontovat prostorové projekce vhodnosti stanovišť s dostupnými poznatky o historickém výskytu bezlesých společenstev.
+
+=== Environmentální extrapolace
+
+#v(10pt)
+
+Ačkoliv v rámci mých dat nebylo možné empiricky ověřit časovou přenositelnost odvozených ekologických vztahů, prostřednictvím metriky Shape @shape_2023 bylo možné alespoň posoudit, do jaké míry se jednotlivé projekce opírají o vztahy odvozené v rámci prozkoumaného environmentálního prostoru. Zajímavé jsou v tomto ohledu především rozdíly mezi projekcemi do jednotlivých historických období. Zatímco environmentální podmínky LGM byly obecně bližší podmínkám zastoupeným v trénovacích datech, při projekci do HCO docházelo k výraznému nárůstu hodnot Shape napříč studovaným územím s extrémy v nížinné severovýchodní části studované oblasti. V kontextu ekologie studovaných druhů je tento výsledek poměrně očekávatelný, jelikož chladnější glaciální klima může v nižších polohách vytvářet podmínky analogické těm, které jsou v současnosti realizovány v horských oblastech, v nichž probíhala většina sběru výskytových dat. Z hlediska budoucích projekcí docházelo k obecnému nárůstu metriky Shape ve vzdálenější budoucnosti a se zvyšující se intenzitou scénáře SSP.
+
+Na prostorový a časový vývoj hodnot Shape lze v kontextu této práce nahlížet ze dvou perspektiv. Z metodologického hlediska spočívá přínos této metriky především v možnosti prostorově explicitně identifikovat oblasti, v nichž jsou výsledky projekcí založeny na extrapolaci odvozených vztahů, a odlišit tak jednu z mnoha složek nejistoty, kterými jsou časové projekce modelů SDM zatíženy. Vzhledem k tomu, že metrika Shape používá presence i absence, vstupují do jejího výpočtu u všech druhů identická výskytová data (mimo druhů _Gentiana tergestina_ & _Primula kitaibeliana_, u kterých jsou dostupné i databázové výskyty, které nebyly považovány za absence pro všechny ostatní druhy, viz @chap:get_occur_ready) a rozdíly mezi jednotlivými druhy tedy pravděpodobně do značné míry souvisejí s odlišnými sadami prediktorů využitých při jejich modelování. Druhá perspektiva je obecnější. Vzhledem k tomu, že sběr výskytových dat probíhal na lokalitách apriorně považovaných za potenciálně vhodné pro výskyt studovaných druhů (viz @chap:terrain_occur), lze plošný nárůst hodnot Shape, pozorovaný zejména při projekcích do HCO a při projekcích do budoucnosti, interpretovat i jako ústup obecně "horských podmínek". V této perspektivě všechna terénní data (presence i absence) reprezentují horské prostředí, jelikož do tohoto prostředí se soustřeďovaly terénní práce, a nárůst hodnot metriky Shape tedy představuje pro HCO a budoucnost perspektivu prostředí, které je environmentálně vzdálenější než prostředí, která jsem během terénu navštěvoval. Tato interpretace se sice neopírá přímo o modely SDM ani odvozené odpovědi druhů na environmentální faktory, je ale v souladu s představou obecného ústupu horských podmínek v budoucnosti @engler2011. Ačkoliv na základě samotných hodnot Shape nelze posoudit schopnost jednotlivých druhů přežívat v environmentálně odlišných podmínkách, může být rostoucí míra environmentální extrapolace nejen zdrojem nejistoty časových projekcí, ale také odrazem potenciálně nepříznivého vývoje podmínek alpinského prostředí na Balkáně.
+
+=== Terénní validace
+
+Přes veškeré možnosti statistické validace modelů SDM zůstává významným krokem k posouzení věrohodnosti jejich prostorových predikcí nezávislé terénní ověření. Význam tohoto kroku demonstrovali #cite(<radomski2022poorlyknownspecies>, form: "prose"), kteří při porovnávání predikční schopnosti různých metod modelování rozšíření stenoendemického mloka _Plethodon meridianus_ na základě nezávisle získaných validačních dat zjistili, že značná část modelů nebyla schopna správně predikovat výskyt řady populací, zejména v okrajových částech areálu druhu. Na druhou stranu práce #cite(<mccune_2016_SDM_rare>, form: "prose") ukázala, že i přes určité limitace mohou modely SDM představovat vhodný nástroj pro plánování terénního průzkumu, který v případě této studie vedl k objevení dosud neznámých populací několika vzácných rostlinných druhů v severoamerických lesích.
+
+Vhodným pokračováním této práce by proto bylo využití vytvořených projekcí k naplánování dalších terénních prací. Vedle průzkumu dosud nenavštívených lokalit s vysokou predikovanou vhodností by také mohlo být přínosné zaměřit se na lokality s nízkou predikovanou vhodností a na oblasti s kombinacemi environmentálních podmínek, které jsou v dosavadních výskytových datech nedostatečně zastoupeny. Takto nastavené terénní práce by mohly posloužit k nezávislému posouzení věrohodnosti prostorových predikcí a zároveň k případnému sběru environmentálních dat lépe charakterizujících mikrostanoviště jednotlivých druhů. Nově získaná data by navíc mohla být využita ke zpřesnění výchozích modelů a modelování rozšíření druhů by se tak stalo součástí iterativního procesu poznávání jejich ekologie.
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
 // závěr
 #pagebreak()
 = Závěr
+
+#v(10pt)
+
+[[[dopsat]]]
+
+the predictive models should be considered as a complementary tool rather than a replacement for expert knowledge
+
+Cílem této práce bylo prostřednictvím modelů rozšíření druhů popsat vztahy mezi výskytem 6 západobalkánských horských rostlin a dostupnými environmentálními prediktory a tyto vztahy následně využít k prostorovým projekcím vhodnosti stanovišť v současných, minulých a hypotetických budoucích podmínkách. Napříč studovanými druhy se podařilo shromáždit variabilní množství výskytových dat, která se lišila svým původem a prostorovým rozložením. Výsledky ukazují, že rozšíření studovaných druhů lze do různé míry vysvětlit kombinací zvolených prediktorů, ale výsledky se zásadně liší mezi jednotlivými druhy i velikostmi _grain_. Projekce odvozených vztahů na současné podmínky prostředí ukazují převážně ostrůvkovité rozložení vhodných stanovišť, soustředěné do vyšších poloh západobalkánských pohoří. Projekce do posledního glaciálního maxima naznačují druhově specifické změny prostorového rozložení vhodných podmínek: u některých druhů se projevovalo jejich větší rozšíření i do podhorských oblastí, zatímco u jiných přesun mezi jednotlivými částmi studovaného území, případně docházelo pouze ke kvalitativní změně vhodných stanovišt na stejných loklaitách. Pro období holocénního klimatického optima modely obecně předpovídaly omezení ploch s vyšší vhodností, tyto projekce však byly často spojeny s vyšší mírou environmentální extrapolace. Budoucí projekce napříč druhy převážně naznačují postupné zmenšování a fragmentaci vhodných stanovišť, přičemž intenzita i prostorový průběh těchto změn se mezi druhy liší. Prostorová struktura projekcí byla napříč velikostmi _grain_ pro jeden druh většinou podobná. Výrazné rozdíly mezi druhy i velikostmi _grain_ byly patrné také v predikční výkonnosti jednotlivých modelů. Porovnání prostorových rozlišení nepotvrdilo existenci jednoho obecně optimálního měřítka, jelikož některé druhy byly lépe modelovány v jemnějších a jiné v hrubších zrnech. Metrika Shape zároveň ukázala, že míra opory projekcí v trénovacích datech je v prostoru a mezi časovými řezy různá, poměrně dobrou oporu mají predikce vhodných stanovišť na současných environmentálních podmínkách, zatímco projekce v čase vykazují o výrazně vyšší míru environmentální novosti.
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
 // literatura

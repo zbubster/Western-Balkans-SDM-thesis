@@ -3,7 +3,7 @@
     table(
       //columns:(1.9fr, 0.7fr, 0.9fr, 0.9fr, 0.9fr, 1.1fr, 0.9fr, 0.9fr, 0.9fr),
       columns:(20%, 10%, 10%, 10%, 10%, 10%, 10%, 10%, 10%),
-      inset: 3.2pt,
+      inset: 2.25pt,
       align: (left, center, center, center, center, center, center, center, center),
       stroke: none,
 
@@ -91,7 +91,7 @@
     ),
     caption: [Přehled počtu pozorování a vah použitých při modelování jednotlivých druhů v různých prostorových rozlišeních. *$N$* reprezentuje celkový počet pozorování, *$N_A$* počet absencí druhu, *$N_"P-FW"$* počet terénních presencí z vlastního sběru dat, *$N_"P-DB"$* počet presencí převzatých z _Flora Croatica Database_ @flora_croatica_database, *$w_A$* váha jednoho absenčního bodu, *$w_"P-FW"$* váha terénního presenčního bodu & *$w_"P-DB"$* váha jednoho databázového bodu. 
     /*Váhy observačních bodů byly rozděleny v poměru 1 : 1 mezi *$N_A$* a *$N_P$* (= *$N_"P-FW"$* + *$N_"P-DB"$*) a následně váhy *$N_P$* v poměru 2 : 1 mezi *$N_"P-FW"$* a *$N_"P-DB"$*.*/
-    Váhy observačních bodů byly rozděleny v poměru 1 : 1 mezi absence a všechny presence, přičemž presenční váhy byly následně rozděleny v poměru 2 : 1 mezi terénní a databázová data. [[[]]]
+    Váhy observačních bodů byly rozděleny v poměru 1 : 1 mezi absence a všechny presence, přičemž presenční váhy byly následně rozděleny v poměru 2 : 1 mezi terénní a databázová data.
     ]
   ) <tab:observ>
 ]
