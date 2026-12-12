@@ -6,7 +6,7 @@
 ) = {
   let species = str(species)
   let grain = str(grain)
-  let popisek = str(caption)
+  //let popisek = str(caption)
 
   let object-with-title(title, content) = {
     grid(
@@ -190,6 +190,6 @@
         ),
       ),
     ),
-    caption: [#popisek],
+    caption: caption,
   )
 }
