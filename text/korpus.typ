@@ -180,22 +180,28 @@
 
 #pagebreak()
 #heading(level: 1, numbering: none, outlined: false)[Abstrakt]
-[[[abstrakt]]]
 
-MUJ OBLIBENY ODSTAVEC Z UVODU
-Rozšíření druhů v geografickém prostoru je podmíněno řadou environmentálních a biotických faktorů, které nejsou napříč prostorem konstantní. Vhodnost konkrétního stanoviště pro konkrétní druh je mimo jiné dána kompatibilitou ekologické niky druhu a realizací klíčových proměnných prostředí. Vhodným nástrojem pro uchopení tohoto vztahu se zdají být modely rozšíření druhů (či také nikové modely rozšíření druhů, modely vhodnosti stanoviště, SDM), které se používají pro kvantifikaci závislosti výskytu druhů pozorovaných v geografickém prostoru na měnících se podmínkách prostředí @elith2009SDM @guisan2000predictive.
+#v(7pt)
 
+Současné rozšíření horských rostlin odráží nejen jejich ekologické nároky, ale také proměny dostupnosti vhodných stanovišť v průběhu minulosti. V pohořích západního Balkánu přitom zůstávají ekologické a historické souvislosti rozšíření mnoha rostlinných druhů nedostatečně prozkoumány. Tato práce se prostřednictvím modelů rozšíření druhů (SDM) zabývá ekologickými nároky šesti druhů balkánských horských rostlin (_Gentiana dinarica_, _Gentiana tergestina_, _Primula kitaibeliana_, _Phyteuma orbiculare_, _Phyteuma pseudorbiculare_ a _Saxifraga blavii_) a časovou dynamikou rozšíření jejich potenciálně vhodných stanovišť. Na základě presenčních a absenčních dat získaných převážně vlastním terénním průzkumem, koncipovaným přímo pro potřeby SDM, byly metodou ensemble of small models (ESM) sestaveny modely ve čtyřech prostorových rozlišeních (100, 200, 500 a 1000 m).
+
+I přes metodologická omezení spojená s modelováním v horském prostředí vykazovaly modely u většiny studovaných druhů poměrně dobrou diskriminační schopnost, přičemž jemnější prostorové rozlišení ani větší množství výskytových dat nevedly konzistentně k vyšší výkonnosti modelů. Výskyt studovaných druhů byl asociován především s klimatickými proměnnými, krajinným pokryvem a horninovým substrátem, zatímco vztahy k topografickým prediktorům byly oproti očekávání většinou nevýrazné. Navzdory podobnému charakteru současného rozšíření vhodných stanovišť studovaných druhů naznačují projekce do posledního glaciálního maxima jejich rozdílnou prostorovou dynamiku: u druhů _G. tergestina_ a _S. blavii_ sestup do nižších poloh, u _G. dinarica_ a _P. pseudorbiculare_ geografický přesun oblastí s vysokou vhodností. Projekce do holocenního klimatického optima a budoucích klimatických podmínek naznačují u většiny druhů ústup vhodných stanovišť, ačkoli výjimku představuje _P. kitaibeliana_, u níž modely predikují nárůst vhodnosti v nejvyšších polohách. Jako omezení modelů se ukázalo pravděpodobně neúplné zachycení ekologické niky některých druhů, nedostatečné zachycení mikrostanovištní heterogenity prediktory a zvýšená míra environmentální extrapolace při projekcích do teplejších klimatických podmínek. Navzdory omezením práce poskytuje podklady pro formulování biogeografických hypotéz a pro navazující výzkum ekologie a populační historie západobalkánské horské flóry.
 
 #v(4mm)
-*Klíčová slova:* [[[klíčová slova]]]
+*Klíčová slova:* Balkánský poloostrov, alpinská flóra, modelování rozšíření druhů (SDM), klimatické změny, prostorové rozlišení
 
-#v(12mm)
 
+#pagebreak()
 #heading(level: 1, numbering: none, outlined: false)[Abstract]
-[[[abstract]]]
+
+#v(7pt)
+
+The present-day distribution of mountain plants reflects not only their ecological requirements but also past changes in the availability of suitable habitats. In the mountains of the western Balkans, however, the ecological and historical factors underlying the distribution of many plant species remain poorly understood. This thesis uses species distribution models (SDMs) to investigate the ecological requirements of six Balkan mountain plant species (_Gentiana dinarica_, _Gentiana tergestina_, _Primula kitaibeliana_, _Phyteuma orbiculare_, _Phyteuma pseudorbiculare_ and _Saxifraga blavii_) and the temporal dynamics of their potentially suitable habitats. Based on presence and absence data obtained primarily through original field surveys specifically designed for SDM purposes, models were developed using the ensemble of small models (ESM) approach at four spatial resolutions (100, 200, 500 and 1000 m).
+
+Despite the methodological challenges associated with modelling species distributions in mountainous environments, the models exhibited relatively good discriminatory ability for most of the studied species, with neither finer spatial resolution nor larger sample sizes consistently resulting in improved model performance. Species occurrences were primarily associated with climatic variables, land cover and geological substrate, whereas relationships with topographic predictors were generally weak, contrary to expectations. Despite similarities in the present-day distribution patterns of suitable habitats, projections to the Last Glacial Maximum suggest contrasting spatial dynamics among the studied species: a shift towards lower elevations for _G. tergestina_ and _S. blavii_, and a geographical shift in areas of high habitat suitability for _G. dinarica_ and _P. pseudorbiculare_. Projections to the Holocene Climatic Optimum and future climatic conditions suggest a contraction of suitable habitats for most species, with the exception of _P. kitaibeliana_, for which the models predict increased habitat suitability at the highest elevations. The identified model limitations include the likely incomplete characterisation of the ecological niches of some species, the insufficient ability of predictors to capture microhabitat heterogeneity, and increased environmental extrapolation when projecting models to warmer climatic conditions. Despite these limitations, this thesis provides a basis for formulating biogeographical hypotheses and for further research into the ecology and population history of the western Balkan mountain flora.
 
 #v(4mm)
-*Keywords:* [[[key words]]]
+*Keywords:* Balkan Peninsula, alpine flora, species distribution modelling (SDM), climate change, spatial resolution
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
 // přehled použitých zkratek
