@@ -454,6 +454,9 @@ Tato práce se zaměřuje na západobalkánské horské rostliny _Gentiana dinar
 
 #v(7pt)
 
+Studovaná oblast (viz @fig:loc) byla vymezena jediným polygonem o rozloze přibližně 296 tisíc km#super("2"). Oblast zahrnuje západní Balkán od jižního Slovinska a severního Chorvatska po Albánii a severozápadní Řecko. Území plně zahrnuje pevninskou část Chorvatska, Bosny a Hercegoviny, Černé Hory, Kosova a Albánie. Centrum oblasti tvoří Dinárské Alpy a jejich jihovýchodní pokračování přes Prokletije, Šar planinu a Korab k severnímu a centrálnímu Pindu. Mimo oblast zůstávají Julské Alpy, východosrbská karpatsko-balkánská pohoří, bulharská pohoří Rila, Pirin a Rodopy.
+
+/*
 #grid(
   columns: (40%, 56%),
   column-gutter: 4%,
@@ -466,6 +469,7 @@ Tato práce se zaměřuje na západobalkánské horské rostliny _Gentiana dinar
     ) <fig:aoi>
   ]
 )
+*/
 
 == Druhy rostlin
 
@@ -494,6 +498,7 @@ _Saxifraga blavii_ je vytrvalá rostlina s obvykle větvenou lodyhou. Charakteri
   caption: [Studované druhy rostlin. *a*: _Gentiana tergestina_ Beck., *b*: _Gentiana dinarica_ Beck., *c*: _Primula kitaibeliana_ Schott., *d* & *e*: _Saxifraga blavii_ Beck., *f*: _Phyteuma orbiculare_ L. & *g*: _Phyteuma pseudorbiculare_ Pant. #linebreak() Foto *c* převzato od Felix Puff, *e* & *f* od Jana Smyčky, *a*, *b*, *d* & *g* autor.],
 ) <fig:kytky>
 
+#pagebreak()
 == Vstupní data
 
 #v(7pt)
@@ -512,10 +517,16 @@ V rámci této práce byla využita pozorování druhů získaná ze dvou hlavn�
 
 #v(7pt)
 
-Terénní sběr výskytových dat probíhal na předem vybraných lokalitách, u nichž jsem na základě nadmořské výšky a charakteru prostředí předpokládal zastoupení alpinské vegetace. Průzkum jsem směřoval především do horských oblastí nad 1700 metrů nad mořem. Jednotlivé trasy terénního průzkumu jsem vedl směrem k vrcholovým partiím a tak, aby co nejlépe pokrývaly variabilitu stanovištních podmínek, ideálně v severo-jižní orientaci.
-Při pohybu v terénu jsem využíval zejména značené cesty, které umožňovaly lepší průchodnost terénem. Terénní práce probíhaly v letech 2020 ‒ 2023.
+Hlavním zdrojem výskytových dat pro tuto práci byl vlastní terénní průzkum západobalkánských hor, realizovaný během čtyř terénních sezon v letech 2020–2023. Na sběru dat se podílelo celkem [[[počet]]] lidí, přičemž během pěti terénních expedic bylo navštíveno celkem 26 horských lokalit a získáno celkem 875 výskytových záznamů (viz @fig:loc). Terénní sběr dat byl od počátku koncipován přímo pro účely modelování rozšíření vhodných stanovišť, čemuž odpovídal způsob výběru lokalit i zaznamenávání výskytových dat. Na rozdíl od běžného floristického průzkumu jsme se proto soustředili také na sběr absenčních pozorování. Právě dostupnost explicitní absenční informace činí tento soubor výskytových dat zvláště cenným pro účely modelování SDM.
 
-Během průzkumu jsem zaznamenával presenční body nalezených fokálních druhů a v případě, že se studované druhy podél trasy nevyskytovaly, také body absenční. Polohu jednotlivých záznamů jsem určoval pomocí GPS/*v mobilním zařízení v aplikaci QField*/ v souřadnicovém systému WGS 84 (EPSG:4326). U každého záznamu jsem kromě polohy zaznamenával identifikátor nálezu, název druhu, stručný popis lokality a datum sběru. V okolí přibližně 30 m od každého nálezu jsem kontroloval přítomnost dalších fokálních druhů a při jejich nalezení jsem pro ně zaznamenával samostatné presenční body. V úsecích, kde druh souvisle pokrýval delší část trasy, jsem body zapisoval přibližně po 100 m.
+Terénní práce jsme směřovali především do horských oblastí nad 1700 m n. m., u nichž jsme na základě nadmořské výšky a charakteru prostředí předpokládali zastoupení alpinské vegetace. Při výběru jednotlivých lokalit a tras jsme usilovali o co nejširší pokrytí variability stanovištních podmínek v rámci studovaného území. Jednotlivé trasy jsme vedli směrem k vrcholovým partiím horských masivů ‒ pokud možno v severojižní orientaci ‒ s cílem zachytit variabilitu prostředí podél výškového gradientu a mezi svahy s odlišnou orientací. S ohledem na průchodnost horského terénu a snahu o co nejefektivnější využití času při terénních pracích jsme při plánování tras často využívali cest vyznačených v mapách.
+
+Během průzkumu jsme zaznamenávali presenční body nalezených fokálních druhů a v případě, že se studované druhy podél trasy nevyskytovaly, také body absenční. Polohu jednotlivých záznamů jsme určovali pomocí GPS/*v mobilním zařízení v aplikaci QField*/ v souřadnicovém systému WGS 84 (EPSG:4326). U každého záznamu jsme kromě geografické polohy zaznamenávali identifikátor nálezu, název druhu, stručný popis lokality a datum sběru. V okolí přibližně 30 m od každého nálezu jsme kontrolovali přítomnost dalších fokálních druhů a při jejich nalezení jsme pro ně zaznamenávali samostatné presenční body. V úsecích, kde druh souvisle pokrýval delší část trasy, jsme body zapisovali přibližně po 100 m.
+
+#figure(
+  image("obj/pic/fieldwork_map.png"),
+  caption: [Mapové zobrazení 26 navštívených loklait v rámci terénních prací a rozsahu následných analýz. Černá linie představuje rozsah, pro který byly shromažďovány prediktorové podklady a následně vytvářeny projekce, bílé body reprezentují jednotlivé navštívené lokality. #linebreak()Podklad: ®OpenTopoMap.],
+) <fig:loc>
 
 ==== Příprava výskytových dat <chap:get_occur_ready>
 
