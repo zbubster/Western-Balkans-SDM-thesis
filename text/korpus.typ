@@ -208,60 +208,61 @@ Despite the methodological challenges associated with modelling species distribu
 #pagebreak()
 #heading(level: 1, numbering: none, outlined: false)[Přehled použitých zkratek]
 
-[[[seřadit podle abecedy]]]
-[[[převést na tabulku]]]
+#v(7pt)
 
-LGM ‒ last glacial maximum, poslední glaciální maximum
+AUC ‒ area under the ROC curve, plocha pod ROC křivkou
 
-HCO ‒ holocene climatic optimum, holocénní klimatické optimum
+CTA ‒ klasifikační stromy
+
+CV ‒ cross-validation, křížová validace
 
 DEM ‒ digital elevation model, digitální model reliéfu
 
-TPI
-
-TRI
-
-HLI
-
-TWI
+EO, DPZ ‒ Earth observation, dálkový průzkum Země
 
 ESM ‒ ensemble of small models
 
-GLiM
+GAM ‒ generalized additive model, zobecněný aditivní model
+
+GBM ‒ boosted regression trees
+
+GLiM ‒ Global Lithological Map
+
+GLM ‒ generalized linear model, zobecněný lineární model
+
+GPS ‒ Global Positioning System
+
+HCO ‒ Holocene Climatic Optimum, holocénní klimatické optimum
+
+HLI ‒ heat load index
+
+LGM ‒ Last Glacial Maximum, poslední glaciální maximum
+
+MARS ‒ multivariate adaptive regression splines
+
+RF ‒ random forest
+
+S-D ‒ Somersovo D
 
 SDM ‒ species distribution modelling, modelování rozšíření druhů,
 #linebreak() #h(50pt)
 modelování rozšíření potenciálně vhodných stanovišť
 
-EO, DPZ ‒ Earth observation, dálkový průzkum Země
-
-S-D ‒ Somersovo D
-
-GLM ‒ generalized linear model, zobecněný lineární model
-
-GBM ‒ boosted regression trees
-
-CTA ‒ klasifikační stromy
-
-RF ‒ random forest
-
-MARS ‒ multivariate adaptive regression splines
-
-GAM ‒ generalized additive models, zobecněné aditivní modely
-
-AUC ‒ area under the receiver operating characteristic curve, plocha pod ROC křivkou
-
-GPS ‒
-
-CV ‒
-
 SSP ‒ shared socioeconomic pathways, scénáře socioekonomického vývoje
+
+TPI ‒ topographic position index
+
+TRI ‒ terrain ruggedness index
+
+TWI ‒ topographic wetness index
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
 // obsah
 
 #pagebreak()
-#outline(title: [Obsah], depth: 10)
+#heading(level: 1, numbering: none, outlined: false)[Obsah]
+#v(7pt)
+#outline(title: none, depth: 10)
 
 // # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - # - #
 // úvod
@@ -333,7 +334,7 @@ Balkánský poloostrov je území v jihovýchodní Evropě ležící jižně od
 
 Současná podoba geologické skladby balkánských hor byla primárně utvářena alpinskou orogenezí. Okrajové části Dinarid jsou charakteristické mocnými vrstvami druhohorních vápenců a dolomitů, na nichž se vyvinul výrazný krasový reliéf. Vedle karbonátových hornin se však ve vnitřních i okrajových částech Dinarid nalézají také flyšové sedimenty, metamorfované horniny a granitové či vulkanické komplexy menšího rozsahu @ager_geology_1980. Jižněji položené Albanidy a Helenidy jsou geologicky pestřejší a zahrnují střídání karbonátových příkrovů, flyšových pánví, rozsáhlých ofiolitových komplexů a krystalinických jednotek @ager_geology_1980.
 
-Význam členitého krasového reliéfu pro diverzitu západobalkánské flóry dokládá výzkum horského komplexu Prenj–Čvrsnica–Čabulja na jihu Bosny a Hercegoviny. Na území o rozloze přibližně 1000 km² zde bylo zaznamenáno více než 2500 druhů cévnatých rostlin, včetně téměř 450 endemických a reliktních druhů. Nejvyšší diverzita vegetace byla přitom zjištěna na stanovištích přímo navázaných na karbonátové podloží, zejména ve skalních štěrbinách a vápencových sutích @Redžić_Barudanović_Trakić_Kulijer_2011. Kromě vysoké diverzity na karbonátech dokládá důležitost geologické heterogenity také vysoký počet endemických rostlin vázaných na ultrabazické substráty @stevanovic2003serpentine. Rozsáhlé výskyty serpentinitů, rozšířené zejména v centrálních horských oblastech Balkánu, vytvářejí specifická stanoviště, která se svými edafickými podmínkami výrazně odlišují od okolních karbonátových a silikátových oblastí. #cite(<stevanovic2003serpentine>, form: "prose") ve své práci identifikovali přibližně 335 balkánských endemických taxonů rostoucích na serpentinitovém podloží, z nichž 123 bylo hodnoceno jako obligátně vázaných na tento substrát. Významná centra jejich diverzity se nacházejí v severní Albánii, jihozápadním Srbsku a severozápadním Řecku. [[[neni toto zbytecne, kdyz o serpentinitu se v praci jinak skoro nemluvi]]]
+Význam členitého krasového reliéfu pro diverzitu západobalkánské flóry dokládá výzkum horského komplexu Prenj–Čvrsnica–Čabulja na jihu Bosny a Hercegoviny. Na území o rozloze přibližně 1000 km² zde bylo zaznamenáno více než 2500 druhů cévnatých rostlin, včetně téměř 450 endemických a reliktních druhů. Nejvyšší diverzita vegetace byla přitom zjištěna na stanovištích přímo navázaných na karbonátové podloží, zejména ve skalních štěrbinách a vápencových sutích @Redžić_Barudanović_Trakić_Kulijer_2011. Kromě vysoké diverzity na karbonátech dokládá důležitost geologické heterogenity také vysoký počet endemických rostlin vázaných na ultrabazické substráty @stevanovic2003serpentine. Rozsáhlé výskyty serpentinitů, rozšířené zejména v centrálních horských oblastech Balkánu, vytvářejí specifická stanoviště, která se svými edafickými podmínkami výrazně odlišují od okolních karbonátových a silikátových oblastí. #cite(<stevanovic2003serpentine>, form: "prose") ve své práci identifikovali přibližně 335 balkánských endemických taxonů rostoucích na serpentinitovém podloží, z nichž 123 bylo hodnoceno jako obligátně vázaných na tento substrát. Významná centra jejich diverzity se nacházejí v severní Albánii, jihozápadním Srbsku a severozápadním Řecku.
 
 //
 
@@ -347,7 +348,7 @@ Z hlediska budoucí perspektivy je balkánské alpinum silně ohrožené probíh
 
 Současné rozšíření alpinského bezlesí západní části Balkánského poloostrova je rozděleno do izolovaných ostrovů přirozeně bezlesé vegetace, přičemž se nachází pouze v nejvyšších částech jednotlivých horských masivů. Jeho významnější oblasti se nacházejí zejména v Dinaridech v pohoří Vranica, Durmitor a Prokletije, dále v soustavě Šar planina–Korab–Pindos @stevanovic2009distribution. Prostorový rozsah a výšková poloha alpina se mezi těmito oblastmi liší v závislosti na regionálních klimatických podmínkách, vzdálenosti od moře i historii hospodaření @brandes2024timberlines.
 
-Zvláštní význam pro současnou podobu balkánské horské flóry měly klimatické oscilace kvartéru. Balkánský poloostrov představuje jedno z hlavních evropských center rostlinné diverzity a endemismu a současně významnou oblast dlouhodobého přežívání rostlinných linií během kvartérních klimatických změn @spaniel2022plant. Vysoká topografická a geologická heterogenita zde spolu s prostorově nerovnoměrným rozsahem zalednění vytvářela podmínky pro přetrvávání a diferenciaci populací @spaniel2022plant, ačkoli některé části Dinarid byly v průběhu pleistocénu zaledněny značně rozsáhle @Hughes_2011_glacial_history_dinaric. Nejrozsáhlejší zalednění proběhla během středního pleistocénu, pravděpodobně v období MIS 12, kdy souvislé ledovcové čepice pokrývaly přibližně 1500 km² v oblasti Durmitoru, Sinjajeviny a přilehlých horských masivů. Během mladší fáze středního pleistocénu, odpovídající MIS 6, se rozsah zalednění zmenšil přibližně na 720 km², zatímco během posledního glaciálního cyklu byly v této oblasti rekonstruovány převážně karové a údolní ledovce o celkové rozloze přibližně 49 km² @Hughes_2011_glacial_history_dinaric. Ačkoli během LGM nebylo zalednění příliš rozsáhlé, pravděpodobně došlo k celkovému posunu vegetačních stupňů směrem do nižších nadmořských výšek @spaniel2022plant a některé alpinské druhy mohly sestupovat na úpatí hor a do okolní otevřené periglaciální krajiny, kde se nacházely klimatické podmínky podobné dnešnímu alpinu @birks2008alpines @spaniel2022plant. Část populací vysokohorských rostlin však pravděpodobně přežívala také ve vyšších polohách na nezaledněných stanovištích @Hughes_2011_glacial_history_dinaric @spaniel2022plant.
+Zvláštní význam pro současnou podobu balkánské horské flóry měly klimatické oscilace kvartéru. Balkánský poloostrov představuje jedno z hlavních evropských center rostlinné diverzity a endemismu a současně významnou oblast dlouhodobého přežívání rostlinných linií během kvartérních klimatických změn @spaniel2022plant. Vysoká topografická a geologická heterogenita zde spolu s prostorově nerovnoměrným rozsahem zalednění vytvářela podmínky pro přetrvávání a diferenciaci populací @spaniel2022plant, ačkoli některé části Dinarid byly v průběhu pleistocénu zaledněny značně rozsáhle @Hughes_2011_glacial_history_dinaric. Nejrozsáhlejší zalednění proběhla během středního pleistocénu, pravděpodobně v období MIS 12, kdy souvislé ledovcové čepice pokrývaly přibližně 1500 km² v oblasti Durmitoru, Sinjajeviny a přilehlých horských masivů. Během mladší fáze středního pleistocénu, odpovídající MIS 6, se rozsah zalednění zmenšil přibližně na 720 km², zatímco během posledního glaciálního cyklu byly v této oblasti rekonstruovány převážně karové a údolní ledovce o celkové rozloze přibližně 49 km² @Hughes_2011_glacial_history_dinaric. Ačkoli během LGM (poslední glaciální maximum) nebylo zalednění příliš rozsáhlé, pravděpodobně došlo k celkovému posunu vegetačních stupňů směrem do nižších nadmořských výšek @spaniel2022plant a některé alpinské druhy mohly sestupovat na úpatí hor a do okolní otevřené periglaciální krajiny, kde se nacházely klimatické podmínky podobné dnešnímu alpinu @birks2008alpines @spaniel2022plant. Část populací vysokohorských rostlin však pravděpodobně přežívala také ve vyšších polohách na nezaledněných stanovištích @Hughes_2011_glacial_history_dinaric @spaniel2022plant.
 
 Příkladem historické izolace balkánských horských rostlin může být druh _Edraianthus graminifolius_, u něhož byly identifikovány výrazně diferencované genetické skupiny, jejichž prostorové uspořádání naznačuje dlouhodobé omezení genového toku a význam lokálních refugií během teplejších klimatických období pleistocénu @Surina_2014_Edraianthus. Obdobný scénář ilustruje studie na balkánském horském endemitu _Campanula orbelica_, který roste v alpinských trávnících na silikátovém podloží @ronikier2023high. U tohoto druh byly rozlišeny tři geograficky odlišné genetické linie: v pohoří Pirin, v Rile a dalších východobalkánských masivech a v západněji položených pohořích Šar planina a Korabh. Projekce modelu rozšíření druhu do posledního glaciálního maxima ukázala rozšíření vhodných podmínek do nižších poloh a možné propojení dnešních areálů na Rile a Pirinu, nikoli však vznik souvislého areálu napříč celým Balkánem @ronikier2023high. Obdobná fylogeografická disjunkce byla zjištěna u západobalkánského endemitu _Cerastium dinaricum_, jehož současné rozšíření tvoří několik malých a navzájem izolovaných populací v Dinaridech @kutnjak2014escaping. Tyto populace se dělí do dvou diferencovaných skupin, přičemž populace v jihovýchodní části areálu se dále dělí do několika menších genetických skupin. Současná fragmentace tohoto druhu je pravděpodobně výsledkem opakovaných výškových posunů areálu a jeho stažení do nejvyšších poloh během holocénního oteplování @kutnjak2014escaping. Tyto příklady ukazují, že současné ostrůvkovité rozšíření balkánských alpinských rostlin není pouze důsledkem dnešních ekologických podmínek, ale nemalou roli hrají také pleistocénní klimatické oscilace, jejichž vliv byl mezi jednotlivými druhy a pohořími rozdílný. Studium historické dynamiky potenciálně vhodných stanovišť tak může přispět k lepšímu porozumění rozšíření balkánských alipnských rostlin.
 
@@ -364,12 +365,6 @@ Současné rozšíření západobalkánských horských rostlin je tak výsledke
 Ekologickým východiskem těchto modelů je koncept ekologické niky _sensu_ Hutchinson @hutchinson1957concluding. V tomto pojetí lze niku chápat jako mnohorozměrný environmentální prostor zahrnující podmínky a zdroje vhodné pro dlouhodobé přetrvávání populace/*, avšak nikoli bez výjimky*/. Pozorované rozšíření druhu /*totiž*/ ale nemusí přesně odpovídat rozsahu environmentálních podmínek, které jsou pro daný druh limitující. Z části své _fundamentální_ niky ‒ rozsahu podmínek prostředí daný druh fyziologicky limitujících ‒ může být vyloučen biotickými interakcemi, případně v ní může absentovat v důsledku omezené disperze nebo historických událostí @pulliam @soberon2005interpretation. V opačném případě může být druh přítomen i v podmínkách, které se s jeho fundamentální nikou neshodují, například díky imigraci ze zdrojových populací (_source-sink_ dynamika @pulliam1988sources). Výstupy z tradičních SDM proto téměř nikdy nelze interpretovat jako fundamentální niku druhu v kompletní podobě, ale spíše jako empirický odhad environmentální niky získaný porovnáním zaznamenaných výskytů s podmínkami dostupnými v rámci studovaného území v daném čase @guisan2000predictive @peterson2012species. Zároveň tradiční korelativní SDM modely pracují s implicitním předpokladem, že pozorované rozšíření druhu je v rovnováze s podmínkami prostředí, tedy že druh obsazuje většinu pro něj dostupných vhodných stanovišť a naopak převážně chybí tam, kde vhodné podmínky realizovány nejsou @guisan2000equilibrium.
 
 Z koncepčního hlediska jsou modely SDM postaveny na předpokladu Hutchinsonovy duality @hutchinson_duality, podle níž každá lokalita v geografickém prostoru odpovídá určitému bodu v mnohorozměrném environmentálním prostoru, a zároveň stejná kombinace environmentálních podmínek může být zastoupena na více geograficky oddělených lokalitách. Díky tomuto předpokladu je možné vztahy mezi prostředím a výskytem druhu, odvozené v rámci modelovacího procesu SDM, projektovat v prostoru na lokality, které nebyly součástí trénovací části modelování. Tímto projektováním odvozených vztahů mezi druhem a prostředím vznikají souvislé mapy potenciálně vhodných stanovišť @elith2009SDM. Kromě interpolování vztahů druhu a prostředí v prostoru a na současných podmínkách prostředí, je teoreticky možné projektovat odvozené závislosti i v čase. Hlavním předpokladem pro takovou projekci je niková konzervativnost (_niche conservatism_), tedy že nároky druhu na podmínky prostředí jsou v čase konstantní @niche_conservatism @pearman2008niche.
-
-/*
-[[[tím se přidává další vrstva ekologických předpokladů do SDM
-vztah který odvozujeme je poměrně dost pokřivený už v současnosti, natož když ho přeneseme do minulost/budoucnosti, kde mohlo docházet k úplně jiným interakcím na všech řádech
-nehledě na to, že prediktory, na kterých se ta projekce dělá, jsou samy o sobě zatíženy velikou nejistotou]]]
-*/
 
 == Princip SDM
 
@@ -460,7 +455,7 @@ Tato práce se zaměřuje na západobalkánské horské rostliny _Gentiana dinar
 
 #v(7pt)
 
-Studovaná oblast (viz @fig:loc) byla vymezena jediným polygonem o rozloze přibližně 296 tisíc km#super("2"). Oblast zahrnuje západní Balkán od jižního Slovinska a severního Chorvatska po Albánii a severozápadní Řecko. Území plně zahrnuje pevninskou část Chorvatska, Bosny a Hercegoviny, Černé Hory, Kosova a Albánie. Centrum oblasti tvoří Dinárské Alpy a jejich jihovýchodní pokračování přes Prokletije, Šar planinu a Korab k severnímu a centrálnímu Pindu. Mimo oblast zůstávají Julské Alpy, východosrbská karpatsko-balkánská pohoří, bulharská pohoří Rila, Pirin a Rodopy.
+Studovaná oblast byla vymezena jediným polygonem o rozloze přibližně 296 tisíc km#super("2") (viz @fig:loc). Oblast zahrnuje západní Balkán od jižního Slovinska a severního Chorvatska po Albánii a severozápadní Řecko. Území plně zahrnuje pevninskou část Chorvatska, Bosny a Hercegoviny, Černé Hory, Kosova a Albánie. Centrum oblasti tvoří Dinárské Alpy a jejich jihovýchodní pokračování přes Prokletije, Šar planinu a Korab k severnímu a centrálnímu Pindu. Mimo oblast zůstávají Julské Alpy, východosrbská karpatsko-balkánská pohoří, bulharská pohoří Rila, Pirin a Rodopy.
 
 /*
 #grid(
@@ -514,10 +509,14 @@ Následující kapitola je věnována rozboru dvou základních datových vstup�
 === Data o výskytech druhů <chap:observ_methods>
 
 #v(7pt)
-[[[block]]]
-V rámci této práce byla využita pozorování druhů získaná ze dvou hlavních zdrojů:
-+ terénní práce provedené za účelem sběru dat pro modelování rozšíření vhodných stanovišť
-+ data z _Flora Croatica Database_ @flora_croatica_database.
+
+#[
+  #set par(first-line-indent: 0pt)
+
+  V rámci této práce byla využita pozorování druhů získaná ze dvou hlavních zdrojů:
+  + terénní práce provedené za účelem sběru dat pro modelování rozšíření vhodných stanovišť
+  + data z _Flora Croatica Database_ @flora_croatica_database.
+]
 
 ==== Terénní sběr dat <chap:terrain_occur>
 
@@ -593,7 +592,7 @@ Pro analýzu topografie jsem v této práci použil globální elevační datas
 
 Topografické prediktory využité v této práci lze rozdělit do dvou skupin podle toho, jak popisují prostorové fenomény. První skupina charakterizuje vztah cílové buňky k jejímu okolí pomocí pohyblivého okna 3×3 buňky, tedy lokální topografický kontext. Druhá skupina popisuje vnitřní elevační variabilitu dané buňky při převodu z jemnějšího na hrubší prostorové měřítko. Přehled topografických prediktorů viz @tab:pred_dem.
 
-Pro první skupinu jsem nejprve vytvořil DEM odpovídajícícho měřítka pomocí agregace původních dat _Copernicus DEM 30_. Hodnoty jsem agregoval podle mediánu. Z takto vzniklého modelu jsem pomocí _terra::terrain_ @terra vypočítal prediktorové vrstvy _slope_, _aspect_, _TPI_, _TRI_, _TRIriley_, _TRIrmsd_, _roughness_ a _flowdir_. _TPI_ vyjadřuje rozdíl mezi výškou středové buňky a průměrem okolních buněk @TPI_weiss2001. Kladné hodnoty indexu značí lokálně vyvýšené pozice, například hřbety, a záporné hodnoty lokální sníženiny. Hodnoty okolo nuly představují plochý terén. _TRI_ představuje průměr absolutních výškových rozdílů mezi středovou buňkou a okolím a _roughness_ rozdíl mezi maximální a minimální hodnotou v rámci pohyblivého okna. Prediktory _TRI_riley_ & _TRI_rmsd_ jsou deriváty jednoduššího _TRI_ snažící se lépe zachytit elevační variabilitu v geomorfologicky členitých oblastech. Jde o odmocninu součtu čtvercových rozdílů (_TRI_riley_, @TRI) a o odmocninu průměru čtvercových rozdílů (_TRI_rmsd_, @wilson_2007_GDAL). Tuto skupinu topografických prediktorů jsem rozšířil o prediktory _eastness_ a _northness_ odvozené z orientace svahu (_aspect_) jako sinus, respektive kosinus orientace svahu převedené na radiány. Tyto proměnné vyjadřují východo-západní a severo-jižní složky orientace svahu. V navazujících modelech jsem je použil jako zástupné prediktory za _aspect_ samotný, jelikož tento prediktor vykazuje kruhový charakter (360° = 0°) a není vhodný pro běžné algoritmy @wilson_2007_GDAL. Dalším rozšířením této skupiny je _HLI_ (heat load index, @HLI), který jsem vypočítal funkcí _spatialEco::hli_ @spatialEco. Tato metrika vyjadřuje potenciální teplotní zatížení svahu a kombinuje informaci o sklonu (_slope_) a aspektu (_aspect_), přičemž hodnoty se pohybují od chladnějších po teplejší loaklity. @HLI Posledním prediktorem, který jsem vypočítal pomocí pohyblivého okna je _TWI_ (topographic wetness index, @TWI). Vypočítal jsem ho z proměnných směr odtoku (_flowdir_), akumulovaná přispívající plocha (lokální "povodí") a sklon svahu (_slope_) v radiánech jako logaritmus poměru specifické přispívající plochy a tangens sklonu.
+Pro první skupinu jsem nejprve vytvořil DEM odpovídajícícho měřítka pomocí agregace původních dat _Copernicus DEM 30_. Hodnoty jsem agregoval podle mediánu. Z takto vzniklého modelu jsem pomocí _terra::terrain_ @terra vypočítal prediktorové vrstvy _slope_, _aspect_, _TPI_, _TRI_, _TRIriley_, _TRIrmsd_, _roughness_ a _flowdir_. _TPI_ (topographic position index) vyjadřuje rozdíl mezi výškou středové buňky a průměrem okolních buněk @TPI_weiss2001. Kladné hodnoty indexu značí lokálně vyvýšené pozice, například hřbety, a záporné hodnoty lokální sníženiny. Hodnoty okolo nuly představují plochý terén. _TRI_ (terrain ruggedness index) představuje průměr absolutních výškových rozdílů mezi středovou buňkou a okolím a _roughness_ rozdíl mezi maximální a minimální hodnotou v rámci pohyblivého okna. Prediktory _TRI_riley_ & _TRI_rmsd_ jsou deriváty jednoduššího _TRI_ snažící se lépe zachytit elevační variabilitu v geomorfologicky členitých oblastech. Jde o odmocninu součtu čtvercových rozdílů (_TRI_riley_, @TRI) a o odmocninu průměru čtvercových rozdílů (_TRI_rmsd_, @wilson_2007_GDAL). Tuto skupinu topografických prediktorů jsem rozšířil o prediktory _eastness_ a _northness_ odvozené z orientace svahu (_aspect_) jako sinus, respektive kosinus orientace svahu převedené na radiány. Tyto proměnné vyjadřují východo-západní a severo-jižní složky orientace svahu. V navazujících modelech jsem je použil jako zástupné prediktory za _aspect_ samotný, jelikož tento prediktor vykazuje kruhový charakter (360° = 0°) a není vhodný pro běžné algoritmy @wilson_2007_GDAL. Dalším rozšířením této skupiny je _HLI_ (heat load index, @HLI), který jsem vypočítal funkcí _spatialEco::hli_ @spatialEco. Tato metrika vyjadřuje potenciální teplotní zatížení svahu a kombinuje informaci o sklonu (_slope_) a aspektu (_aspect_), přičemž hodnoty se pohybují od chladnějších po teplejší loaklity. @HLI Posledním prediktorem, který jsem vypočítal pomocí pohyblivého okna je _TWI_ (topographic wetness index, @TWI). Vypočítal jsem ho z proměnných směr odtoku (_flowdir_), akumulovaná přispívající plocha (lokální "povodí") a sklon svahu (_slope_) v radiánech jako logaritmus poměru specifické přispívající plochy a tangens sklonu.
 
 Druhá skupina zahrnuje prediktory, které jsem vytvořil během agregace jemných základních dat _Copernicus DEM 30_ do hrubšího prostorového měřítka. Z originálních dat jsem ‒ kromě _dem_median_, který sloužil jako podklad prediktorů první skupiny ‒ během agregace vypočítal proměnné _dem_sd_ (směrodatná odchylka nadmořských výšek), _dem_min_ (minimální nadmořská výška), _dem_max_ (maximální nadmořská výška) & _dem_range_ (rozdíl mezi maximální a minimální nadmořskou výškou).
 Tyto prediktory tak nezachycují topografický kontext lokality, ale heterogenitu reliéfu uvnitř jedné modelovací buňky.
@@ -632,10 +631,41 @@ Konkrétně jde o absolutní hloubku k podloží (_absolute depth to bedrock_)
 
 #v(7pt)
 
-Krajinný pokryv je v této práci reprezentován datasetem ESA WorldCover 2021. Tato data představují globální klasifikaci zemského povrchu v prostorovém rozlišení 10 m založenou na snímcích družic Sentinel-1 a Sentinel-2 @landcover_data. Dataset jsem v této práci použil jako kategorický prediktor zachycující současný biotopový stav lokalit. Podklady jsem stáhl na základě prostorového dotazu z oficiálních #link("https://esa-worldcover.org/en")[stránek projektu].
-Připravené dlaždice jsem nejprve sloučil do jedné mozaiky, oříznul a maskoval polygonem studovaného území a následně reprojektoval do souřadnicového systému ETRS89-extended / LAEA Europe (EPSG: 3035). Základní vrstvu jsem dále informovaně agregoval do rozlišení 100, 200, 500 a 1000 m podle modální hodnoty, přičemž jsem zvýhodňoval kategorii _bare/sparse vegetation_: v případě, že v buňce cílového rozlišení činil podíl této kategorie alespoň 5 %, celou buňku jsem klasifikoval jako _bare/sparse vegetation_. Tento postup měl omezit ztrátu prostorově málo rozsáhlých, avšak pro horské druhy potenciálně významných otevřených stanovišť při převodu do hrubšího rozlišení.
+Krajinný pokryv je v této práci reprezentován datasetem ESA WorldCover 2021. Tato data představují globální klasifikaci zemského povrchu v prostorovém rozlišení 10 m založenou na snímcích družic Sentinel-1 a Sentinel-2 @landcover_data. Dataset jsem v této práci použil jako kategorický prediktor zachycující současný biotopový stav lokalit (viz @tab:lc). Podklady jsem stáhl na základě prostorového dotazu z oficiálních #link("https://esa-worldcover.org/en")[stránek projektu]. Připravené dlaždice jsem nejprve sloučil do jedné mozaiky, oříznul a maskoval polygonem studovaného území a následně reprojektoval do souřadnicového systému ETRS89-extended / LAEA Europe (EPSG: 3035). Základní vrstvu jsem dále informovaně agregoval do rozlišení 100, 200, 500 a 1000 m podle modální hodnoty, přičemž jsem zvýhodňoval kategorii _bare/sparse vegetation_: v případě, že v buňce cílového rozlišení činil podíl této kategorie alespoň 5 %, celou buňku jsem klasifikoval jako _bare/sparse vegetation_. Tento postup měl omezit ztrátu prostorově málo rozsáhlých, avšak pro horské druhy potenciálně významných otevřených stanovišť při převodu do hrubšího rozlišení.
 
-[[[kategorie LC]]]
+#figure(
+  table(
+    columns: (auto, 1fr, 1fr),
+    align: (center, left, left),
+    stroke: none,
+    inset: 5pt,
+
+    table.header(
+      [*Kód LC*],
+      [*Původní název kategorie*],
+      [*Český ekvivalent*],
+    ),
+    table.hline(),
+
+    [10],  [Tree cover], [Stromový porost],
+    [20],  [Shrubland], [Křoviny],
+    [30],  [Grassland], [Travinná vegetace],
+    [40],  [Cropland], [Zemědělsky obdělávaná půda],
+    [50],  [Built-up], [Zastavěné plochy],
+    [60],  [Bare / sparse vegetation], [Holý povrch / řídká vegetace],
+    [70],  [Snow and ice], [Sníh a led],
+    [80],  [Permanent water bodies], [Trvalé vodní plochy],
+    [90],  [Herbaceous wetland], [Mokřady s bylinnou vegetací],
+    [95],  [Mangroves], [Mangrovy],
+    [100], [Moss and lichen], [Mechová a lišejníková vegetace],
+
+    table.hline(),
+  ),
+  caption: [
+    Přehled kategorií krajinného pokryvu
+    datasetu ESA WorldCover 2021 @landcover_data.
+  ],
+) <tab:lc>
 
 Podobně jako DEM je i vrstva kategorizovaného krajinného pokryvu založená na datech dálkového průzkumu Země a jde tudíž o prostorově velmi přesný produkt s poměrně vysokou rozlišovací přesností. Určitou nevýhodou pro využití v SDM je nepřenositelnost v čase. Z tohoto důvodu jsem krajinný pokryv _apriori_ vyloučil z modelů určených pro temporální extrapolaci.
 
@@ -754,7 +784,7 @@ V rámci této práce jsem metriku Shape použil jako hlavní nástroj k posuzo
 
 #v(7pt)
 
-Veškeré analýzy byly provedeny v prostředí R, verze 4.2.2 ‒ Innocent and Trusting @R. Vizualizace a kontrola výstupních rastrů probíhala v programu QGIS, verze 3.28.9 ‒ Firenze @QGIS_software.
+Veškeré analýzy byly provedeny v prostředí R, verze 4.2.2 ‒ Innocent and Trusting @R, klíčové balíčky jsou citovány v rámci textu metodiky. Vizualizace a kontrola výstupních rastrů probíhala v programu QGIS, verze 3.28.9 ‒ Firenze @QGIS_software.
 
 #line(length: 100%)
 
@@ -787,9 +817,7 @@ Po použití uvedených nástrojů umělé inteligence jsem důkladně revidoval
 
 #line(length: 100%)
 
-Skripty využité v rámci této diplomové práce jsou dohledatelné ve veřejném repozitáři na GitHub na adrese #link("https://github.com/zbubster/Western-Balkans-SDM-thesis")[https://github.com/zbubster/Western-Balkans-SDM-thesis].
-
-[[[vytvořit release a odkazovat na něj]]]
+Skripty a observační data využitá v rámci této diplomové práce jsou dohledatelná ve veřejném repozitáři na GitHub na adrese #link("https://github.com/zbubster/Western-Balkans-SDM-thesis")[https://github.com/zbubster/Western-Balkans-SDM-thesis].
 
 == Modelové větve
 
@@ -1222,7 +1250,7 @@ Pro modelování rozšíření druhů _Phyteuma orbiculare_ a _Phyteuma pseudor
 
 U obou druhů byly při odpovídajícím prostorovém rozlišení a v rámci stejné modelovací větve použity totožné sady prediktorů, což umožňuje porovnávat mezi oběma druhy odvozené odpovědi na měnící se environmentální podmínky. Rozdíly mezi modely byly však zachovány v konkrétních ponechaných bivariátních modelech a v jejich relativních váhách a vnitřní struktura těchto modelů tedy zůstává odlišná, což je nevyvratitelným limitem takového srovnání. Zajímavým výsledkem, kterým se oba druhy rodu _Phyteuma_ vymykají ostatním studovaným druhům, je skutečnost, že zahrnutí časově nepřenositelných prediktorů nevedlo ‒ na rozdíl od ostatních studovaných druhů ‒ k systematickému zvýšení diskriminační schopnosti: u _P. orbiculare_ byla výkonnost této větve ve všech rozlišeních nižší než u časově extrapolovatelných modelů, zatímco u _P. pseudorbiculare_ došlo ke zlepšení pouze při 500 m.
 
-Napříč modelovacími větvemi vykazovaly oba druhy podobný základní vztah ke klimatickým podmínkám. V časově extrapolovatelné větvi predikovaná vhodnost výrazně klesala s rostoucí _průměrnou teplotou nejteplejšího čtvrtletí_ (bio10), zatímco ve větvích na všech a na společných prediktorech obdobně klesala směrem k mírnějším zimám, reprezentovaným _minimální teplotou nejchladnějšího měsíce_ (bio06). Současně byly jako méně vhodné hodnoceny nejsušší části srážkových gradientů. Tento obraz doplňovala vyšší vhodnost travinného pokryvu (_landcover_ 60) a holého povrchu (_landcover_ [[[60]]]) oproti stromovému pokryvu (_landcover_ [[[60]]]). Oba modelované taxony tak byly v rámci studovaného území charakterizovány především vazbou na otevřená, chladnější a srážkově bohatší horská stanoviště. V odpovědích na horninový substrát oba druhy spojovala především nízká vhodnost silikátové kategorie (_bedrock_ 2), zatímco karbonátová (_bedrock_ 1) i smíšená (_bedrock_ 3) podloží byla z hlediska predikované vhodnosti příznivější.
+Napříč modelovacími větvemi vykazovaly oba druhy podobný základní vztah ke klimatickým podmínkám. V časově extrapolovatelné větvi predikovaná vhodnost výrazně klesala s rostoucí _průměrnou teplotou nejteplejšího čtvrtletí_ (bio10), zatímco ve větvích na všech a na společných prediktorech obdobně klesala směrem k mírnějším zimám, reprezentovaným _minimální teplotou nejchladnějšího měsíce_ (bio06). Současně byly jako méně vhodné hodnoceny nejsušší části srážkových gradientů. Tento obraz doplňovala vyšší vhodnost travinného pokryvu (_landcover_ 30) a holého povrchu (_landcover_ 60) oproti stromovému pokryvu (_landcover_ 10). Oba modelované taxony tak byly v rámci studovaného území charakterizovány především vazbou na otevřená, chladnější a srážkově bohatší horská stanoviště. V odpovědích na horninový substrát oba druhy spojovala především nízká vhodnost silikátové kategorie (_bedrock_ 2), zatímco karbonátová (_bedrock_ 1) i smíšená (_bedrock_ 3) podloží byla z hlediska predikované vhodnosti příznivější.
 
 Z hlediska klimatických proměnných docházelo opakovaně k nejzajímavějším rozdílům mezi druhy u šrážkových prediktorů. U _P. orbiculare_ měly v časově extrapolovatelné větvi nejvyšší příspěvek _srážky nejchladnějšího čtvrtletí_ (bio19), zatímco u _P. pseudorbiculare_ měly výrazně vyšší příspěvek _srážky nejteplejšího čtvrtletí_ (bio18). Obdobný rozdíl byl patrný i ve větvi se společnými prediktory, kde u _P. orbiculare_ více vystupoval _roční úhrn srážek_ (bio12), kdežto u _P. pseudorbiculare_ byly výrazněji zastoupeny _srážky nejsuššího měsíce_ (bio14). Srážkové křivky _P. pseudorbiculare_ současně vykazovaly výraznější lokální maxima a propady, zejména u bio14 a bio18, zatímco u _P. orbiculare_ po počátečním vzestupu vhodnost většinou zůstávala vysoká nebo dále rostla. Interpretace této členitosti je však problematická vzhledem k malému počtu presencí. Opakovaně vyšší příspěvek srážek teplé a suché části roku u _P. pseudorbiculare_ nicméně nabízí hypotézu, že tento druh preferuje stanoviště, která udržují vláhu i přes relativně sušší období. Má terénní zkušenost tuto domněnku do jisté míry podporuje, jelikož jsem _P. pseudorbiculare_ nalézal častěji v zapojené vegetaci s vyvinutou půdou a ve sníženinách podélně se spádnicí.
 
@@ -1318,9 +1346,6 @@ Opačný obraz přináší projekce do holocenního klimatického optima, při n
 Rovněž budoucí projekce ukazují postupný ústup vhodných podmínek, jehož intenzita je však spojena spíše s emisním scénářem než časovým řezem. Rozdíly mezi SSP1-2.6, SSP3-7.0 a SSP5-8.5 jsou výraznější než rozdíly mezi obdobími 2041–2070 a 2071–2100 v rámci stejného scénáře. Se zvyšující se intenzitou scénáře zároveň v horských oblastech roste hodnota Shape, takže právě predikce nejsilnějšího úbytku jsou současně založeny na vyšší míře extrapolace. Ekologicky lze očekávaný ústup spojit s pravděpodobnou změnou charakteru jeho stanovišť. Dlouhodobá sledování evropských hor ukazují při oteplování nárůst vegetačního pokryvu a pronikání druhů nižších vegetačních stupňů do vysokohorského prostředí. Přímo na vápencových alpinských sutích v Apeninách byl zaznamenán nárůst montánních a subalpinských druhů a keříčků @frate2018climate. Současně však členitý skalní reliéf vytváří jemnou mikrostanovištní mozaiku a chladná mikrorefugia mohou některým alpinským rostlinám umožnit lokálně přetrvávat i tam, kde se makroklimatické podmínky stanou méně příznivými @scherrer2011topographically. Budoucí projekce je proto vhodné interpretovat jako předpokládané zmenšování regionálního klimatického prostoru vhodného pro druh než jako přímou předpověď zániku jednotlivých populací.
 
 == Metodologická diskuse
-
-#v(7pt)
-
 === Výskytová data a prostorové rozlišení
 
 #v(7pt)
@@ -1419,7 +1444,7 @@ Projekce odvozených ekologických vztahů na současné podmínky prostředí u
 // literatura
 #pagebreak()
 = Literatura
-#v(12pt)
+#v(7pt)
 #bibliography(
   (
     "lit/literatura.bib",
