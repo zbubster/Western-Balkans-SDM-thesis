@@ -3,22 +3,22 @@
     table(
       //columns:(1.9fr, 0.7fr, 0.9fr, 0.9fr, 0.9fr, 1.1fr, 0.9fr, 0.9fr, 0.9fr),
       columns:(20%, 10%, 10%, 10%, 10%, 10%, 10%, 10%, 10%),
-      inset: 2.25pt,
+      inset: 1.63pt,
       align: (left, center, center, center, center, center, center, center, center),
       stroke: none,
 
       table.hline(stroke: 1.2pt),
 
       table.header(
-        [#box(height: 1.5em)[#align(horizon)[*Druh*]]],
-        [#box(height: 1.5em)[#align(horizon)[*Rozlišení*]]],
-        [#box(height: 1.5em)[#align(horizon)[*$N$*]]],
-        [#box(height: 1.5em)[#align(horizon)[*$N_A$*]]],
-        [#box(height: 1.5em)[#align(horizon)[*$N_"P-FW"$*]]],
-        [#box(height: 1.5em)[#align(horizon)[*$N_"P-DB"$*]]],
-        [#box(height: 1.5em)[#align(horizon)[*$w_A$*]]],
-        [#box(height: 1.5em)[#align(horizon)[*$w_"P-FW"$*]]],
-        [#box(height: 1.5em)[#align(horizon)[*$w_"P-DB"$*]]],
+        [#box(height: 1.35em)[#align(horizon)[*Druh*]]],
+        [#box(height: 1.35em)[#align(horizon)[*Rozlišení*]]],
+        [#box(height: 1.35em)[#align(horizon)[*$N$*]]],
+        [#box(height: 1.35em)[#align(horizon)[*$N_A$*]]],
+        [#box(height: 1.35em)[#align(horizon)[*$N_"P-FW"$*]]],
+        [#box(height: 1.35em)[#align(horizon)[*$N_"P-DB"$*]]],
+        [#box(height: 1.35em)[#align(horizon)[*$w_A$*]]],
+        [#box(height: 1.35em)[#align(horizon)[*$w_"P-FW"$*]]],
+        [#box(height: 1.35em)[#align(horizon)[*$w_"P-DB"$*]]],
       ),
 
       table.hline(stroke: 0.5pt),
