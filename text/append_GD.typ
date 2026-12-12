@@ -231,6 +231,11 @@
 // settings
 #set heading(numbering: "1.")
 #set text(font: "Libertinus Serif", size: 12pt, lang: "cs")
+#set page(
+  paper: "a4",
+  numbering: "1",
+  number-align: center,
+)
 
 
 
@@ -254,7 +259,7 @@
     image("outputs/ESM/recent_extrapol_weights_all_selected/GD/200/OOF_prediction.png"),
     image("outputs/ESM/recent_extrapol_weights_all_selected/GD/100/OOF_prediction.png")
   ),
-  caption: [Houslové grafy znázorňují rozložení predikcí vhodnosti stanoviště pro pozorované absence a presence druhu v daném prostorovém rozlišení. Jednotlivé body odpovídají predikcím modelu pro konkrétní pozorování, červeně je naznačen median a v popisku celkove Somersovo D celého modelu.]
+  caption: [Houslové grafy znázorňují rozložení predikcí vhodnosti stanoviště pro pozorované absence a presence druhu v daném prostorovém rozlišení. Jednotlivé body odpovídají predikcím modelu pro konkrétní pozorování, červeně je naznačen median a v popisku celkové Somersovo D celého modelu.]
 )
 
 #figure(
@@ -289,7 +294,7 @@
     extrapolation: "extrapol",
     colinearity: "all_selected"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -576,7 +581,7 @@
     extrapolation: "extrapol",
     colinearity: "all_selected"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -865,7 +870,7 @@
     extrapolation: "extrapol",
     colinearity: "all_selected"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1151,7 +1156,7 @@
     extrapolation: "extrapol",
     colinearity: "all_selected"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1191,7 +1196,7 @@
     image("outputs/ESM/recent_noextrapol_weights_all_selected/GD/200/OOF_prediction.png"),
     image("outputs/ESM/recent_noextrapol_weights_all_selected/GD/100/OOF_prediction.png")
   ),
-  caption: [Houslové grafy znázorňují rozložení predikcí vhodnosti stanoviště pro pozorované absence a presence druhu v daném prostorovém rozlišení. Jednotlivé body odpovídají predikcím modelu pro konkrétní pozorování, červeně je naznačen median a v popisku celkove Somersovo D celého modelu.]
+  caption: [Houslové grafy znázorňují rozložení predikcí vhodnosti stanoviště pro pozorované absence a presence druhu v daném prostorovém rozlišení. Jednotlivé body odpovídají predikcím modelu pro konkrétní pozorování, červeně je naznačen median a v popisku celkové Somersovo D celého modelu.]
 )
 
 #figure(
@@ -1226,7 +1231,7 @@
     extrapolation: "noextrapol",
     colinearity: "all_selected"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1280,7 +1285,7 @@
     extrapolation: "noextrapol",
     colinearity: "all_selected"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1334,7 +1339,7 @@
     extrapolation: "noextrapol",
     colinearity: "all_selected"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1388,7 +1393,7 @@
     extrapolation: "noextrapol",
     colinearity: "all_selected"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1430,7 +1435,7 @@
     image("outputs/ESM/recent_noextrapol_weights_common/GD/200/OOF_prediction.png"),
     image("outputs/ESM/recent_noextrapol_weights_common/GD/100/OOF_prediction.png")
   ),
-  caption: [Houslové grafy znázorňují rozložení predikcí vhodnosti stanoviště pro pozorované absence a presence druhu v daném prostorovém rozlišení. Jednotlivé body odpovídají predikcím modelu pro konkrétní pozorování, červeně je naznačen median a v popisku celkove Somersovo D celého modelu.]
+  caption: [Houslové grafy znázorňují rozložení predikcí vhodnosti stanoviště pro pozorované absence a presence druhu v daném prostorovém rozlišení. Jednotlivé body odpovídají predikcím modelu pro konkrétní pozorování, červeně je naznačen median a v popisku celkové Somersovo D celého modelu.]
 )
 
 #figure(
@@ -1448,7 +1453,7 @@
     "GD",
     columns: 3
   ),
-  caption: [Křivky odpovědí druhu na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru.]
+  caption: [Křivky odpovědí druhu na měnící se podmínky prostředí napříč prostorovými rozlišeními. Tato jsou vyznačena barevně. Křivky vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru.]
 )
 
 
@@ -1479,7 +1484,7 @@
     extrapolation: "noextrapol",
     colinearity: "common"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1533,7 +1538,7 @@
     extrapolation: "noextrapol",
     colinearity: "common"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1587,7 +1592,7 @@
     extrapolation: "noextrapol",
     colinearity: "common"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
@@ -1641,7 +1646,7 @@
     extrapolation: "noextrapol",
     colinearity: "common"
   ),
-  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné pravděpodobnosti výskytu druhu na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
+  caption: [Křivky odpovědí druhu: vyjadřují změnu průměrné predikované vhodnosti stanoviště na gradientu daného prediktoru (plná linka). Sestaveny byly z ponechaných bivariátních modelů (tenké linky) obsahujících příslušný prediktor, kdy jejich predikce byly nejprve váženě agregovány v rámci jednotlivých algoritmů a následně mezi algoritmy podle jejich vah v rámci finálního ESM.]
 )
 
 ==== Bivariátní grafy Shape
