@@ -326,6 +326,7 @@ Do vývoje horské vegetace zároveň dlouhodobě zasahoval člověk, předevš�
 
 Rozlišení klimaticky a antropogenně podmíněných změn vegetace je zvlášť důležité při hodnocení vývoje horní hranice lesa. #cite(<gehrigfasel2007treeline>, form: "prose") při analýze změn lesního pokryvu ve švýcarských Alpách zjistili, že většina nově zalesněných ploch vznikla zarůstáním dříve otevřených stanovišť, zatímco skutečný výškový posun horní hranice lesa představoval pouze menší část zaznamenaných změn. Samotné rozšiřování lesa proto nelze automaticky přisuzovat klimatickému oteplování, ale v současné době je s větší pravděpodobností způsobováno ústupem tradičních forem hospodaření ‒ zejména pastvy a kosení. Z hlediska rozšíření horských rostlin přitom mohou být změny vegetačního pokryvu kritické, protože zarůstání otevřených stanovišť mění světelné podmínky a konkurenční vztahy mezi rostlinami @tasser2002impactlanduse.
 
+#pagebreak()
 == Balkánský poloostrov a balkánské alpinum
 
 #v(7pt)
@@ -549,6 +550,7 @@ V dalším kroku jsem jednotlivým pozorováním přiřadil váhy, abych vyrovna
 
 Pro hodnocení výkonu modelů jsem připravil prostorově oddělené cross-validační soubory výskytových dat (také _CV foldy_). Tento proces jsem provedl pro každou kombinaci druhu a prostorového rozlišení samostatně. Cílem tohoto dělení bylo omezit prostorovou autokorelaci výskytových dat a zamezit tak nadhodnocení predikční úspěšnosti. @dormann_2007 @bahn_2013 @roberts_2016 Nejprve jsem pomocí funkce _cv_spatial_autocor_ z balíčku _blockCV_ @blockCV odhadnul prostorovou autokorelaci výskytových dat. Na základě vypočteného dosahu jsem stanovil velikost prostorových bloků. Tyto bloky jsem následně přiřadil do cross-validačních foldů pomocí iterativního náhodného rozdělování tak, aby počet výskytových záznamů byl mezi foldy co nejvíce vyvážen. Druhou důležitou podmínkou bylo, aby v každém foldu byly pro daný druh jak presenční, tak absenční záznamy. Aby byly obě podmínky vyváženosti splněny, optimalizoval jsem konečný počet CV foldů pro každý druh zvlášť.
 
+#pagebreak()
 === Prediktory <chap:preds_methods>
 
 #v(7pt)
@@ -1405,6 +1407,7 @@ Přes veškeré možnosti statistické validace modelů SDM zůstává významn�
 
 Vhodným pokračováním této práce by proto bylo využití vytvořených projekcí k naplánování dalších terénních prací. Vedle průzkumu dosud nenavštívených lokalit s vysokou predikovanou vhodností by také mohlo být přínosné zaměřit se na lokality s nízkou predikovanou vhodností a na oblasti s kombinacemi environmentálních podmínek, které jsou v dosavadních výskytových datech nedostatečně zastoupeny. Takto nastavené terénní práce by mohly posloužit k nezávislému posouzení věrohodnosti prostorových predikcí a zároveň k případnému sběru environmentálních dat lépe charakterizujících mikrostanoviště jednotlivých druhů. Nově získaná data by navíc mohla být využita ke zpřesnění výchozích modelů a modelování rozšíření druhů by se tak stalo součástí iterativního procesu poznávání jejich ekologie.
 
+#pagebreak()
 == Ekologická a biogeografická diskuse
 
 #v(7pt)
